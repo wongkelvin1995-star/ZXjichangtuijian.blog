@@ -1,0 +1,1085 @@
+{
+  "environment": "production",
+  "items": [
+    {
+      "title": "什么是专线机场？线路、入口、出口与服务的关系",
+      "url": "/knowledge/definition/",
+      "value": "原创图解与术语定义",
+      "phase": "launch",
+      "status": "published",
+      "evidenceGate": "原创正文审查完成并通过构建/SEO验收后发布。",
+      "indexable": true
+    },
+    {
+      "title": "IEPL、IPLC、普通中转与直连有什么区别？",
+      "url": "/knowledge/line-comparison/",
+      "value": "运营商资料对照及技术边界",
+      "phase": "launch",
+      "status": "published",
+      "evidenceGate": "原创正文审查完成并通过构建/SEO验收后发布。",
+      "indexable": true
+    },
+    {
+      "title": "如何判断专线机场的线路证据是否可信？",
+      "url": "/knowledge/verification/",
+      "value": "证据检查清单、常见误区",
+      "phase": "launch",
+      "status": "published",
+      "evidenceGate": "原创正文审查完成并通过构建/SEO验收后发布。",
+      "indexable": true
+    },
+    {
+      "title": "专线机场选购指南：如何按套餐、线路和预算决策？",
+      "url": "/buy/",
+      "value": "决策树与服务条款",
+      "phase": "launch",
+      "status": "published",
+      "evidenceGate": "原创正文审查完成并通过构建/SEO验收后发布。",
+      "indexable": true
+    },
+    {
+      "title": "2026专线机场年度资料归档与选购观察",
+      "url": "/annual/2026/",
+      "value": "截止实际核查日的历史资料，不称完整全年",
+      "phase": "launch",
+      "status": "published",
+      "evidenceGate": "原创正文审查完成并通过构建/SEO验收后发布。",
+      "indexable": true
+    },
+    {
+      "title": "2027专线机场推荐与选购展望",
+      "url": "/annual/2027/",
+      "value": "截至实际日期可用的历史依据与待验证项",
+      "phase": "launch",
+      "status": "published",
+      "evidenceGate": "原创正文审查完成并通过构建/SEO验收后发布。",
+      "indexable": true
+    },
+    {
+      "title": "IEPL机场推荐：如何理解套餐中的IEPL线路声明？",
+      "url": "/iepl/",
+      "value": "套餐证据及未确认项",
+      "phase": "launch",
+      "status": "published",
+      "evidenceGate": "原创正文审查完成并通过构建/SEO验收后发布。",
+      "indexable": true
+    },
+    {
+      "title": "IPLC机场推荐：私用电路与实际代理套餐研究",
+      "url": "/iplc/",
+      "value": "证据范围及局限",
+      "phase": "launch",
+      "status": "published",
+      "evidenceGate": "原创正文审查完成并通过构建/SEO验收后发布。",
+      "indexable": true
+    },
+    {
+      "title": "专线机场线路对比：混合线路如何比较？",
+      "url": "/compare/lines/",
+      "value": "按套餐和线路交付范围比较",
+      "phase": "launch",
+      "status": "published",
+      "evidenceGate": "原创正文审查完成并通过构建/SEO验收后发布。",
+      "indexable": true
+    },
+    {
+      "title": "专线机场套餐价格对比：总价、流量、使用限制",
+      "url": "/prices/",
+      "value": "真实历史价与可比口径",
+      "phase": "launch",
+      "status": "published",
+      "evidenceGate": "原创正文审查完成并通过构建/SEO验收后发布。",
+      "indexable": true
+    },
+    {
+      "title": "便宜专线机场怎么选？十元预算的真实限制",
+      "url": "/prices/budget/",
+      "value": "实际匹配与无匹配情况",
+      "phase": "launch",
+      "status": "published",
+      "evidenceGate": "原创正文审查完成并通过构建/SEO验收后发布。",
+      "indexable": true
+    },
+    {
+      "title": "专线机场月付与年付：折月价和长期风险",
+      "url": "/prices/billing/",
+      "value": "计算实例及结算限制",
+      "phase": "launch",
+      "status": "published",
+      "evidenceGate": "原创正文审查完成并通过构建/SEO验收后发布。",
+      "indexable": true
+    },
+    {
+      "title": "大流量与不限时专线套餐有什么区别？",
+      "url": "/prices/traffic/",
+      "value": "总量、重置、倍率、有效期",
+      "phase": "launch",
+      "status": "published",
+      "evidenceGate": "原创正文审查完成并通过构建/SEO验收后发布。",
+      "indexable": true
+    },
+    {
+      "title": "专线机场优惠码：8折如何计算及避免重复优惠？",
+      "url": "/coupons/",
+      "value": "以用户核实及具体套餐权限为准",
+      "phase": "launch",
+      "status": "published",
+      "evidenceGate": "原创正文审查完成并通过构建/SEO验收后发布。",
+      "indexable": true
+    },
+    {
+      "title": "IEPL专线套餐价格研究：哪些价格能比较？",
+      "url": "/iepl/prices/",
+      "value": "仅有证据的对应档位",
+      "phase": "launch",
+      "status": "published",
+      "evidenceGate": "原创正文审查完成并通过构建/SEO验收后发布。",
+      "indexable": true
+    },
+    {
+      "title": "IPLC专线套餐价格研究：如何核对线路与费用？",
+      "url": "/iplc/prices/",
+      "value": "仅有证据的对应档位",
+      "phase": "launch",
+      "status": "published",
+      "evidenceGate": "原创正文审查完成并通过构建/SEO验收后发布。",
+      "indexable": true
+    },
+    {
+      "title": "高端专线机场的价值与局限",
+      "url": "/research/premium/",
+      "value": "带宽、服务条款和证据",
+      "phase": "launch",
+      "status": "published",
+      "evidenceGate": "原创正文审查完成并通过构建/SEO验收后发布。",
+      "indexable": true
+    },
+    {
+      "title": "老牌与小众专线机场：怎样核对运营历史？",
+      "url": "/research/brands/",
+      "value": "不虚构品牌年龄",
+      "phase": "launch",
+      "status": "published",
+      "evidenceGate": "原创正文审查完成并通过构建/SEO验收后发布。",
+      "indexable": true
+    },
+    {
+      "title": "专线机场真实测速报告应包含哪些信息？",
+      "url": "/tests/",
+      "value": "方法与已有历史记录",
+      "phase": "launch",
+      "status": "published",
+      "evidenceGate": "原创正文审查完成并通过构建/SEO验收后发布。",
+      "indexable": true
+    },
+    {
+      "title": "专线机场延迟、抖动与丢包如何解读？",
+      "url": "/tests/latency/",
+      "value": "测量口径、失败样本",
+      "phase": "launch",
+      "status": "published",
+      "evidenceGate": "原创正文审查完成并通过构建/SEO验收后发布。",
+      "indexable": true
+    },
+    {
+      "title": "专线机场稳定性如何评估？",
+      "url": "/tests/stability/",
+      "value": "多时段同条件与样本门槛",
+      "phase": "launch",
+      "status": "published",
+      "evidenceGate": "原创正文审查完成并通过构建/SEO验收后发布。",
+      "indexable": true
+    },
+    {
+      "title": "专线机场下载速度和上传速度如何比较？",
+      "url": "/tests/speed/",
+      "value": "带宽不等于吞吐，区分测速条件",
+      "phase": "launch",
+      "status": "published",
+      "evidenceGate": "原创正文审查完成并通过构建/SEO验收后发布。",
+      "indexable": true
+    },
+    {
+      "title": "专线机场晚高峰测试应怎样设计？",
+      "url": "/tests/peak-hours/",
+      "value": "时间、线路、重复测量",
+      "phase": "launch",
+      "status": "published",
+      "evidenceGate": "原创正文审查完成并通过构建/SEO验收后发布。",
+      "indexable": true
+    },
+    {
+      "title": "全球节点专线机场：如何读懂地区与线路覆盖？",
+      "url": "/routes/",
+      "value": "地区不是实际物理路径",
+      "phase": "launch",
+      "status": "published",
+      "evidenceGate": "原创正文审查完成并通过构建/SEO验收后发布。",
+      "indexable": true
+    },
+    {
+      "title": "Clash专线机场选择与订阅兼容性",
+      "url": "/clients/clash/",
+      "value": "合法正版来源与权限",
+      "phase": "launch",
+      "status": "published",
+      "evidenceGate": "原创正文审查完成并通过构建/SEO验收后发布。",
+      "indexable": true
+    },
+    {
+      "title": "小火箭专线机场：客户端与线路兼容性",
+      "url": "/clients/shadowrocket/",
+      "value": "不与小火箭通用推荐站争夺主词",
+      "phase": "launch",
+      "status": "published",
+      "evidenceGate": "原创正文审查完成并通过构建/SEO验收后发布。",
+      "indexable": true
+    },
+    {
+      "title": "专线机场与代理协议有什么关系？",
+      "url": "/clients/protocols/",
+      "value": "协议不是承载网络证据",
+      "phase": "launch",
+      "status": "published",
+      "evidenceGate": "原创正文审查完成并通过构建/SEO验收后发布。",
+      "indexable": true
+    },
+    {
+      "title": "Windows、macOS、Android、iOS专线兼容指南",
+      "url": "/devices/",
+      "value": "设备权限与官方来源",
+      "phase": "launch",
+      "status": "published",
+      "evidenceGate": "原创正文审查完成并通过构建/SEO验收后发布。",
+      "indexable": true
+    },
+    {
+      "title": "远程办公与商务专线机场选购研究",
+      "url": "/scenarios/work/",
+      "value": "网络质量、权限、隐私及限制",
+      "phase": "launch",
+      "status": "published",
+      "evidenceGate": "原创正文审查完成并通过构建/SEO验收后发布。",
+      "indexable": true
+    },
+    {
+      "title": "视频与4K场景如何判断专线套餐是否合适？",
+      "url": "/scenarios/media/",
+      "value": "带宽、流量与服务可用性，不保证解锁",
+      "phase": "launch",
+      "status": "published",
+      "evidenceGate": "原创正文审查完成并通过构建/SEO验收后发布。",
+      "indexable": true
+    },
+    {
+      "title": "专线合同能证明哪些网络范围",
+      "url": null,
+      "category": "线路证据",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "套餐线路声明如何记录来源",
+      "url": null,
+      "category": "线路证据",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "品牌更改线路后的证据更新流程",
+      "url": null,
+      "category": "线路证据",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "混合线路入口与出口如何区分",
+      "url": null,
+      "category": "线路证据",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "专线交付带宽与用户限速的区别",
+      "url": null,
+      "category": "线路证据",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "运营商术语与营销术语如何区分",
+      "url": null,
+      "category": "线路证据",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "节点标签变化的历史档案方法",
+      "url": null,
+      "category": "线路证据",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "专线冗余与故障切换的证据要求",
+      "url": null,
+      "category": "线路证据",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "共享容量与独享容量如何辨别",
+      "url": null,
+      "category": "线路证据",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "线路证据缺失时怎样写选购结论",
+      "url": null,
+      "category": "线路证据",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "香港节点跨运营商测试条件研究",
+      "url": null,
+      "category": "全球地区",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "日本节点不同目标服务器延迟比较方法",
+      "url": null,
+      "category": "全球地区",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "台湾节点覆盖资料核对",
+      "url": null,
+      "category": "全球地区",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "新加坡节点的地区与出口定义",
+      "url": null,
+      "category": "全球地区",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "美国节点东西海岸差异研究方法",
+      "url": null,
+      "category": "全球地区",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "韩国节点跨地区测试设计",
+      "url": null,
+      "category": "全球地区",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "英国节点历史覆盖档案",
+      "url": null,
+      "category": "全球地区",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "欧洲节点国家粒度与测试边界",
+      "url": null,
+      "category": "全球地区",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "多地区套餐如何核对同档覆盖",
+      "url": null,
+      "category": "全球地区",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "节点地区名称与IP地理归属差异",
+      "url": null,
+      "category": "全球地区",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "RTT测量的目标地址选择",
+      "url": null,
+      "category": "性能测试",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "TCP与HTTP探测结果为何不同",
+      "url": null,
+      "category": "性能测试",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "P95延迟如何反映长尾波动",
+      "url": null,
+      "category": "性能测试",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "丢包率与请求失败率如何区分",
+      "url": null,
+      "category": "性能测试",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "测速样本最小数量与不确定性",
+      "url": null,
+      "category": "性能测试",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "下载和上传测试服务器如何选择",
+      "url": null,
+      "category": "性能测试",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "单线程与多线程吞吐差异",
+      "url": null,
+      "category": "性能测试",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "测试截图OCR人工复核流程",
+      "url": null,
+      "category": "性能测试",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "重复测试如何处理异常值",
+      "url": null,
+      "category": "性能测试",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "测试工具版本变更如何保持可比性",
+      "url": null,
+      "category": "性能测试",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "晚高峰时间窗口如何统一",
+      "url": null,
+      "category": "长期观测",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "一周网络观察记录模板",
+      "url": null,
+      "category": "长期观测",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "一个月多时段稳定性研究方法",
+      "url": null,
+      "category": "长期观测",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "线路维护前后怎样进行对照",
+      "url": null,
+      "category": "长期观测",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "连接失败样本为何不能删除",
+      "url": null,
+      "category": "长期观测",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "不同本地运营商如何分组",
+      "url": null,
+      "category": "长期观测",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "家庭WiFi与有线测速如何区别",
+      "url": null,
+      "category": "长期观测",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "客户端版本影响如何记录",
+      "url": null,
+      "category": "长期观测",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "历史节点数量变化如何解释",
+      "url": null,
+      "category": "长期观测",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "在线状态与历史测试的区别",
+      "url": null,
+      "category": "长期观测",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "年付预付成本与退款条件比较",
+      "url": null,
+      "category": "价格研究",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "优惠券适用周期如何核对",
+      "url": null,
+      "category": "价格研究",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "月流量重置日如何影响购买",
+      "url": null,
+      "category": "价格研究",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "一次性流量包使用期限核查",
+      "url": null,
+      "category": "价格研究",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "流量倍率如何影响可用额度",
+      "url": null,
+      "category": "价格研究",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "限速套餐与不限速宣传比较",
+      "url": null,
+      "category": "价格研究",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "每GB标价的可比性限制",
+      "url": null,
+      "category": "价格研究",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "定制套餐价格与服务范围",
+      "url": null,
+      "category": "价格研究",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "临时活动价与常规价如何保存",
+      "url": null,
+      "category": "价格研究",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "预算筛选无结果时的选择策略",
+      "url": null,
+      "category": "价格研究",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "Clash Verge Rev版本与订阅格式证据",
+      "url": null,
+      "category": "客户端设备",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "Mihomo兼容性与品牌授权区别",
+      "url": null,
+      "category": "客户端设备",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "Shadowrocket套餐级权限如何核对",
+      "url": null,
+      "category": "客户端设备",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "iPhone和iPad设备额度研究",
+      "url": null,
+      "category": "客户端设备",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "macOS客户端架构兼容性核查",
+      "url": null,
+      "category": "客户端设备",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "Windows系统版本与官方支持",
+      "url": null,
+      "category": "客户端设备",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "Android客户端来源与签名检查",
+      "url": null,
+      "category": "客户端设备",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "路由器支持与设备协议的区别",
+      "url": null,
+      "category": "客户端设备",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "VLESS与Trojan不能证明专线的原因",
+      "url": null,
+      "category": "客户端设备",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "Hysteria2传输方式与底层线路区别",
+      "url": null,
+      "category": "客户端设备",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "游戏延迟与抖动指标选择",
+      "url": null,
+      "category": "场景研究",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "远程会议丢包与稳定性评估",
+      "url": null,
+      "category": "场景研究",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "外贸办公账户隐私与网络选购",
+      "url": null,
+      "category": "场景研究",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "学生轻量流量预算案例",
+      "url": null,
+      "category": "场景研究",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "家庭多设备并发需求研究",
+      "url": null,
+      "category": "场景研究",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "视频码率与流量消耗估算",
+      "url": null,
+      "category": "场景研究",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "4K视频缓冲问题的网络变量",
+      "url": null,
+      "category": "场景研究",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "AI工具可用性验证的限制",
+      "url": null,
+      "category": "场景研究",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "大文件上传场景如何测吞吐",
+      "url": null,
+      "category": "场景研究",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "差旅使用的网络兼容性研究",
+      "url": null,
+      "category": "场景研究",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "专线机场年付风险检查表",
+      "url": null,
+      "category": "风险与治理",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "运营历史证据与域名年龄区别",
+      "url": null,
+      "category": "风险与治理",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "服务条款变更如何记录",
+      "url": null,
+      "category": "风险与治理",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "退款政策的来源核验",
+      "url": null,
+      "category": "风险与治理",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "历史停运传闻如何核证",
+      "url": null,
+      "category": "风险与治理",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "营销测速截图的识别局限",
+      "url": null,
+      "category": "风险与治理",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "订阅令牌泄漏的防护与处置",
+      "url": null,
+      "category": "风险与治理",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "第三方客户端下载来源辨别",
+      "url": null,
+      "category": "风险与治理",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "推广关系如何影响推荐解读",
+      "url": null,
+      "category": "风险与治理",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "纠错后如何更新旧文章",
+      "url": null,
+      "category": "风险与治理",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "核对搜索意图、独立价值、来源及与现有正文差异后决定新增或合并。",
+      "indexable": false
+    },
+    {
+      "title": "2027年第一季度线路资料回顾",
+      "url": null,
+      "category": "年度与行业",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "真实时期结束且有可复核数据后审查；不得发布未来测试。",
+      "indexable": false
+    },
+    {
+      "title": "2027年第一季度套餐价格观察",
+      "url": null,
+      "category": "年度与行业",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "真实时期结束且有可复核数据后审查；不得发布未来测试。",
+      "indexable": false
+    },
+    {
+      "title": "2027年第二季度地区覆盖观察",
+      "url": null,
+      "category": "年度与行业",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "真实时期结束且有可复核数据后审查；不得发布未来测试。",
+      "indexable": false
+    },
+    {
+      "title": "2027年第二季度性能研究回顾",
+      "url": null,
+      "category": "年度与行业",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "真实时期结束且有可复核数据后审查；不得发布未来测试。",
+      "indexable": false
+    },
+    {
+      "title": "2027年第三季度长期稳定性观察",
+      "url": null,
+      "category": "年度与行业",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "真实时期结束且有可复核数据后审查；不得发布未来测试。",
+      "indexable": false
+    },
+    {
+      "title": "2027年第三季度设备权限变化",
+      "url": null,
+      "category": "年度与行业",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "真实时期结束且有可复核数据后审查；不得发布未来测试。",
+      "indexable": false
+    },
+    {
+      "title": "2027年第四季度套餐价格观察",
+      "url": null,
+      "category": "年度与行业",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "真实时期结束且有可复核数据后审查；不得发布未来测试。",
+      "indexable": false
+    },
+    {
+      "title": "2027年第四季度风险与服务记录",
+      "url": null,
+      "category": "年度与行业",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "真实时期结束且有可复核数据后审查；不得发布未来测试。",
+      "indexable": false
+    },
+    {
+      "title": "2027年年终专线证据盘点",
+      "url": null,
+      "category": "年度与行业",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "真实时期结束且有可复核数据后审查；不得发布未来测试。",
+      "indexable": false
+    },
+    {
+      "title": "2027年度与2026年度同口径比较",
+      "url": null,
+      "category": "年度与行业",
+      "phase": "future",
+      "status": "planned",
+      "evidenceGate": "真实时期结束且有可复核数据后审查；不得发布未来测试。",
+      "indexable": false
+    }
+  ]
+}

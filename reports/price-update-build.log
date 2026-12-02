@@ -1,0 +1,91 @@
+
+> dedicated-network-world@1.0.0 build
+> node scripts/import-data.mjs && node scripts/generate-client-data.mjs && astro build
+
+{"brands":20,"plans":160,"lineEvidence":180,"keywords":181,"seoGroups":43,"faq":60,"contentPlan":120}
+Generated minimal client tool catalog.
+23:10:27 [types] Generated 122ms
+23:10:27 [build] output: "static"
+23:10:27 [build] mode: "static"
+23:10:27 [build] directory: C:\Users\USERR\Desktop\博客\ZXjichangtuijian.blog\dist\
+23:10:27 [build] Collecting build info...
+23:10:27 [build] ✓ Completed in 221ms.
+23:10:27 [build] Building static entrypoints...
+23:10:29 [vite] ✓ built in 1.87s
+23:10:30 [vite] ✓ built in 265ms
+23:10:30 [build] Rearranging server assets...
+
+ generating static routes 
+23:10:30   ├─ /404.html (+35ms) 
+23:10:30   ├─ /robots.txt (+5ms) 
+23:10:30   ├─ /route-manifest.json (+6ms) 
+23:10:30   ├─ /search-index.json (+5ms) 
+23:10:30   ├─ /sitemap.xml (+5ms) 
+23:10:30   ├─ /index.html (+10ms) 
+23:10:30   ├─ /iepl/index.html (+5ms) 
+23:10:30   ├─ /iplc/index.html (+4ms) 
+23:10:30   ├─ /knowledge/definition/index.html (+7ms) 
+23:10:30   ├─ /knowledge/line-comparison/index.html (+3ms) 
+23:10:30   ├─ /knowledge/verification/index.html (+5ms) 
+23:10:30   ├─ /buy/index.html (+6ms) 
+23:10:30   ├─ /prices/index.html (+5ms) 
+23:10:30   ├─ /prices/budget/index.html (+9ms) 
+23:10:30   ├─ /prices/billing/index.html (+5ms) 
+23:10:30   ├─ /prices/traffic/index.html (+7ms) 
+23:10:30   ├─ /coupons/index.html (+8ms) 
+23:10:30   ├─ /iepl/prices/index.html (+4ms) 
+23:10:30   ├─ /iplc/prices/index.html (+3ms) 
+23:10:30   ├─ /compare/lines/index.html (+4ms) 
+23:10:30   ├─ /research/premium/index.html (+2ms) 
+23:10:30   ├─ /tests/index.html (+2ms) 
+23:10:30   ├─ /tests/latency/index.html (+2ms) 
+23:10:30   ├─ /tests/stability/index.html (+2ms) 
+23:10:30   ├─ /tests/speed/index.html (+2ms) 
+23:10:30   ├─ /tests/peak-hours/index.html (+3ms) 
+23:10:30   ├─ /routes/index.html (+5ms) 
+23:10:30   ├─ /clients/clash/index.html (+3ms) 
+23:10:30   ├─ /clients/shadowrocket/index.html (+2ms) 
+23:10:30   ├─ /clients/protocols/index.html (+2ms) 
+23:10:30   ├─ /devices/index.html (+2ms) 
+23:10:30   ├─ /scenarios/work/index.html (+2ms) 
+23:10:30   ├─ /scenarios/media/index.html (+5ms) 
+23:10:30   ├─ /annual/2026/index.html (+63ms) 
+23:10:30   ├─ /research/brands/index.html (+34ms) 
+23:10:30   ├─ /annual/2027/index.html (+17ms) 
+23:10:30   ├─ /annual/2026/iepl/index.html (+6ms) 
+23:10:30   ├─ /annual/2026/iplc/index.html (+4ms) 
+23:10:30   ├─ /brands/index.html (+14ms) 
+23:10:30   ├─ /knowledge/index.html (+5ms) 
+23:10:30   ├─ /tools/index.html (+17ms) 
+23:10:30   ├─ /search/index.html (+9ms) 
+23:10:30   ├─ /faq/index.html (+8ms) 
+23:10:30   ├─ /sitemap/index.html (+3ms) 
+23:10:30   ├─ /about/index.html (+16ms) 
+23:10:30   ├─ /editorial-policy/index.html (+13ms) 
+23:10:30   ├─ /privacy/index.html (+30ms) 
+23:10:30   ├─ /contact/index.html (+3ms) 
+23:10:30   ├─ /brands/lingdong/index.html (+5ms) 
+23:10:30   ├─ /brands/twilight/index.html (+7ms) 
+23:10:30   ├─ /brands/breezenet/index.html (+4ms) 
+23:10:30   ├─ /brands/flycat/index.html (+5ms) 
+23:10:30   ├─ /brands/dalaoyun/index.html (+6ms) 
+23:10:30   ├─ /brands/flyv/index.html (+3ms) 
+23:10:30   ├─ /brands/wavenet/index.html (+2ms) 
+23:10:30   ├─ /brands/invisible/index.html (+2ms) 
+23:10:30   ├─ /brands/tiziyun/index.html (+3ms) 
+23:10:30   ├─ /brands/worryfree/index.html (+5ms) 
+23:10:30   ├─ /brands/firefly/index.html (+10ms) 
+23:10:30   ├─ /brands/quanqiuyun/index.html (+9ms) 
+23:10:30   ├─ /brands/v2yun/index.html (+3ms) 
+23:10:30   ├─ /brands/u1s1/index.html (+4ms) 
+23:10:30   ├─ /brands/sogo/index.html (+8ms) 
+23:10:30   ├─ /brands/kuajie/index.html (+58ms) 
+23:10:30   ├─ /brands/flashleap/index.html (+6ms) 
+23:10:30   ├─ /brands/civet/index.html (+2ms) 
+23:10:30   ├─ /brands/lightspeed/index.html (+2ms) 
+23:10:30   ├─ /brands/stardream/index.html (+2ms) 
+23:10:30 ✓ Completed in 631ms.
+
+23:10:30 [build] ✓ Completed in 2.94s.
+23:10:30 [build] 64 page(s) built in 3.22s
+23:10:30 [build] Complete!

@@ -1,0 +1,14 @@
+---
+const {id='globe'}=Astro.props;
+---
+<svg class="globe" viewBox="0 0 660 510" role="img" aria-label="抽象光纤地球示意，不代表真实节点或物理网络路径" xmlns="http://www.w3.org/2000/svg">
+ <defs><radialGradient id={`${id}-ocean`}><stop stop-color="#16435b"/><stop offset=".8" stop-color="#0a263c"/><stop offset="1" stop-color="#0a1e31"/></radialGradient><linearGradient id={`${id}-arc`}><stop stop-color="#28cdbe" stop-opacity=".15"/><stop offset=".5" stop-color="#28cdbe"/><stop offset="1" stop-color="#c6a875"/></linearGradient><pattern id={`${id}-dots`} width="14" height="14" patternUnits="userSpaceOnUse"><circle r="1" fill="#9ab8c5" opacity=".35"/></pattern><clipPath id={`${id}-earth`}><circle cx="340" cy="250" r="192"/></clipPath></defs>
+ <ellipse cx="340" cy="250" rx="268" ry="209" fill="none" stroke="#c6a875" stroke-opacity=".14" transform="rotate(-22 340 250)"/>
+ <circle cx="340" cy="250" r="214" fill="none" stroke="#28cdbe" stroke-opacity=".12" stroke-dasharray="3 12"/>
+ <circle cx="340" cy="250" r="192" fill={`url(#${id}-ocean)`} stroke="#468787" stroke-opacity=".55"/>
+ <g clip-path={`url(#${id}-earth)`} fill="none" stroke="#60969f" stroke-opacity=".25"><ellipse cx="340" cy="250" rx="96" ry="192"/><ellipse cx="340" cy="250" rx="154" ry="192"/><path d="M148 250H532M163 175H517M163 325H517M203 110H477M203 390H477M340 58V442"/><ellipse cx="340" cy="250" rx="192" ry="85"/><path d="m182 145 35-22 41 6 22 30-17 23 20 37-16 33-21-5-7 36 22 35 7 34-20 44-22-49 1-33-22-22-5-47-25-15-18-46zm145-32 46-27 54 21 33 29 54 25-23 26-48-6-8 31-30-7-29 33-20-21-23-5-23-26 23-21zm31 118 38 6 26 43-21 61-28 26-19-48-18-43zm96 89 41 13 18 33-24 16-37-31z" fill={`url(#${id}-dots)`} stroke="none"/></g>
+ <g fill="none" stroke={`url(#${id}-arc)`} stroke-width="1.5"><path d="M425 201Q225 32 208 243M425 201Q376 50 346 135M425 201Q492 236 439 301M425 201Q292 152 277 327M425 201Q617 117 512 227"/><path d="M112 343Q258 80 549 205" stroke-dasharray="5 7"/></g>
+ <g fill="#28cdbe" stroke="#0a263c" stroke-width="4"><circle cx="425" cy="201" r="6"/><circle cx="208" cy="243" r="5"/><circle cx="346" cy="135" r="5"/><circle cx="439" cy="301" r="5"/><circle cx="277" cy="327" r="5"/><circle cx="512" cy="227" r="5"/></g>
+ <g fill="#d6e5eb" font-size="12" font-family="system-ui,sans-serif" letter-spacing="2"><text x="153" y="270">EVIDENCE</text><text x="441" y="187">RESEARCH</text><text x="264" y="353">GLOBAL REACH</text></g>
+ <path d="M60 419H180M500 80H601" stroke="#c6a875" stroke-opacity=".5"/><text x="60" y="443" fill="#9cb1c3" font-size="11" letter-spacing="2">CONCEPTUAL NETWORK / 非真实拓扑</text>
+</svg>

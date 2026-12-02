@@ -1,0 +1,20 @@
+node_modules/
+.npm-cache/
+dist/
+.astro/
+.env
+.env.*
+!.env.example
+reports/browser/*.png
+reports/browser/*.webm
+.indexnow-state.json
+
+# Local delivery artifacts and review-only captures.
+delivery/
+reports/**/*.png
+reports/**/*.webm
+sources/evidence-numeric-review.png
+
+# Local preview process files; keep reproducible test reports.
+reports/preview-*.log
+reports/preview-process.pid

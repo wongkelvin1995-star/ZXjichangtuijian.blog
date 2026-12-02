@@ -1,0 +1,651 @@
+{
+  "id": "user-price-confirmation-2026-12-01",
+  "status": "user-confirmed",
+  "confirmedAt": "2026-12-01",
+  "source": "user-statement-in-chat",
+  "sourceExcerpt": "价钱已核实",
+  "scope": "current-listed-primary-prices",
+  "notes": "用户确认当前页面列示的主参考标价；不确认旧版本价格、优惠适用性、流量冲突、当前在售或底层线路。起价仍为起价。新增或变价套餐需重新确认。",
+  "plans": [
+    {
+      "planId": "lingdong-822797eca8",
+      "pricesSha256": "49c594b2e019914945fa2f47b1a3dc9e9be6eb08e1cc98c21c538cde210d2b51"
+    },
+    {
+      "planId": "lingdong-05e1e698f2",
+      "pricesSha256": "1a4d26b450107ce50443e0d45929fc75e4fdf453a0d40f55c034eb32a901c355"
+    },
+    {
+      "planId": "lingdong-d9e4e7cdb1",
+      "pricesSha256": "d6d85873390d019262e0189ea8eb32d8fc206e97cccff214e3c98987a683e4e7"
+    },
+    {
+      "planId": "lingdong-807ef09ad7",
+      "pricesSha256": "c04eeae3ae43d85889288c3053c9472842dd98f0a41b8e92b39dde526d90e01f"
+    },
+    {
+      "planId": "lingdong-97bbdc82bd",
+      "pricesSha256": "e2840b51bac633294f10edccf0d2a671cec09c6a3623b0194f58eeb181949aeb"
+    },
+    {
+      "planId": "lingdong-6185247296",
+      "pricesSha256": "d9d1dacde094b5c4fe4c2a918d5021a72c45bcb43a229bde9478437791821bce"
+    },
+    {
+      "planId": "lingdong-ed1b1fb30c",
+      "pricesSha256": "bae480f420bd0cc9f175ec031f02b693779081d1dd8964c24a38eb92bf286d95"
+    },
+    {
+      "planId": "lingdong-313d4617ab",
+      "pricesSha256": "abd6833582a0498ad3dfbaa94ab4a2f5867c7d5ace02dcdb6f91419e31bd53b5"
+    },
+    {
+      "planId": "lingdong-bd82026cb6",
+      "pricesSha256": "4328d9e6de36d5c6b31518d8695174bc49e3aa9d0070831449d4e56f45e55c16"
+    },
+    {
+      "planId": "twilight-c7360512d7",
+      "pricesSha256": "419f9006e3b14bc41b00cdbdc8e0bf5b190e1bc108d4614ff5dcaf7af0e6c0d8"
+    },
+    {
+      "planId": "twilight-c5ef963d2a",
+      "pricesSha256": "a569105c217a6436fdcac4b8d086377cdf75a91ba841fd0f2df371d8c38b4977"
+    },
+    {
+      "planId": "twilight-424bf6079a",
+      "pricesSha256": "783e3aa12c910dec7182abae981cfb8a6dde001a572cefd8c762388b085e1eff"
+    },
+    {
+      "planId": "twilight-514c47b756",
+      "pricesSha256": "ad857ef908e21ae1c4777e95cf3edf1f25e4291e35d2ae2a78c046a2713a7cbd"
+    },
+    {
+      "planId": "twilight-7a6f700c01",
+      "pricesSha256": "a96c1d542f820cb650830cfa2326d3305b9b635cfe59fe4cc4da04fee4b1612a"
+    },
+    {
+      "planId": "twilight-256650de0a",
+      "pricesSha256": "4328d9e6de36d5c6b31518d8695174bc49e3aa9d0070831449d4e56f45e55c16"
+    },
+    {
+      "planId": "twilight-c27f1e8772",
+      "pricesSha256": "dbf1e38a1fb982cfb0c2a4c6283c90b79a5287b921cb955ac215e285ef2287ab"
+    },
+    {
+      "planId": "twilight-d33e00df9d",
+      "pricesSha256": "f51b45c7099b97184cdc4ab7d8ef66cf5167a55a5f6bf93d24f298230078dc77"
+    },
+    {
+      "planId": "twilight-50a956ec14",
+      "pricesSha256": "5a6dbc219f39169637aaf60a8ef99f01666bcc38eaf439233a4082942ff5e58b"
+    },
+    {
+      "planId": "breezenet-45da2e33a7",
+      "pricesSha256": "e2840b51bac633294f10edccf0d2a671cec09c6a3623b0194f58eeb181949aeb"
+    },
+    {
+      "planId": "breezenet-630f0211e8",
+      "pricesSha256": "d05af368dfe54fbd61c1045cd7de185bde4d26a8d23f89b122a7ca0ee3083aa5"
+    },
+    {
+      "planId": "breezenet-ed923cb8cd",
+      "pricesSha256": "6dc1e227741ae5c9ccb8cb50e11d01e1dbd15ea14635dd86ec81c2e74b74c83c"
+    },
+    {
+      "planId": "breezenet-1c85744fa7",
+      "pricesSha256": "170cd03d858e94e94cdfaeabe5cc8e9ba692579063e52546060ef99928bc2d79"
+    },
+    {
+      "planId": "breezenet-e25f10438e",
+      "pricesSha256": "0329e3b6f5bc897f9c55f197f5582f00a8c6b5dcd4b5976c2d9e796087f9cdae"
+    },
+    {
+      "planId": "breezenet-46df5f0948",
+      "pricesSha256": "10d864626ea6154bb91e8c7964e0c09af19138c244b7856ac8e86bda933eb616"
+    },
+    {
+      "planId": "breezenet-69ef78b7a2",
+      "pricesSha256": "27731b059dd43f5f492a5546bf0bc5650d95515179a3137838fb12667ff81c3b"
+    },
+    {
+      "planId": "flycat-ae6c6705db",
+      "pricesSha256": "37d7d58fe4bc49c7f1f6358d93f68af7e1a736ee3c8d98d36064175808e97271"
+    },
+    {
+      "planId": "flycat-b6e69ffda5",
+      "pricesSha256": "d05af368dfe54fbd61c1045cd7de185bde4d26a8d23f89b122a7ca0ee3083aa5"
+    },
+    {
+      "planId": "flycat-881bb696b1",
+      "pricesSha256": "87747c502049b28cdc67b98fa20da81c90a9211f9da6c806c4627e0c84268dac"
+    },
+    {
+      "planId": "flycat-7532c10426",
+      "pricesSha256": "117b84baed00269c6871517d221479dcc9be79bbe2c0aebf65e038a3e28a7d24"
+    },
+    {
+      "planId": "flycat-df32a5145d",
+      "pricesSha256": "a1f2b109fb7ad9b06a165e0b052477fc41510a1b107a77a46ad05cb60c0ce9d6"
+    },
+    {
+      "planId": "flycat-3c51962c08",
+      "pricesSha256": "3ad5e23f791d8fed1e374ac3a2749eed5311c4feb74890fb9b4d2e72b55d9086"
+    },
+    {
+      "planId": "flycat-fa978f7289",
+      "pricesSha256": "c6f555bf38f6b63a5a76294248e53b49f933fa4d0162dd02711c8c818114c45a"
+    },
+    {
+      "planId": "dalaoyun-c969c6cf86",
+      "pricesSha256": "4c1fac0787c6d27fb10760af1cb5d329d342f36df76a87ed18429ffb30bb2cb8"
+    },
+    {
+      "planId": "dalaoyun-1cadedbb8d",
+      "pricesSha256": "c5b1ff6f4142c8266db39a80cc4e50089db6bb03623d7bba3f75fb215790b580"
+    },
+    {
+      "planId": "dalaoyun-5f6042c261",
+      "pricesSha256": "77bb5c582f48b7973e572c9ffb0c4ab20ab6c3020a58c2d1356fd2b573108d20"
+    },
+    {
+      "planId": "dalaoyun-ee2043eca0",
+      "pricesSha256": "62e545e25e540bad2465d574c77ad93a9fd357da21c033f13fc1190fb506287f"
+    },
+    {
+      "planId": "dalaoyun-736ec8fa06",
+      "pricesSha256": "5de3a69fb959e69405bdd6397266f4c097684da7f5c82340366ea49fcf115b92"
+    },
+    {
+      "planId": "dalaoyun-f634c80d3f",
+      "pricesSha256": "5d6253623f69e8965a65055a42be1da9afbf7537eb44e9f8906bc1812ae1ac2e"
+    },
+    {
+      "planId": "dalaoyun-fd35e24f61",
+      "pricesSha256": "5af03cca00017fc0044fcce62a25135fa786249479ed1a9ff048b193ea13e63b"
+    },
+    {
+      "planId": "dalaoyun-61fbdd7ac0",
+      "pricesSha256": "c4b1c52192b49eceb632a2c62d499a943bd1eded54e23f3f51b98fc0de6e084e"
+    },
+    {
+      "planId": "flyv-4fc9fd7806",
+      "pricesSha256": "e2840b51bac633294f10edccf0d2a671cec09c6a3623b0194f58eeb181949aeb"
+    },
+    {
+      "planId": "flyv-f44ab9bba6",
+      "pricesSha256": "10fbeb5d52adb8dbe7cfba5b47db3a3f27f1c7f22fe22b7431402c591ae18528"
+    },
+    {
+      "planId": "flyv-ec8d8ef89c",
+      "pricesSha256": "1a4d26b450107ce50443e0d45929fc75e4fdf453a0d40f55c034eb32a901c355"
+    },
+    {
+      "planId": "flyv-3b95c72680",
+      "pricesSha256": "d15a0d75fb5b2b811f55fe3e6b36a37a722686088bd917cf165585e6ae6b240f"
+    },
+    {
+      "planId": "flyv-7f6cf955fb",
+      "pricesSha256": "363ff42418df698927e358b0802728c05a7d80e0b500a561f472e5c23d984ef3"
+    },
+    {
+      "planId": "flyv-3c6d2cad9c",
+      "pricesSha256": "f78296c8d3ea3f446d53fc221c866e48a0ad3c8eab11da737dac61f647b94f94"
+    },
+    {
+      "planId": "flyv-2b35dd5ca0",
+      "pricesSha256": "3ee87c9493e539671ba9fa9c33159238658bd0ca2991983a14c7648349db517b"
+    },
+    {
+      "planId": "flyv-4c59ee34e9",
+      "pricesSha256": "080641e28bec915e4e927bd7b716be7d26a7be82c59245eae7c8d0f9b3149332"
+    },
+    {
+      "planId": "flyv-7437266b9a",
+      "pricesSha256": "4328d9e6de36d5c6b31518d8695174bc49e3aa9d0070831449d4e56f45e55c16"
+    },
+    {
+      "planId": "wavenet-f09282240e",
+      "pricesSha256": "20207abd12dd1c8212cb235e5feee7a54f449bbf1e48620b3d7c409b0348c5b5"
+    },
+    {
+      "planId": "wavenet-9f4d8636b8",
+      "pricesSha256": "e8bdf124166b7a13fa37a48a6c396ee8e4b3487787ac92076f22e01e834b444e"
+    },
+    {
+      "planId": "wavenet-5e70230a96",
+      "pricesSha256": "0761f62176505b9d010cbe83c6a1b5d9db0b80893debfc27666cd37d570fff83"
+    },
+    {
+      "planId": "wavenet-f964e258a1",
+      "pricesSha256": "1a21fbfe3ca270ca86468c056b35fe99d594097374fb1cc1cb95646ce524f94a"
+    },
+    {
+      "planId": "wavenet-b1c0532855",
+      "pricesSha256": "6991d15243cd2eb82cf4a6d275316f64bd62f47b7d99e2f1677fc2ed5bfeadb3"
+    },
+    {
+      "planId": "wavenet-f8af3f30bb",
+      "pricesSha256": "4328d9e6de36d5c6b31518d8695174bc49e3aa9d0070831449d4e56f45e55c16"
+    },
+    {
+      "planId": "wavenet-b80743e6ba",
+      "pricesSha256": "b6645e7fa58b25332eb0b1412ef09191c4ceb11478631beb19d22ff44dcdfba1"
+    },
+    {
+      "planId": "wavenet-8304a240ab",
+      "pricesSha256": "5547b1472017bbe0d7aed9ef097fd026bc2c5372f2b8a29ace1b8da378aba4f6"
+    },
+    {
+      "planId": "wavenet-0674e43a80",
+      "pricesSha256": "df05b08742332aea3bb4300fdb2732519d7227258f7db7e030f2869c4ffd053f"
+    },
+    {
+      "planId": "invisible-b10eb082e0",
+      "pricesSha256": "419f9006e3b14bc41b00cdbdc8e0bf5b190e1bc108d4614ff5dcaf7af0e6c0d8"
+    },
+    {
+      "planId": "invisible-144084bf3e",
+      "pricesSha256": "70bed2a563ab1a1eeb4bb2a453e12f98923e7c17a9a337c8b1ec24eaffad6d78"
+    },
+    {
+      "planId": "invisible-25211a0cfd",
+      "pricesSha256": "74ea98b989127577ee888e2e575356f94a8b8ee193de2934033dc8a372b32cc6"
+    },
+    {
+      "planId": "invisible-8d1448d5b8",
+      "pricesSha256": "7273ed94a510dd7f02dcec1af6f9e1b99023d1d6f95e11e99825d1f1303bdd28"
+    },
+    {
+      "planId": "invisible-d773710fc4",
+      "pricesSha256": "30a1ac3baafa820fb88f47170715b0fa641fdef3de383c8162c34fd20cbfec76"
+    },
+    {
+      "planId": "invisible-ca5c6d524f",
+      "pricesSha256": "4328d9e6de36d5c6b31518d8695174bc49e3aa9d0070831449d4e56f45e55c16"
+    },
+    {
+      "planId": "invisible-a93ab5a5b9",
+      "pricesSha256": "6b5e1eac227ee92afa526a00210648e7bcdc42b96c2ee22564a24a163e030871"
+    },
+    {
+      "planId": "invisible-f996ac8251",
+      "pricesSha256": "09a45f20df0fa84dba0a535e0a9995868365c8a6f6f567c4161cb44efb1958c8"
+    },
+    {
+      "planId": "invisible-3b3b607fe9",
+      "pricesSha256": "ab34bd8f6dd1a63f963841260ec8ae9aca2bbca5accd7aeaf231ea4c38221506"
+    },
+    {
+      "planId": "tiziyun-300153dbae",
+      "pricesSha256": "61e77779e7ef322d1a9981223e1c48cd426d9f6a1ca455e2b5fa8411f7c474dc"
+    },
+    {
+      "planId": "tiziyun-2a555c7e55",
+      "pricesSha256": "10fbeb5d52adb8dbe7cfba5b47db3a3f27f1c7f22fe22b7431402c591ae18528"
+    },
+    {
+      "planId": "tiziyun-03a90e1b0c",
+      "pricesSha256": "dd13e403ee639ef5c2f5cf024e03d0ca24f26ea8f4cc3c9f731969507d0d5f5d"
+    },
+    {
+      "planId": "tiziyun-f56a34a84b",
+      "pricesSha256": "d15a0d75fb5b2b811f55fe3e6b36a37a722686088bd917cf165585e6ae6b240f"
+    },
+    {
+      "planId": "tiziyun-70feba318f",
+      "pricesSha256": "363ff42418df698927e358b0802728c05a7d80e0b500a561f472e5c23d984ef3"
+    },
+    {
+      "planId": "tiziyun-f0b6fe96d5",
+      "pricesSha256": "5ed388867942feb976dd73a39086d54e3bd24e53a9e16bbdc40b91272d5a6c4e"
+    },
+    {
+      "planId": "tiziyun-19cd20d527",
+      "pricesSha256": "e0388905b95b56345fceb2cec0f6dd133012b88473afaa4e2a7f353bcaef6e88"
+    },
+    {
+      "planId": "tiziyun-257029d27e",
+      "pricesSha256": "21e7207ba1a295d087d6c1a7dfe0321dfaacffdada18966937b58b653b5921aa"
+    },
+    {
+      "planId": "tiziyun-55b8f40c75",
+      "pricesSha256": "34c4c8a5d431d796642e29e5ed2217faa9088d0781f68fcf27a1ce4ea356ebf9"
+    },
+    {
+      "planId": "worryfree-8ac5ca98be",
+      "pricesSha256": "fe7ce24c797e904f69c18cf608fd8dbb611739177e546faf7b06121604d510db"
+    },
+    {
+      "planId": "worryfree-966d1b9202",
+      "pricesSha256": "74e80f5b56b2b78a7fd37c7a20f66aeb3147e289aa65b30c1d701050536295b4"
+    },
+    {
+      "planId": "worryfree-9ef4682894",
+      "pricesSha256": "c3c92b48961ff4a5172f539db3eb60905d84561fbda6a5271b38e57519c3b87d"
+    },
+    {
+      "planId": "worryfree-b2949fb897",
+      "pricesSha256": "783e3aa12c910dec7182abae981cfb8a6dde001a572cefd8c762388b085e1eff"
+    },
+    {
+      "planId": "worryfree-b065a00a64",
+      "pricesSha256": "111d2875fcb96b3decb3e43ea9841d7a98629fe4372904dca4d78153483a744c"
+    },
+    {
+      "planId": "worryfree-2dba11aed7",
+      "pricesSha256": "0d62baf6e80417520eed02ce8143e29c5986ef09bef8d29818aac068aa6704b3"
+    },
+    {
+      "planId": "worryfree-d9e2f5af4f",
+      "pricesSha256": "4f47a3dac53699735009d16015ba30e7b5b0d06efae5eacfe0dd146d93d12e17"
+    },
+    {
+      "planId": "worryfree-8370169505",
+      "pricesSha256": "aa92bd5f23c6fc9ac786e51f55a7a966a6bd1820a0a167006f03451c84adb974"
+    },
+    {
+      "planId": "worryfree-5cb0f3408c",
+      "pricesSha256": "34c4c8a5d431d796642e29e5ed2217faa9088d0781f68fcf27a1ce4ea356ebf9"
+    },
+    {
+      "planId": "firefly-c9d1573238",
+      "pricesSha256": "4c1fac0787c6d27fb10760af1cb5d329d342f36df76a87ed18429ffb30bb2cb8"
+    },
+    {
+      "planId": "firefly-b751e38005",
+      "pricesSha256": "69747c99d316f38a8a5aec0f7a1965ea5335a43390cac89a44542a4a727ea7d7"
+    },
+    {
+      "planId": "firefly-8a7843789f",
+      "pricesSha256": "c14bdf314212f2c3633a9f154637a92dba232bc7a67602ba16523881b16659cd"
+    },
+    {
+      "planId": "firefly-36f2a17105",
+      "pricesSha256": "77e2b21ffc20edfdcc9ed47ab0fba71b8b1439d362f11e4c7c95a959034b085d"
+    },
+    {
+      "planId": "firefly-ec653e8e87",
+      "pricesSha256": "e1bb4978ca5baa6a9268f602e224fafe58160a1447044f1bb8ce61a276979e0a"
+    },
+    {
+      "planId": "firefly-667561eac3",
+      "pricesSha256": "0329e3b6f5bc897f9c55f197f5582f00a8c6b5dcd4b5976c2d9e796087f9cdae"
+    },
+    {
+      "planId": "quanqiuyun-34ae979bb4",
+      "pricesSha256": "e2840b51bac633294f10edccf0d2a671cec09c6a3623b0194f58eeb181949aeb"
+    },
+    {
+      "planId": "quanqiuyun-96b7696fd5",
+      "pricesSha256": "3bf9eaa4f6cc880f6343697fc3d3c9fe6eb1eceab29bd713f1d8743c2ba97071"
+    },
+    {
+      "planId": "quanqiuyun-17a6318de4",
+      "pricesSha256": "bfe94717648d3f9ec51cb813e9578ae9e0a49cd8ff6646b880edc5750d27097c"
+    },
+    {
+      "planId": "quanqiuyun-f22b4a4809",
+      "pricesSha256": "84ccb527c5bbdb576c06c31210186f434e6b93d7f4e5f681141b229bf5311e0b"
+    },
+    {
+      "planId": "quanqiuyun-e906e8129b",
+      "pricesSha256": "59229f7c0d60fee4b148d8e526e2f0da35ee149d63bf02c3ef3d0f041661361b"
+    },
+    {
+      "planId": "quanqiuyun-c27f1e8772",
+      "pricesSha256": "0329e3b6f5bc897f9c55f197f5582f00a8c6b5dcd4b5976c2d9e796087f9cdae"
+    },
+    {
+      "planId": "quanqiuyun-d33e00df9d",
+      "pricesSha256": "82bf272b267ac6e87825ca60e2b903086b28478193bfd574806a4767f8d91030"
+    },
+    {
+      "planId": "quanqiuyun-50a956ec14",
+      "pricesSha256": "821ccefeec0534147a124bc42aeff285b6db5b96828ec961e6abd3a36d1b3703"
+    },
+    {
+      "planId": "quanqiuyun-9baa5ce63c",
+      "pricesSha256": "34c4c8a5d431d796642e29e5ed2217faa9088d0781f68fcf27a1ce4ea356ebf9"
+    },
+    {
+      "planId": "v2yun-86f1977bdb",
+      "pricesSha256": "c16882e2b34213182c6cd4022226f5c8913ffae2202ebcc948938f6507065594"
+    },
+    {
+      "planId": "v2yun-b3d66b9b47",
+      "pricesSha256": "8563c7e909cafedfb6c767a8de55f3d85a4c7661c79055f673441d79d62b5254"
+    },
+    {
+      "planId": "v2yun-51f59fab30",
+      "pricesSha256": "94181600964d48afd6d59a2813d00d75f8171d5832322e03549252e4b4fef7bb"
+    },
+    {
+      "planId": "v2yun-7fa21e9a66",
+      "pricesSha256": "aed3c23475446561f8ff9c999e53f2c64297f431d5fdd3c3a18725401c0d3dfc"
+    },
+    {
+      "planId": "v2yun-5534d7fdb0",
+      "pricesSha256": "bcbecafbb70deed356d9851fc7d8cc797f0352cdb912ff35df40e139c03b566b"
+    },
+    {
+      "planId": "v2yun-48f54273d4",
+      "pricesSha256": "49a040ae6e87919cc6453ac8d1b7a2121f1ae275ba11f926fe395e863de2ec67"
+    },
+    {
+      "planId": "v2yun-ed534327e4",
+      "pricesSha256": "ca39571193564130f2810d29eadbbc4b227f797e3060540fa36c6274dad5f9c0"
+    },
+    {
+      "planId": "v2yun-13516dc047",
+      "pricesSha256": "0329e3b6f5bc897f9c55f197f5582f00a8c6b5dcd4b5976c2d9e796087f9cdae"
+    },
+    {
+      "planId": "v2yun-bda6a4f4ba",
+      "pricesSha256": "3051127fba7020e78a310d8e5829ccf8085eb54ffae0e4ad4a46d59a5df57381"
+    },
+    {
+      "planId": "v2yun-90cf8b683c",
+      "pricesSha256": "3209530519e444a7327948805762f6ddabd0c5c83678ccda394307c26ab28675"
+    },
+    {
+      "planId": "u1s1-e4f24d503b",
+      "pricesSha256": "4c1fac0787c6d27fb10760af1cb5d329d342f36df76a87ed18429ffb30bb2cb8"
+    },
+    {
+      "planId": "u1s1-d871d60910",
+      "pricesSha256": "3bf9eaa4f6cc880f6343697fc3d3c9fe6eb1eceab29bd713f1d8743c2ba97071"
+    },
+    {
+      "planId": "u1s1-bb5480ac84",
+      "pricesSha256": "bfe94717648d3f9ec51cb813e9578ae9e0a49cd8ff6646b880edc5750d27097c"
+    },
+    {
+      "planId": "u1s1-7092c80af0",
+      "pricesSha256": "84ccb527c5bbdb576c06c31210186f434e6b93d7f4e5f681141b229bf5311e0b"
+    },
+    {
+      "planId": "u1s1-d715e1c9bb",
+      "pricesSha256": "59229f7c0d60fee4b148d8e526e2f0da35ee149d63bf02c3ef3d0f041661361b"
+    },
+    {
+      "planId": "u1s1-d6e8c61cdf",
+      "pricesSha256": "d6ea1ef1f821c1bf1d73c8ed82ba12d2a08b76331ee3c45bcd99d3fc79066fc3"
+    },
+    {
+      "planId": "sogo-569520dfa4",
+      "pricesSha256": "86b2ed0af787d3745efc8e56cfe4851d81caa45fc411223f0bf0f936781b762b"
+    },
+    {
+      "planId": "sogo-9026a0014f",
+      "pricesSha256": "da9235c782c475912748d00f3aef236b854c218fdc2138f51297c6e9c3d54aa0"
+    },
+    {
+      "planId": "sogo-c5ef963d2a",
+      "pricesSha256": "69747c99d316f38a8a5aec0f7a1965ea5335a43390cac89a44542a4a727ea7d7"
+    },
+    {
+      "planId": "sogo-e232939f85",
+      "pricesSha256": "c14bdf314212f2c3633a9f154637a92dba232bc7a67602ba16523881b16659cd"
+    },
+    {
+      "planId": "sogo-4d15aa8abe",
+      "pricesSha256": "3601c7b288b7308bbb83fb626c70bb786af7e115653ab97ec0d4a6f2d9cb99f9"
+    },
+    {
+      "planId": "sogo-745e12ae1e",
+      "pricesSha256": "e1bb4978ca5baa6a9268f602e224fafe58160a1447044f1bb8ce61a276979e0a"
+    },
+    {
+      "planId": "sogo-20d4a35e0f",
+      "pricesSha256": "0c31336a22e1e2893b60866e68c397ae73b2bfde6bc97a1ad6278360af765751"
+    },
+    {
+      "planId": "sogo-9a18b3d419",
+      "pricesSha256": "9b324489ab055aa3c323b2700f6029ad3ff96e1ccb0cbf2533e47304cccd38d4"
+    },
+    {
+      "planId": "sogo-5cbd603181",
+      "pricesSha256": "043b1e3c07763575804d39eb5c17409dbdec3b80ef4f807d92e60e028e55d5da"
+    },
+    {
+      "planId": "sogo-a543748259",
+      "pricesSha256": "32b1a9d66cc4ddfacfde94afbe71cdbc63b3a8c107bb3f47e520713ff796d656"
+    },
+    {
+      "planId": "kuajie-8c9c5d4ebf",
+      "pricesSha256": "4c1fac0787c6d27fb10760af1cb5d329d342f36df76a87ed18429ffb30bb2cb8"
+    },
+    {
+      "planId": "kuajie-1c0ae79ab8",
+      "pricesSha256": "36ec82989c620e30afe97e71ddd60e6351ceab2ccd82827a04e9ad27f7896aed"
+    },
+    {
+      "planId": "kuajie-18c8947c96",
+      "pricesSha256": "ea3b445fab110e89cf22c00649b5c57112eb0ba4c581f9faa2cdc2ae973ce13c"
+    },
+    {
+      "planId": "kuajie-3e3fe45224",
+      "pricesSha256": "8bdbd584c5b99868e8c6b34238295830e9f159e2a991d85f356cc774b10d1bfa"
+    },
+    {
+      "planId": "kuajie-79edebec62",
+      "pricesSha256": "f0a98d9265aa90a016d624e67df14daee6e1ee44358ed70a5a0374a6face360a"
+    },
+    {
+      "planId": "kuajie-0658ab0ccd",
+      "pricesSha256": "a87d8bfbc29f747f4826290e9a16785264cf1ebb4f13410d96147968eb30c4d6"
+    },
+    {
+      "planId": "kuajie-f1d4fb3eba",
+      "pricesSha256": "10d864626ea6154bb91e8c7964e0c09af19138c244b7856ac8e86bda933eb616"
+    },
+    {
+      "planId": "flashleap-07273aa045",
+      "pricesSha256": "4c1fac0787c6d27fb10760af1cb5d329d342f36df76a87ed18429ffb30bb2cb8"
+    },
+    {
+      "planId": "flashleap-43d55f6e34",
+      "pricesSha256": "70bed2a563ab1a1eeb4bb2a453e12f98923e7c17a9a337c8b1ec24eaffad6d78"
+    },
+    {
+      "planId": "flashleap-57509eb373",
+      "pricesSha256": "95f0349a87f0f4a97dd6548d3f8b8d8bd4442efb4cf5cb6ec890498746ad3c41"
+    },
+    {
+      "planId": "flashleap-76cf17e194",
+      "pricesSha256": "4fa5f247b1d15eb8c3f82590b9f1e9cf5d27bd58fb448e6c9c953dd9c74c8032"
+    },
+    {
+      "planId": "flashleap-15188bf14c",
+      "pricesSha256": "08f26e8795c6bba183cbc5255b1551a7c577053e9598345f39a6667fa9999ab8"
+    },
+    {
+      "planId": "civet-e8cd8d3de4",
+      "pricesSha256": "0ccb9ec2969de2ffd55a3b1ba5157ddc302290e3da14bb49dff129f7e9a457b4"
+    },
+    {
+      "planId": "civet-5263293fc2",
+      "pricesSha256": "cd4e298e05eda502bf3c3fdeb9806bf766ab6e8e51bdaafe033cbb7c5e7d39ba"
+    },
+    {
+      "planId": "civet-f69fd26346",
+      "pricesSha256": "c005dc1487fcca08effbd7b19bc4c94ddd3c754504812f286f0b4f20dee21d31"
+    },
+    {
+      "planId": "civet-5ec4c5f2ec",
+      "pricesSha256": "0329e3b6f5bc897f9c55f197f5582f00a8c6b5dcd4b5976c2d9e796087f9cdae"
+    },
+    {
+      "planId": "civet-0285046380",
+      "pricesSha256": "ede031ae265e1fb7f616b94c494ebdb4ad5a0c08e56cb0fe07fa923adf3286b5"
+    },
+    {
+      "planId": "civet-45823f9038",
+      "pricesSha256": "319f1169a15b471509a1e1d8b2995bc9fdde53251380cb4d57c2818b9f61146a"
+    },
+    {
+      "planId": "lightspeed-34ae979bb4",
+      "pricesSha256": "fe9817e2784fdb7ef461b4c5066a25cc855825b242643f9178c984b8d81bd34f"
+    },
+    {
+      "planId": "lightspeed-6f2e35e796",
+      "pricesSha256": "956d901117810f523304e7f5119101fbe2d6cf9915d87396dc9053592d43f4f2"
+    },
+    {
+      "planId": "lightspeed-d599e95914",
+      "pricesSha256": "59a67da583c87df0cd556b5928288b474e8a6df6708a0a6e237bc4013ce845d3"
+    },
+    {
+      "planId": "lightspeed-7584516c1e",
+      "pricesSha256": "269a302fac437350aec7d4f238b432be5ee2d8aec0b81d251e577f3c3f015109"
+    },
+    {
+      "planId": "lightspeed-3a656de2c6",
+      "pricesSha256": "77e004ec55983a465cded6cdbf067aca65f0c79702eb181a11f73cf0d05f05c1"
+    },
+    {
+      "planId": "lightspeed-10f80fcc41",
+      "pricesSha256": "75f3eead5bbd36c7102f602bb71cf99a070bdc21e97d218e1c7faf1f2b8b2ffa"
+    },
+    {
+      "planId": "lightspeed-d1072b1108",
+      "pricesSha256": "7651f4ad14af4c5d559661c5015dc65fd9544253d4381edc65797b2a2c7a6094"
+    },
+    {
+      "planId": "stardream-c549ee5fc8",
+      "pricesSha256": "f3cfa0547c5005530e4e6f68984f3742a0a85269c377238cca55e477e825c1b0"
+    },
+    {
+      "planId": "stardream-bf5b2bc970",
+      "pricesSha256": "956d901117810f523304e7f5119101fbe2d6cf9915d87396dc9053592d43f4f2"
+    },
+    {
+      "planId": "stardream-ba5e438adf",
+      "pricesSha256": "7ac8de39b32ae3ee186daed73a9ac2f745ab9ff8713c99f9ab40fffc2eb12545"
+    },
+    {
+      "planId": "stardream-0837c13697",
+      "pricesSha256": "52931a46c9a7ef26da1f52e23215838f6a2d833416e50b9da60c962d14dc39c3"
+    },
+    {
+      "planId": "stardream-0687f64cbc",
+      "pricesSha256": "f106a5dfb0ce06599e619ede8e278609eb0ca9987c902534533c9f876dc50f06"
+    },
+    {
+      "planId": "stardream-7c7eea9c69",
+      "pricesSha256": "796dbd28dcaba9f108485e09c845dd843f608e77c4c6179a25f7a222b4f36bd0"
+    },
+    {
+      "planId": "stardream-fe4dc074f5",
+      "pricesSha256": "802cbade7a70510ee7a31a720afd54d245c892414e98897ce72f7eda9a438eb7"
+    },
+    {
+      "planId": "stardream-5cbcc6730f",
+      "pricesSha256": "bc2b51bbe9efb9d29e30b9e2f8263debb644f1c4dfb53790ce3c021b29183215"
+    },
+    {
+      "planId": "stardream-fa978f7289",
+      "pricesSha256": "7651f4ad14af4c5d559661c5015dc65fd9544253d4381edc65797b2a2c7a6094"
+    }
+  ]
+}

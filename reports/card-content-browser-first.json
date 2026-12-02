@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-02",
+  "checks": [
+    {
+      "name": "首页可抓取IEPL价值与9款确认范围",
+      "passed": true
+    },
+    {
+      "name": "首页6家推广地址及原详情链接保持正确",
+      "passed": true
+    },
+    {
+      "name": "iepl候选顺序、核心套餐与客户端资料",
+      "passed": true
+    },
+    {
+      "name": "iepl注册入口与新窗口推广标记",
+      "passed": true
+    },
+    {
+      "name": "iepl核心资料和注册链接存在原始HTML",
+      "passed": true
+    },
+    {
+      "name": "iplc候选顺序、核心套餐与客户端资料",
+      "passed": true
+    },
+    {
+      "name": "iplc注册入口与新窗口推广标记",
+      "passed": true
+    },
+    {
+      "name": "iplc核心资料和注册链接存在原始HTML",
+      "passed": true
+    },
+    {
+      "name": "/ 320px布局及触控目标",
+      "passed": true
+    },
+    {
+      "name": "/iepl/ 320px布局及触控目标",
+      "passed": true
+    },
+    {
+      "name": "/iplc/ 320px布局及触控目标",
+      "passed": true
+    },
+    {
+      "name": "/ 375px布局及触控目标",
+      "passed": true
+    },
+    {
+      "name": "/iepl/ 375px布局及触控目标",
+      "passed": true
+    },
+    {
+      "name": "/iplc/ 375px布局及触控目标",
+      "passed": true
+    },
+    {
+      "name": "/ 390px布局及触控目标",
+      "passed": true
+    },
+    {
+      "name": "/iepl/ 390px布局及触控目标",
+      "passed": true
+    },
+    {
+      "name": "/iplc/ 390px布局及触控目标",
+      "passed": true
+    },
+    {
+      "name": "/ 768px布局及触控目标",
+      "passed": true
+    },
+    {
+      "name": "/iepl/ 768px布局及触控目标",
+      "passed": true
+    },
+    {
+      "name": "/iplc/ 768px布局及触控目标",
+      "passed": true
+    },
+    {
+      "name": "/ 1024px布局及触控目标",
+      "passed": true
+    },
+    {
+      "name": "/iepl/ 1024px布局及触控目标",
+      "passed": true
+    },
+    {
+      "name": "/iplc/ 1024px布局及触控目标",
+      "passed": true
+    },
+    {
+      "name": "/ 1440px布局及触控目标",
+      "passed": true
+    },
+    {
+      "name": "/iepl/ 1440px布局及触控目标",
+      "passed": true
+    },
+    {
+      "name": "/iplc/ 1440px布局及触控目标",
+      "passed": true
+    },
+    {
+      "name": "/ 1920px布局及触控目标",
+      "passed": true
+    },
+    {
+      "name": "/iepl/ 1920px布局及触控目标",
+      "passed": true
+    },
+    {
+      "name": "/iplc/ 1920px布局及触控目标",
+      "passed": true
+    },
+    {
+      "name": "/ WCAG A/AA可访问性",
+      "passed": false,
+      "error": "Please use browser.newContext()\n Please check out https://github.com/dequelabs/axe-core-npm/blob/develop/packages/playwright/error-handling.md"
+    },
+    {
+      "name": "/iepl/ WCAG A/AA可访问性",
+      "passed": false,
+      "error": "Please use browser.newContext()\n Please check out https://github.com/dequelabs/axe-core-npm/blob/develop/packages/playwright/error-handling.md"
+    },
+    {
+      "name": "/iplc/ WCAG A/AA可访问性",
+      "passed": false,
+      "error": "Please use browser.newContext()\n Please check out https://github.com/dequelabs/axe-core-npm/blob/develop/packages/playwright/error-handling.md"
+    },
+    {
+      "name": "IPLC注册入口键盘可达",
+      "passed": true
+    },
+    {
+      "name": "品牌目录不扩大首页价值文案与推广按钮范围",
+      "passed": true
+    },
+    {
+      "name": "无浏览器脚本异常",
+      "passed": true
+    }
+  ],
+  "pageErrors": [],
+  "accessibility": [],
+  "externalNavigation": false,
+  "browser": "158.0.4370.45",
+  "passed": 32,
+  "failed": 3
+}

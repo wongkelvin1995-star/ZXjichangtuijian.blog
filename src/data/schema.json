@@ -1,0 +1,260 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://zxjichangtuijian.blog/internal/data-schema.json",
+  "title": "专线机场推荐资料导入契约",
+  "description": "内部资料schema；运行时导入器与data-tests执行来源、必填字段、数量及证据约束。null表示未知，不能显示为0。",
+  "$defs": {
+    "priceVerification": {
+      "type": "object",
+      "required": [
+        "status",
+        "confirmedAt"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "user-confirmed",
+            "needs-review"
+          ]
+        },
+        "confirmedAt": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "scope": {
+          "type": "string"
+        }
+      }
+    },
+    "nullableNumber": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "lineType": {
+      "enum": [
+        "IEPL",
+        "IPLC",
+        "mixed",
+        "transit",
+        "direct",
+        "other",
+        "unknown"
+      ]
+    },
+    "evidenceStatus": {
+      "enum": [
+        "independent-verified",
+        "official-claimed",
+        "third-party-reference",
+        "conflicting",
+        "unknown",
+        "user-confirmed"
+      ]
+    },
+    "brand": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "order",
+        "promoUrl",
+        "coupon",
+        "discount",
+        "lineClaim",
+        "lineType",
+        "evidenceStatus",
+        "regions",
+        "sourceUrls",
+        "observedAt",
+        "priceVerification"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "order": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 20
+        },
+        "promoUrl": {
+          "type": "string",
+          "format": "uri"
+        },
+        "promoEnabled": {
+          "type": "boolean"
+        },
+        "coupon": {
+          "type": "string"
+        },
+        "discount": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "exclusiveMinimum": 0,
+          "maximum": 1
+        },
+        "lineType": {
+          "$ref": "#/$defs/lineType"
+        },
+        "evidenceStatus": {
+          "$ref": "#/$defs/evidenceStatus"
+        },
+        "regions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "sourceUrls": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "priceVerification": {
+          "$ref": "#/$defs/priceVerification"
+        }
+      }
+    },
+    "plan": {
+      "type": "object",
+      "required": [
+        "id",
+        "brandId",
+        "name",
+        "trafficLabel",
+        "trafficGb",
+        "trafficKind",
+        "prices",
+        "evidenceType",
+        "discountApplicable",
+        "sourceNote",
+        "priceVerification"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "brandId": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "trafficGb": {
+          "$ref": "#/$defs/nullableNumber"
+        },
+        "trafficKind": {
+          "enum": [
+            "monthly",
+            "total",
+            "unknown"
+          ]
+        },
+        "prices": {
+          "type": "object",
+          "required": [
+            "monthly",
+            "quarterly",
+            "halfYear",
+            "yearly",
+            "twoYear",
+            "threeYear",
+            "oneTime"
+          ],
+          "additionalProperties": {
+            "$ref": "#/$defs/nullableNumber"
+          }
+        },
+        "evidenceType": {
+          "$ref": "#/$defs/lineType"
+        },
+        "discountApplicable": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "priceVerification": {
+          "$ref": "#/$defs/priceVerification"
+        }
+      }
+    },
+    "lineEvidence": {
+      "type": "object",
+      "required": [
+        "id",
+        "brandId",
+        "planId",
+        "nodeId",
+        "type",
+        "scope",
+        "status",
+        "sourceUrl",
+        "sourceExcerpt",
+        "observedAt",
+        "checkedAt",
+        "notes"
+      ],
+      "properties": {
+        "type": {
+          "$ref": "#/$defs/lineType"
+        },
+        "scope": {
+          "enum": [
+            "brand-claim",
+            "plan",
+            "route",
+            "node"
+          ]
+        },
+        "status": {
+          "$ref": "#/$defs/evidenceStatus"
+        },
+        "planId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "nodeId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sourceUrl": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "observedAt": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "checkedAt": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    }
+  }
+}

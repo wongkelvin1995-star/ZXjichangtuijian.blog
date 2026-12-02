@@ -1,0 +1,24 @@
+[
+  {
+    "id": "lingdong-iepl-user-confirmation-2026-12-01",
+    "brandId": "lingdong",
+    "type": "IEPL",
+    "status": "user-confirmed",
+    "scope": "all-listed-plans",
+    "confirmedAt": "2026-12-01",
+    "sourceType": "user-confirmation",
+    "sourceExcerpt": "线路验证灵动云 全是IEPL专线",
+    "planIds": [
+      "lingdong-822797eca8",
+      "lingdong-05e1e698f2",
+      "lingdong-d9e4e7cdb1",
+      "lingdong-807ef09ad7",
+      "lingdong-97bbdc82bd",
+      "lingdong-6185247296",
+      "lingdong-ed1b1fb30c",
+      "lingdong-313d4617ab",
+      "lingdong-bd82026cb6"
+    ],
+    "notes": "用户明确确认灵动云全部现有套餐为IEPL专线。确认范围绑定本次已列套餐；不扩展至其他品牌、客户端权益或实测性能，也不标为本站独立技术/合同验证。"
+  }
+]

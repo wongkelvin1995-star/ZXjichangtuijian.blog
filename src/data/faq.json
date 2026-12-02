@@ -1,0 +1,362 @@
+[
+  {
+    "id": "faq-01",
+    "question": "专线机场是什么意思？",
+    "answer": "通常指宣传或提供专用跨境承载线路的代理服务，具体范围必须按套餐证据判断。",
+    "category": "knowledge"
+  },
+  {
+    "id": "faq-02",
+    "question": "IEPL是什么？",
+    "answer": "国际以太网专线，具体技术交付和合同范围以运营商资料为准。",
+    "category": "knowledge"
+  },
+  {
+    "id": "faq-03",
+    "question": "IPLC是什么？",
+    "answer": "国际私用电路，用于跨境专用连接，具体交付方式看运营商服务。",
+    "category": "knowledge"
+  },
+  {
+    "id": "faq-04",
+    "question": "IEPL一定比IPLC快吗？",
+    "answer": "不一定，端到端性能还受容量、拥塞、路由和终端影响。",
+    "category": "knowledge"
+  },
+  {
+    "id": "faq-05",
+    "question": "专线与中转是否互斥？",
+    "answer": "不一定，代理服务可能同时有中转及专用承载区段。",
+    "category": "knowledge"
+  },
+  {
+    "id": "faq-06",
+    "question": "专线一定是独享带宽吗？",
+    "answer": "不能由名称推断，须查看合同或套餐明确的容量条款。",
+    "category": "knowledge"
+  },
+  {
+    "id": "faq-07",
+    "question": "BGP能证明专线吗？",
+    "answer": "不能，BGP是路由协议，不能单独证明承载线路。",
+    "category": "knowledge"
+  },
+  {
+    "id": "faq-08",
+    "question": "低延迟能证明专线吗？",
+    "answer": "不能，延迟只是测量结果。",
+    "category": "knowledge"
+  },
+  {
+    "id": "faq-09",
+    "question": "专线一定不会断线吗？",
+    "answer": "不会有这样的普遍保证，仍可能维护、拥塞或故障。",
+    "category": "knowledge"
+  },
+  {
+    "id": "faq-10",
+    "question": "如何识别全线专线？",
+    "answer": "核对所有适用套餐及线路的明确来源，缺少覆盖证据就不宣称全线。",
+    "category": "knowledge"
+  },
+  {
+    "id": "faq-11",
+    "question": "哪些品牌属于专线？",
+    "answer": "查看本站套餐级证据表，按确认范围区分，不将20家全部认定为专线。",
+    "category": "knowledge"
+  },
+  {
+    "id": "faq-12",
+    "question": "编辑推荐第一代表最快吗？",
+    "answer": "不代表，编辑顺序和性能排序独立，并披露推广关系。",
+    "category": "knowledge"
+  },
+  {
+    "id": "faq-13",
+    "question": "品牌官网宣传能作为证据吗？",
+    "answer": "能作为品牌声明，但不等于独立验证。",
+    "category": "knowledge"
+  },
+  {
+    "id": "faq-14",
+    "question": "第三方档案是否就是官方资料？",
+    "answer": "不是，应记录原始来源及是否独立。",
+    "category": "knowledge"
+  },
+  {
+    "id": "faq-15",
+    "question": "能否用域名注册日认定运营年限？",
+    "answer": "不能，只能作为辅助线索。",
+    "category": "knowledge"
+  },
+  {
+    "id": "faq-16",
+    "question": "品牌名称变更如何处理？",
+    "answer": "保留别名和有证据的连续性，不能自动继承历史。",
+    "category": "knowledge"
+  },
+  {
+    "id": "faq-17",
+    "question": "如何比较两家不同线路套餐？",
+    "answer": "先对齐实际线路范围、周期、流量、设备权限，再比较价格与性能。",
+    "category": "knowledge"
+  },
+  {
+    "id": "faq-18",
+    "question": "未知线路为什么不显示为普通线路？",
+    "answer": "未知不等于已证实的普通线路。",
+    "category": "knowledge"
+  },
+  {
+    "id": "faq-19",
+    "question": "为什么不显示全部品牌速度排名？",
+    "answer": "缺乏同条件、足够样本的测量时排名会误导。",
+    "category": "knowledge"
+  },
+  {
+    "id": "faq-20",
+    "question": "什么是线路证据等级？",
+    "answer": "按独立技术证据、可追溯官方声明、第三方参考及未知区分，不等同速度评分。",
+    "category": "knowledge"
+  },
+  {
+    "id": "faq-21",
+    "question": "最低年付折月怎么计算？",
+    "answer": "年付总额除以12，同时注明一次性实付金额。",
+    "category": "prices"
+  },
+  {
+    "id": "faq-22",
+    "question": "折月价就是月付价吗？",
+    "answer": "不是，折月价只是周期成本换算。",
+    "category": "prices"
+  },
+  {
+    "id": "faq-23",
+    "question": "8折优惠码怎样计算？",
+    "answer": "适用且未叠加优惠时用标价乘0.8，最终以结算为准。",
+    "category": "prices"
+  },
+  {
+    "id": "faq-24",
+    "question": "优惠码能否用于所有套餐？",
+    "answer": "不能默认，需核对具体周期、档位及活动限制。",
+    "category": "prices"
+  },
+  {
+    "id": "faq-25",
+    "question": "星岛梦优惠码是多少折？",
+    "answer": "现有资料仅确认指定码nmw888，公开参考9折，实际比例未由用户确认。",
+    "category": "prices"
+  },
+  {
+    "id": "faq-26",
+    "question": "十元能买到专线机场吗？",
+    "answer": "取决于当前有证据的具体套餐；无匹配就显示无匹配。",
+    "category": "prices"
+  },
+  {
+    "id": "faq-27",
+    "question": "一次性流量包等于每月流量吗？",
+    "answer": "不等于，一次性通常是总量，期限需核对。",
+    "category": "prices"
+  },
+  {
+    "id": "faq-28",
+    "question": "流量倍率是什么意思？",
+    "answer": "实际扣除的套餐流量相对用量的倍数，具体计费规则以套餐为准。",
+    "category": "prices"
+  },
+  {
+    "id": "faq-29",
+    "question": "大流量一定更划算吗？",
+    "answer": "需要结合使用量、周期、倍率和线路权限。",
+    "category": "prices"
+  },
+  {
+    "id": "faq-30",
+    "question": "是否建议直接年付？",
+    "answer": "先确认稳定性、退款条款和预算，不能仅因折月低而建议长期预付。",
+    "category": "prices"
+  },
+  {
+    "id": "faq-31",
+    "question": "延迟是什么？",
+    "answer": "通常是请求往返或特定探测耗时，应注明测量方法。",
+    "category": "tests"
+  },
+  {
+    "id": "faq-32",
+    "question": "丢包率怎么计算？",
+    "answer": "同一探测定义下失败探测次数除以总次数，HTTP失败不直接叫网络丢包。",
+    "category": "tests"
+  },
+  {
+    "id": "faq-33",
+    "question": "抖动是什么？",
+    "answer": "延迟波动的统计指标，必须注明计算定义。",
+    "category": "tests"
+  },
+  {
+    "id": "faq-34",
+    "question": "如何看下载速度？",
+    "answer": "看Mbps或MB/s单位、目标服务器、线程及测试时间。",
+    "category": "tests"
+  },
+  {
+    "id": "faq-35",
+    "question": "上传速度能由下载速度推算吗？",
+    "answer": "不能，必须单独测量。",
+    "category": "tests"
+  },
+  {
+    "id": "faq-36",
+    "question": "超时节点应删除吗？",
+    "answer": "不能从失败率分母删除；延迟统计仅使用有效样本并单列失败数。",
+    "category": "tests"
+  },
+  {
+    "id": "faq-37",
+    "question": "晚高峰怎么定义？",
+    "answer": "记录测试所在地时区和实际时间窗口，不预设所有地区同一高峰。",
+    "category": "tests"
+  },
+  {
+    "id": "faq-38",
+    "question": "节点在线率能否由历史截图得出？",
+    "answer": "不能，截图仅证明当时的测试样本结果。",
+    "category": "tests"
+  },
+  {
+    "id": "faq-39",
+    "question": "怎样确认全球节点覆盖？",
+    "answer": "使用有来源的地区清单，历史覆盖不当作实时在线。",
+    "category": "tests"
+  },
+  {
+    "id": "faq-40",
+    "question": "测试图需要隐藏什么？",
+    "answer": "IP、账号、订阅令牌、二维码、个人位置等敏感信息。",
+    "category": "tests"
+  },
+  {
+    "id": "faq-41",
+    "question": "Clash支持专线吗？",
+    "answer": "客户端协议支持和服务商承载线路是两件事，核对订阅权益。",
+    "category": "clients"
+  },
+  {
+    "id": "faq-42",
+    "question": "Shadowrocket支持所有专线套餐吗？",
+    "answer": "不一定，需确认具体套餐的订阅格式与授权。",
+    "category": "clients"
+  },
+  {
+    "id": "faq-43",
+    "question": "Windows可用等于iOS可用吗？",
+    "answer": "不等于，设备支持须单独核对。",
+    "category": "clients"
+  },
+  {
+    "id": "faq-44",
+    "question": "V2Ray或SS能证明线路类型吗？",
+    "answer": "不能，协议不证明底层传输网络。",
+    "category": "clients"
+  },
+  {
+    "id": "faq-45",
+    "question": "Hysteria2一定更快吗？",
+    "answer": "不一定，性能取决于具体网络、配置和测试条件。",
+    "category": "clients"
+  },
+  {
+    "id": "faq-46",
+    "question": "能直接下载第三方客户端吗？",
+    "answer": "使用经核实的官方发布入口，不提供未经核实的安装包。",
+    "category": "clients"
+  },
+  {
+    "id": "faq-47",
+    "question": "订阅链接能公开吗？",
+    "answer": "不能公开账户专属链接、令牌或二维码。",
+    "category": "clients"
+  },
+  {
+    "id": "faq-48",
+    "question": "游戏选专线看什么？",
+    "answer": "优先看目标服务器的延迟、抖动和丢包实测。",
+    "category": "scenarios"
+  },
+  {
+    "id": "faq-49",
+    "question": "4K视频选套餐看什么？",
+    "answer": "核对实际吞吐、流量预算、设备及服务可用性。",
+    "category": "scenarios"
+  },
+  {
+    "id": "faq-50",
+    "question": "办公专线选购有什么重点？",
+    "answer": "权限、隐私、服务条款、网络稳定性及合规需求。",
+    "category": "scenarios"
+  },
+  {
+    "id": "faq-51",
+    "question": "学生适合什么套餐？",
+    "answer": "先按真实预算与流量需求筛选，避免被低折月价诱导超预算。",
+    "category": "scenarios"
+  },
+  {
+    "id": "faq-52",
+    "question": "Netflix或YouTube一定可用吗？",
+    "answer": "不能保证，地区、服务条款、账号及网络均会影响结果。",
+    "category": "scenarios"
+  },
+  {
+    "id": "faq-53",
+    "question": "ChatGPT可用性可以长期保证吗？",
+    "answer": "不能，具体使用须符合服务条款及当地法律。",
+    "category": "scenarios"
+  },
+  {
+    "id": "faq-54",
+    "question": "专线机场是否一定安全？",
+    "answer": "不是，线路类别不能证明数据处理方式或运营方可信度。",
+    "category": "governance"
+  },
+  {
+    "id": "faq-55",
+    "question": "如何降低长期购买风险？",
+    "answer": "核对运营证据、服务条款、退款与短周期体验条件。",
+    "category": "governance"
+  },
+  {
+    "id": "faq-56",
+    "question": "如何看待第三方历史测速？",
+    "answer": "保留日期、工具、网络环境与来源，不冒充本站实测。",
+    "category": "governance"
+  },
+  {
+    "id": "faq-57",
+    "question": "2026年度归档会被2027替换吗？",
+    "answer": "不会，保留独立URL及实际历史数据。",
+    "category": "governance"
+  },
+  {
+    "id": "faq-58",
+    "question": "2027年度推荐现在能称为年度实测吗？",
+    "answer": "不能，2026年底只能发布展望及已发生的历史资料。",
+    "category": "governance"
+  },
+  {
+    "id": "faq-59",
+    "question": "本站如何纠错？",
+    "answer": "使用联系入口提交来源，编辑复核后记录实质性变更。",
+    "category": "governance"
+  },
+  {
+    "id": "faq-60",
+    "question": "Bing能保证本站收录和前三吗？",
+    "answer": "不能，技术与内容优化提高可发现性及竞争力，不保证搜索结果。",
+    "category": "governance"
+  }
+]

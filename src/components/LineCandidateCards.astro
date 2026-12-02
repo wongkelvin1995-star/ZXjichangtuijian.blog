@@ -1,0 +1,59 @@
+---
+import type {Brand,Plan} from '../lib/site';
+import {brandPlans} from '../lib/site';
+import {money} from '../lib/core';
+import {isUserConfirmedLine} from '../lib/line-evidence';
+import {hasLineValue} from '../lib/line-value';
+import LineValue from './LineValue.astro';
+import {researchByBrandId} from '../lib/brand-research';
+const {candidates}=Astro.props as {candidates:Brand[]};
+const cycles=[['yearly','年付总额'],['monthly','月付'],['oneTime','一次性']] as const;
+const lowestPlan=(brandId:string,cycle:keyof Plan['prices'])=>brandPlans(brandId)
+  .filter(p=>p.prices[cycle]!==null)
+  .sort((first,second)=>first.prices[cycle]!-second.prices[cycle]!)[0];
+---
+<div class="four-col candidate-grid">
+  {candidates.map(b=>{
+    const examples=cycles.map(([cycle,label])=>({cycle,label,plan:lowestPlan(b.id,cycle)}));
+    const recorded=examples.flatMap(item=>item.plan?[item.plan]:[]);
+    const pricesConfirmed=recorded.length>0&&recorded.every(p=>p.priceVerification.status==='user-confirmed');
+    return <article class="surface candidate-card" data-line-candidate={b.id}>
+      <header><h3><a href={`/brands/${b.id}/`}>{b.name}</a></h3><p class="positioning">{b.positioning}</p></header>
+      {hasLineValue(b.id)?<LineValue brand={b}/>:<div class="candidate-line"><strong>线路资料</strong><p>{b.lineClaim}</p><span class:list={['tag',{muted:!isUserConfirmedLine(b.evidenceStatus)}]}>{isUserConfirmedLine(b.evidenceStatus)?'用户确认 · 当前收录套餐':'第三方历史 / 宣传'}</span></div>}
+      <dl class="candidate-plans">{examples.map(({cycle,label,plan})=><div><dt>{label}</dt><dd>{plan?<><strong>{money(plan.prices[cycle])}{plan.rawPriceLabels?.[cycle]?.includes('+')?' 起':''}</strong><span>{plan.name} · {plan.trafficLabel}</span>{cycle==='yearly'&&<small>一次付清，非月付</small>}</>:<span>未记录该周期价格</span>}</dd></div>)}</dl>
+      <p class="candidate-price-note">{pricesConfirmed?'所列标价已由用户核实':'标价待复核'}；活动与在售状态以结算为准。</p>
+      <div class="candidate-client"><strong>客户端与订阅</strong><p>{researchByBrandId(b.id)?.clientSummary??b.clients}</p></div>
+      <div class="candidate-source"><span>资料整理：{b.observedAt}</span>{isUserConfirmedLine(b.evidenceStatus)?<a href={`/brands/${b.id}/`} aria-label={`${b.name}用户确认说明`}>用户确认说明</a>:b.sourceUrls[0]&&<a href={b.sourceUrls[0]} rel="noopener noreferrer" aria-label={`${b.name}线路资料来源`}>线路资料来源</a>}</div>
+      <footer class="candidate-actions"><a class="candidate-detail" href={`/brands/${b.id}/`}>查看品牌与完整套餐</a>{b.promoEnabled!==false?<a class="candidate-register" href={b.promoUrl} target="_blank" rel="sponsored nofollow noopener" aria-label={`${b.name}注册入口（推广，新窗口打开）`}>注册入口（推广）</a>:<span class="candidate-disabled">注册入口待复核</span>}</footer>
+    </article>;
+  })}
+</div>
+<style>
+  .candidate-card{display:flex;flex-direction:column;min-width:0;padding:24px;overflow-wrap:anywhere}
+  .candidate-card h3{font-size:1.15rem}
+  .candidate-card p{font-size:.8rem;line-height:1.85}
+  .candidate-card .positioning{margin-top:8px}
+  .candidate-line{margin-top:20px;padding-block:16px;border-block:1px solid var(--line)}
+  .candidate-line>strong,.candidate-client>strong{font-size:.78rem;color:var(--ink)}
+  .candidate-line p,.candidate-client p{margin-top:6px}
+  .candidate-line .tag{margin-top:10px}
+  .candidate-plans{display:grid;gap:14px;margin-top:20px}
+  .candidate-plans>div{display:grid;grid-template-columns:62px minmax(0,1fr);gap:10px;font-size:.78rem}
+  .candidate-plans dt{color:var(--muted);padding-top:2px}
+  .candidate-plans dd{margin:0}
+  .candidate-plans strong{font-size:1rem;font-weight:600;color:var(--imperial)}
+  .candidate-plans span,.candidate-plans small{display:block;font-size:.74rem;line-height:1.7;color:var(--muted)}
+  .candidate-card .candidate-price-note{font-size:.72rem;margin-top:14px}
+  .candidate-client{margin-top:18px}
+  .candidate-source{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0 10px;font-size:.7rem;color:var(--muted);margin-top:14px}
+  .candidate-source a{display:inline-flex;align-items:center;min-height:44px;color:#176d6a}
+  .candidate-actions{background:transparent;color:var(--ink);margin-top:auto;padding-top:16px;display:grid;gap:10px}
+  .candidate-actions a{display:flex;align-items:center;justify-content:center;min-height:44px;margin:0;padding:10px 12px;border-radius:4px;font-size:.8rem;font-weight:600;text-align:center}
+  .candidate-actions .candidate-detail{border:1px solid #b6c7d0;color:#235a64}
+  .candidate-actions .candidate-register{border:1px solid var(--imperial);background:var(--imperial);color:var(--platinum)}
+  .candidate-actions a:hover{background:#e8eff2;text-decoration:none}
+  .candidate-actions .candidate-register:hover{background:#123b56}
+  .candidate-disabled{font-size:.8rem;color:var(--muted);text-align:center;padding:12px}
+  @media(min-width:1051px) and (max-width:1250px){.candidate-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media(max-width:767px){.candidate-card{padding:24px}.candidate-card p{font-size:.85rem}.candidate-plans>div{grid-template-columns:74px minmax(0,1fr)}.candidate-plans span{font-size:.8rem}}
+</style>

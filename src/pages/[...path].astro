@@ -1,0 +1,17 @@
+---
+import Layout from '../layouts/Layout.astro';
+import ArticlePage from '../components/ArticlePage.astro';
+import DirectoryPage from '../components/DirectoryPage.astro';
+import BrandPage from '../components/BrandPage.astro';
+import {articles,brands} from '../lib/site';
+import {extraArticles,directories} from '../lib/registry';
+export function getStaticPaths(){return [...[...articles,...extraArticles].map(article=>({params:{path:article.path.slice(1,-1)},props:{article,kind:'article'}})),...directories.map(page=>({params:{path:page.path.slice(1,-1)},props:{page,kind:'directory'}})),...brands.map(brand=>({params:{path:`brands/${brand.id}`},props:{brand,kind:'brand'}}))];}
+const props=Astro.props as any;
+const {article,page,brand,kind}=props;
+const template=kind==='article'?(article.template==='buy'?'scenario':article.template):kind==='brand'?'brand':'governance';
+const title=kind==='article'?article.title:kind==='brand'?`${brand.name}档案｜套餐价格、线路声明与优惠限制`:page.title;
+const description=kind==='article'?article.description:kind==='brand'?`整理${brand.name}历史套餐、线路声明、订阅权限与优惠码${brand.coupon}，保留价格来源与证据范围，编辑展示不代表实测排名。`:page.description;
+---
+<Layout title={title} description={description} template={template} noindex={page?.kind==='search'} article={kind==='article'?article:undefined}>
+ {kind==='article'?<ArticlePage article={article}/>:kind==='brand'?<BrandPage brand={brand}/>:<DirectoryPage page={page}/>}
+</Layout>

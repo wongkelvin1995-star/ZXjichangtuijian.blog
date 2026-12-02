@@ -1,0 +1,16 @@
+{
+  "mode": "dry-run",
+  "site": "https://zxjichangtuijian.blog",
+  "keyConfigured": false,
+  "changes": [],
+  "duplicatesRemoved": 0,
+  "networkRequests": 0,
+  "submitted": false,
+  "submittedAt": null,
+  "errors": [],
+  "notes": [
+    "尚未提供变化清单；使用 --changes <JSON文件>，每项为URL或{url,action:added|updated|deleted}。",
+    "未配置真实INDEXNOW_KEY；不生成假key，不发送网络请求。",
+    "dry-run仅本地校验格式；部署状态、key文件和真实HTTP状态将在经授权实发前检查。"
+  ]
+}

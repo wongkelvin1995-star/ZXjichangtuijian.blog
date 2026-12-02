@@ -1,0 +1,5 @@
+
+> dedicated-network-world@1.0.0 lint
+> node scripts/lint.mjs
+
+{"passed":true,"syntaxFiles":18,"jsonFiles":15,"sourceFiles":22,"errors":[]}

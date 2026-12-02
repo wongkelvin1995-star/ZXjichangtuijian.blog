@@ -1,0 +1,5 @@
+---
+import {brands} from '../lib/site';
+const regions=[['hong-kong','香港'],['japan','日本'],['taiwan','台湾'],['singapore','新加坡'],['united-states','美国'],['south-korea','韩国'],['united-kingdom','英国'],['europe','欧洲']];
+---
+<section class="article-feature"><h2>地区历史覆盖与来源清单</h2><p class="small">以下仅筛出原档案有该地区说明的品牌，不代表当前可用，更不证明该地区节点采用专线。未取得足够独立地区研究证据时，不生成重复地区页面。</p><div class="region-chips">{regions.map(([id,name])=><a href={`#${id}`}>{name}</a>)}</div><div class="directory" style="margin-top:24px">{regions.map(([id,name])=>{const matched=brands.filter(b=>b.regions.some(r=>name==='欧洲'?['英国','德国','法国','欧洲'].includes(r):r===name));return <article id={id}><h3>{name}</h3><p>历史/宣传覆盖 · 整理2026-12-01</p>{matched.length?<div class="link-list">{matched.map(b=><a href={`/brands/${b.id}/`}>{b.name} · 查看来源</a>)}</div>:<p>现有地区字段未形成可用清单，请核对原始来源，不推定无覆盖。</p>}</article>})}</div></section>

@@ -1,0 +1,5 @@
+---
+import {userEvidence} from '../lib/site';
+const record=userEvidence[0];
+---
+<section id="supplied-evidence" class="article-feature"><span class="eyebrow">USER-SUPPLIED HISTORICAL EVIDENCE</span><h2>用户提供的灵动云历史汇总图</h2><p>图示时间为2026-11-10 10:54（北京时间），套餐穿云、客户端V3.0.0、日本5。图中单次IPCheck.ing结果：下载{record.downloadMbps} Mbps、上传{record.uploadMbps} Mbps、延迟{record.latencyMs} ms、抖动{record.jitterMs} ms。该图为用户提供的汇总设计稿，未经本站现场复测；本地运营商、完整逐条样本、抖动算法与所有工具版本尚未补齐。</p><div class="notice"><strong>证据边界：</strong>保留历史图供核对，不把其中“可用”“正常”等状态当当前结论，不据此声明流媒体解锁或所有套餐专线。图中55条节点探测摘要不重算中位数/P95；单次数据不构成长期稳定性。</div><a href={record.approvedImage} aria-label="查看灵动云2026年11月10日历史汇总图原尺寸"><img class="evidence-photo" src={record.approvedImage} alt="用户提供的灵动云穿云套餐2026年11月10日日本节点历史测试汇总，包含下载上传与延迟等单次数据" width="2000" height="1369" loading="lazy"/></a><p class="image-caption">图片中包含用户原有评价，本站仅引用其明确数值与时间；缺少原始样本的统计不作独立验证。点击可放大。含完整IP的其他原图未公开。</p></section>

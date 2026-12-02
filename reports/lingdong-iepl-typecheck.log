@@ -1,0 +1,11 @@
+
+> dedicated-network-world@1.0.0 typecheck
+> astro check
+
+23:50:56 [types] Generated 222ms
+23:50:56 [check] Getting diagnostics for Astro files in C:\Users\USERR\Desktop\博客\ZXjichangtuijian.blog...
+Result (34 files): 
+- 0 errors
+- 0 warnings
+- 0 hints
+

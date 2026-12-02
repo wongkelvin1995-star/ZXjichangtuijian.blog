@@ -1,0 +1,29 @@
+[
+ {
+  "id":"lingdong-user-summary-20261110",
+  "brandId":"lingdong",
+  "planName":"穿云",
+  "nodeLabel":"日本5",
+  "region":"日本",
+  "testedAt":"2026-11-10T10:54:00+08:00",
+  "localISP":null,
+  "localRegion":null,
+  "client":"灵动云客户端",
+  "clientVersion":"3.0.0",
+  "tool":"IPCheck.ing",
+  "toolVersion":null,
+  "testTarget":"东京NRT（图示标签，目标细节未提供）",
+  "metricDefinition":"沿用用户汇总图单次IPCheck.ing数值，未取得逐条原始探测与算法定义。",
+  "latencyMs":107.85,
+  "jitterMs":121.6,
+  "lossPct":null,
+  "downloadMbps":191.43,
+  "uploadMbps":2.17,
+  "attempts":1,
+  "timeouts":null,
+  "sourceType":"user-supplied",
+  "approvedImage":"/evidence/lingdong-2026-11-10.webp",
+  "verificationStatus":"derived-summary-reviewed-not-retested",
+  "notes":"非逐条原始样本；不计算中位数、P95或长期稳定性，不用作专线合同证据与跨品牌排名。55条客户端探测摘要未导入为可重算样本。"
+ }
+]

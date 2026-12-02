@@ -1,0 +1,13 @@
+* text=auto eol=lf
+
+# Preserve the exact source bytes used by source-manifest.json.
+AGENTS.md -text
+SEO关键词_无编号.md -text
+20家机场核心资料_推广链接完整版.md -text
+zxjichangtuijian.blog_Codex全站开发与BingSEO执行指令.md -text
+
+*.png binary
+*.webp binary
+*.jpg binary
+*.jpeg binary
+*.zip binary

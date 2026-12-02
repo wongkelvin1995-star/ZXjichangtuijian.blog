@@ -1,0 +1,31 @@
+---
+import {brands,brandPlans,yearlyMin,monthlyMin,labelType} from '../lib/site';
+import {money} from '../lib/core';
+import LineValue from './LineValue.astro';
+import {researchByBrandId} from '../lib/brand-research';
+const {limit=20,showPromo=false,showLineValue=false}=Astro.props;
+---
+<div class="brand-grid">{brands.slice(0,limit).map(b=>{
+const currentPlans=brandPlans(b.id);
+const confirmedPlans=currentPlans.filter(p=>p.evidenceType===b.lineType&&p.evidenceStatus==='user-confirmed');
+const allCurrentConfirmed=b.evidenceStatus==='user-confirmed'&&currentPlans.length>0&&confirmedPlans.length===currentPlans.length;
+const confirmedLingdong=showLineValue&&b.id==='lingdong'&&allCurrentConfirmed;
+const lineStatus=allCurrentConfirmed?`当前收录${currentPlans.length}款套餐 · 用户已核实`:confirmedPlans.length>0?'部分套餐已确认 · 逐项查看':'第三方历史 / 宣传';
+const lineLabel=confirmedLingdong?'IEPL 专线':showLineValue?(b.id==='flyv'&&researchByBrandId(b.id)?'按地区区分':b.lineType==='mixed'?'按套餐区分':`${labelType(b.lineType)} 声明`):labelType(b.lineType);
+return <article class:list={['brand-card',{featured:b.order===1}]}>
+  <div class="card-top"><span class="brand-monogram">{b.name.slice(0,1)}</span><span class="tag">{b.order===1?'编辑首选':'编辑候选'}</span></div>
+  <h3><a href={`/brands/${b.id}/`}>{b.name}</a></h3>
+  <p>{confirmedLingdong?'IEPL 专线承载，轻量年付、日常月付与按量备用可选。':b.positioning}</p>
+  <div class="brand-spec"><span>{lineLabel}<small>{lineStatus}</small>{confirmedLingdong&&<small>确认日期：{b.lineConfirmedAt}</small>}</span><span>年付 {money(yearlyMin(b.id))}<small>{b.priceVerification.status==="user-confirmed"?"用户核实 · ":""}折月 {money((yearlyMin(b.id)??0)/12)} · 非月付</small></span></div>
+  {showLineValue&&<LineValue brand={b}/>}
+  <div class="card-foot"><span>月付 {money(monthlyMin(b.id))} 起</span><a href={`/brands/${b.id}/`}>查看证据与套餐</a></div>
+  {showPromo&&b.promoEnabled!==false&&<a class="promo-action" href={b.promoUrl} rel="sponsored nofollow noopener" target="_blank" aria-label={`${b.name}机场推广入口（新窗口打开）`}>机场推广入口</a>}
+</article>})}</div>
+<style>
+  .brand-card{display:flex;flex-direction:column;min-width:0}
+  .card-foot{margin-top:auto}
+  .promo-action{display:flex;align-items:center;justify-content:center;min-height:44px;margin-top:16px;padding:10px 16px;border:1px solid var(--imperial);border-radius:5px;background:var(--imperial);color:var(--platinum);font-size:.875rem;font-weight:600;line-height:1.5}
+  .promo-action:hover{background:#123b56;text-decoration:none}
+  .featured .promo-action{background:var(--champagne);border-color:var(--champagne);color:#102338}
+  .featured .promo-action:hover{background:#d6ba8c;border-color:#d6ba8c}
+</style>

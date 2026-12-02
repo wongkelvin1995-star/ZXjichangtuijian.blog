@@ -1,0 +1,12 @@
+[
+ {"name":"全站检索","route":"/search/","marker":"data-search-results","implementation":"本地构建索引、中文别名、NFKC、近似匹配、空查询与无结果处理","boundary":"搜索页noindex，不记录服务端搜索历史"},
+ {"name":"套餐线路证据矩阵","route":"/prices/","marker":"data-plan-explorer","implementation":"品牌、线路声明、独立验证门槛、周期组合筛选及重置","boundary":"未知不进入已验证名单"},
+ {"name":"全球线路观测","route":"/routes/","marker":"地区历史覆盖与来源清单","implementation":"8地区锚点、品牌历史来源跳转及覆盖口径说明","boundary":"不提供实时在线监测或真实物理拓扑"},
+ {"name":"Titan性能实验室","route":"/tools/","marker":"data-lab","implementation":"本地CSV/JSON导入、敏感字段检查、同条件校验、中位数、P95与失败分母","boundary":"不联网测速；无授权原始样本不生成实测排名"},
+ {"name":"Enterprise多维比较","route":"/tools/","marker":"data-compare","implementation":"2–4款不同套餐并列价格、流量、证据与缺失数据","boundary":"未知不当0，不生成虚构总分"},
+ {"name":"价格与优惠计算","route":"/tools/","marker":"data-coupon","implementation":"适用性确认后计算实付与周期折月，星岛梦未知折扣拒算","boundary":"不替代真实结算验券"},
+ {"name":"需求匹配助手","route":"/tools/","marker":"data-assistant","implementation":"当次预算、周期、流量、线路、地区与订阅证据组合过滤","boundary":"缺套餐地区证据返回无匹配；起价定制档不当确定预算"},
+ {"name":"流量预算工具","route":"/tools/","marker":"data-traffic","implementation":"码率、小时、天数、倍率换算十进制GB并校验输入","boundary":"不估造协议开销，不把总量包当月包"},
+ {"name":"兼容性中心","route":"/tools/","marker":"data-compatibility","implementation":"按160套餐查询历史订阅权益、品牌说明与日期","boundary":"不从协议推断全套餐支持，不提供未核实下载"},
+ {"name":"年度与风险档案","route":"/annual/2026/","marker":"资料截止：2026-12-01","implementation":"2026及线别快照独立URL、2027展望、编辑更正记录与纠错说明","boundary":"无后端不假称收件，无未来测试或实时异常监测"}
+]

@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "syntaxFiles": 21,
+  "jsonFiles": 17,
+  "sourceFiles": 28,
+  "scope": "Node原生语法检查、JSON解析、动态执行/HTML注入与乱码规则；Astro模板类型由astro check检查。",
+  "errors": []
+}

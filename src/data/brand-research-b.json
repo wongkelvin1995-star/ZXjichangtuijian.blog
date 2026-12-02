@@ -1,0 +1,55 @@
+[
+  {
+    "brandId": "flycat",
+    "sourceUrl": "https://jichangbijiao.com/brands/feimaoyun/",
+    "sourceTitle": "飞猫云机场档案与套餐评测：四档 IPLC 与 ¥84 学生版｜机场比较",
+    "sourcePublishedAt": "2026-11-12",
+    "sourceVerifiedAt": "2026-11-12",
+    "sourceModifiedAt": "2026-12-01",
+    "reviewedAt": "2026-12-02",
+    "lineSummary": "机场比较以品牌自述口径介绍全 IPLC 专线，并列出四档周期套餐与学生年付；这属于第三方对品牌资料的记录，不是底层电路的独立验证。",
+    "clientSummary": "该来源列 Windows、macOS、Android、iOS 官方客户端，也称可以导入 Clash、Shadowrocket，但官方不推荐第三方订阅；可导入与推荐使用是两个不同问题。",
+    "interpretation": "飞猫云的选购重点可以放在学生轻量年包与日常周期套餐之间，再结合实际流量选择档位。IPLC 的一般价值是通过专用跨境电路提供更可控的承载条件，不能由名称直接推出每位用户独享带宽、固定延迟或晚高峰稳定。新来源强调全 IPLC，原档案又保留历史 IEPL 节点标签，两种说法应并列记录并核对具体套餐及区段。客户端方面，可以导入第三方软件不等于官方推荐，也不能把曾暂停订阅的历史公告写成永久不兼容。",
+    "conflicts": [
+      "新来源以全 IPLC 为品牌说明，原档案还记录历史节点 IEPL 标签；保留两种来源语境，不将节点标签解释为套餐级线路证明。",
+      "原档案记录公开公告曾暂停第三方订阅，新来源称可导入 Clash、Shadowrocket 但官方不推荐；未取得账号当日权限前，不直接写成不支持或全套餐开放订阅。"
+    ],
+    "sourceType": "third-party-reference"
+  },
+  {
+    "brandId": "dalaoyun",
+    "sourceUrl": "https://jichangbijiao.com/brands/dalaoyun/",
+    "sourceTitle": "大佬云机场档案与套餐评测：¥19.99 起的 IEPL 专线｜机场比较",
+    "sourcePublishedAt": "2026-11-12",
+    "sourceVerifiedAt": "2026-11-12",
+    "sourceModifiedAt": "2026-12-01",
+    "reviewedAt": "2026-12-02",
+    "lineSummary": "机场比较将大佬云介绍为 IEPL 专线，并列 VLESS 协议；协议与承载线路属于不同层次，不能相互作为证明。",
+    "clientSummary": "该来源列 Windows、macOS、Android 官方客户端与 iOS Nextin，称可导入 Clash，但不推荐订阅方式；具体领取权限仍应按套餐核对。",
+    "interpretation": "大佬云需要把线路分类、套餐价格和订阅方式分别比较。IEPL 的一般价值在于专用以太网承载，使跨境传输条件更可控；是否适合会议或持续传输仍要看本地接入、容量分配与实际样本。新来源统一使用 IEPL，原档案则写 IPLC/IEPL 按套餐区分，因此当前不能把全部档位升级为已核实 IEPL。价格也存在口径差异：来源以 ¥19.99、120GB 起步，本站保留用户确认的 ¥15、50GB 限时档及 ¥19.99、100GB 记录，避免跨来源拼接。",
+    "conflicts": [
+      "新来源使用 IEPL 统一描述，原档案为 IPLC/IEPL 按套餐区分；未取得各档位对应的独立线路证据，不覆盖原线路范围或提升验证级别。",
+      "新来源最低月付 ¥19.99、120GB；当前用户确认的主参考有福云限时版 ¥15、50GB/月，财云福利版 ¥19.99、100GB/月。来源的金额与额度不得拼成同一套餐，也不覆盖用户确认价格。",
+      "新来源称可导入 Clash 但不推荐订阅，原档案将当前第三方订阅权限列为需客服确认；可导入能力不等于各套餐都可领取订阅。"
+    ],
+    "sourceType": "third-party-reference"
+  },
+  {
+    "brandId": "flyv",
+    "sourceUrl": "https://jichangbijiao.com/brands/flyv/",
+    "sourceTitle": "FLYV 飞V 机场档案与套餐评测：仅官方客户端，有重置包｜机场比较",
+    "sourcePublishedAt": "2026-11-12",
+    "sourceVerifiedAt": "2026-11-12",
+    "sourceModifiedAt": "2026-12-01",
+    "reviewedAt": "2026-12-02",
+    "lineSummary": "机场比较按地区描述 FLYV：香港、台湾为 IEPL，日本、新加坡为 IPLC/IEPL，美国为 BGP 直连优化；该口径不支持将所有地区统称全 IEPL。",
+    "clientSummary": "该来源称不对外发订阅，不支持 Clash 或 Shadowrocket，使用 Windows、macOS、Android、iOS 官方客户端；盒子和软路由接入另询客服。",
+    "interpretation": "FLYV 更适合先按目标地区和客户端要求筛选。来源把港、台与日、新、美分为不同承载口径，IEPL/IPLC 的一般价值只能对应所描述的专线区段，不能自动延伸至美国 BGP 直连优化线路。对重视办公协作或持续传输的用户，可优先比较常用地区的连接中断、抖动和吞吐样本，再决定周期。该来源明确仅使用官方客户端，已有 Clash、小火箭或路由器接入需求的用户应先核对。品牌强调保护隐私的宣传也不能替代运营主体、日志政策或独立安全证据。",
+    "conflicts": [
+      "原档案以品牌级 IEPL 宣传和独享档约定概括，新来源进一步按地区拆分，并为美国记录 BGP 直连优化；不能再据品牌概括推定所有地区或全套餐端到端 IEPL。",
+      "原档案的通用订阅状态为未确认，新来源明确不对外发订阅、不支持 Clash/Shadowrocket。此项作为有日期的第三方限制补充，不宣称本站已登录验证。",
+      "品牌隐私宣传不作为独立安全证明；节点数、运营年限、在线状态、性能或 SLA 不因该来源而升级确认。"
+    ],
+    "sourceType": "third-party-reference"
+  }
+]

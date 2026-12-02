@@ -1,0 +1,131 @@
+{
+  "researchedAt": "2026-12-02",
+  "requestedDomain": "jichangbijiao.com",
+  "status": "browser-read",
+  "scope": [
+    "lingdong",
+    "twilight",
+    "breezenet"
+  ],
+  "attempts": [
+    {
+      "method": "web-search",
+      "queries": [
+        "site:jichangbijiao.com 灵动云 IEPL",
+        "site:jichangbijiao.com 暮光加速",
+        "site:jichangbijiao.com 微风网络"
+      ],
+      "result": "三项均无搜索结果。"
+    },
+    {
+      "method": "web-search",
+      "queries": [
+        "\"jichangbijiao.com\"",
+        "site:jichangbijiao.com",
+        "jichangbijiao"
+      ],
+      "result": "未找到属于所请求域名的可核对文章；引擎返回的其他站点不作为该域资料。"
+    },
+    {
+      "method": "web-open",
+      "urls": [
+        "https://jichangbijiao.com/",
+        "https://www.jichangbijiao.com/"
+      ],
+      "result": "本环境网页工具均报告不可访问。"
+    },
+    {
+      "method": "curl-head",
+      "urls": [
+        "https://jichangbijiao.com/",
+        "http://jichangbijiao.com/"
+      ],
+      "result": "连接443和80端口失败；不据此断言网站对所有访客离线。"
+    },
+    {
+      "method": "public-dns",
+      "hostname": "jichangbijiao.com",
+      "result": "可解析A记录；DNS解析成功不代表已读取网站内容。"
+    }
+  ],
+  "records": [
+    {
+      "brandId": "lingdong",
+      "sourceUrl": "https://jichangbijiao.com/brands/lingdongyun/",
+      "sourceTitle": "灵动云机场档案与套餐评测：四档六周期与穿云年付小包｜机场比较",
+      "sourcePublishedAt": "2026-11-12",
+      "sourceVerifiedAt": "2026-12-01",
+      "sourceModifiedAt": "2026-12-01",
+      "reviewedAt": "2026-12-02",
+      "lineSummary": "来源把灵动云的核心线路定位为IEPL，列有港、台、日、新、美地区及周期订阅、轻量年付和按量包；这类地区清单不能当成实时节点状态。",
+      "clientSummary": "来源称符合条件的高流量档可联系客服申请订阅并导入Clash/Mihomo，但未逐一列出套餐名。本站原资料中的破晓、凌霄申请权限继续单独保留，其他套餐不自动继承。",
+      "interpretation": "线路确认与订阅权限回答不同的问题：当前收录9款套餐的IEPL类型已有用户确认，能否使用第三方客户端仍按具体档位核对。选购时先决定流量与支付周期，再确认接入方式，最后用自己的网络验证持续传输体验。",
+      "conflicts": [
+        "新来源用“符合条件的高流量档”概括第三方订阅门槛，旧资料具体列破晓、凌霄；新表述不足以扩大已记录的套餐权限。",
+        "原始历史档案含IEPL/IPLC及BGP说法；当前9款套餐采用2026-12-01用户明确确认的IEPL结论，历史来源另存，不据新博客升级为独立线路验证。"
+      ],
+      "sourceType": "third-party-reference",
+      "accessStatus": "browser-read-by-parent",
+      "claims": [
+        "来源把灵动云的核心线路定位为IEPL，列有港、台、日、新、美地区及周期订阅、轻量年付和按量包；这类地区清单不能当成实时节点状态。",
+        "来源称符合条件的高流量档可联系客服申请订阅并导入Clash/Mihomo，但未逐一列出套餐名。本站原资料中的破晓、凌霄申请权限继续单独保留，其他套餐不自动继承。"
+      ],
+      "independentVerification": false
+    },
+    {
+      "brandId": "twilight",
+      "sourceUrl": "https://jichangbijiao.com/brands/muguang-jiasu/",
+      "sourceTitle": "暮光加速机场档案与套餐评测：120–1500 GB 四档｜机场比较",
+      "sourcePublishedAt": "2026-11-12",
+      "sourceVerifiedAt": "2026-11-12",
+      "sourceModifiedAt": "2026-12-01",
+      "reviewedAt": "2026-12-02",
+      "lineSummary": "来源将暮光加速描述为BGP智能路由配合IPLC专线出口，介绍120GB至1500GB的四档周期套餐；没有逐档证明哪些传输区段使用专线。",
+      "clientSummary": "来源列出Windows、macOS、Android、iOS四系统官方客户端，并不推荐Clash、小火箭等第三方订阅方式。这是来源记录的使用建议，不能推断为协议在技术上绝对不兼容。",
+      "interpretation": "BGP调度与专线出口分别涉及路径选择和承载区段，不能把组合名称理解为端到端全程专线。比较轻量年包与月度档时，应保留各档线路资料，并优先核对实际客户端入口；延迟和晚高峰表现仍需另行测试。",
+      "conflicts": [
+        "新来源列VLESS，原档案记录常规月档SS；协议口径有差异，尚未取得具体套餐和当前订阅样本，保留两者而不覆盖原记录。",
+        "新来源按品牌概括BGP加IPLC出口，旧资料区分年包IPLC与月档BGP加专线出口；品牌概述不能替代逐套餐线路范围。",
+        "旧资料未确认各系统客户端与通用订阅规则；新博客可补充四系统官方客户端及第三方订阅使用建议，仍属于第三方参考。"
+      ],
+      "sourceType": "third-party-reference",
+      "accessStatus": "browser-read-by-parent",
+      "claims": [
+        "来源将暮光加速描述为BGP智能路由配合IPLC专线出口，介绍120GB至1500GB的四档周期套餐；没有逐档证明哪些传输区段使用专线。",
+        "来源列出Windows、macOS、Android、iOS四系统官方客户端，并不推荐Clash、小火箭等第三方订阅方式。这是来源记录的使用建议，不能推断为协议在技术上绝对不兼容。"
+      ],
+      "independentVerification": false
+    },
+    {
+      "brandId": "breezenet",
+      "sourceUrl": "https://jichangbijiao.com/brands/breezenet/",
+      "sourceTitle": "微风网络机场档案与套餐评测：全 IPLC 与三档周期套餐｜机场比较",
+      "sourcePublishedAt": "2026-11-12",
+      "sourceVerifiedAt": "2026-11-12",
+      "sourceModifiedAt": "2026-12-01",
+      "reviewedAt": "2026-12-02",
+      "lineSummary": "来源转述微风网络全节点IPLC的品牌定位。该表述补充品牌宣传范围，但没有提供独立的物理线路或逐套餐采购证明。",
+      "clientSummary": "来源称2026年10月起新订单仅使用官方客户端，不能导入Clash或小火箭，旧用户原订阅不受影响；iOS需15或以上并按指引使用Nextin。购买前应按新订单或旧订阅分别核对。",
+      "interpretation": "这份资料最有选购价值的变化是新旧用户的接入规则，而不是把IPLC名称直接换成速度承诺。需要第三方客户端的用户应先确认自己是否属于旧订阅适用范围，再比较套餐；当前套餐线路证据仍保留待核状态。",
+      "conflicts": [
+        "旧资料列Clash Verge Rev、v2rayN、Shadowrocket等兼容教程；新来源加入2026年10月后新订单仅官方客户端限制，不能把旧教程视为新订单通用权限。",
+        "来源将weifeng90写为9折，与用户已确认8折不同；本站保留用户确认的8折及原适用性说明，不用第三方博客覆盖。",
+        "“全节点IPLC”仍是来源转述的品牌自述，不将现有unknown套餐自动标记为已独立核实专线，也不据此补填实时节点数。"
+      ],
+      "sourceType": "third-party-reference",
+      "accessStatus": "browser-read-by-parent",
+      "claims": [
+        "来源转述微风网络全节点IPLC的品牌定位。该表述补充品牌宣传范围，但没有提供独立的物理线路或逐套餐采购证明。",
+        "来源称2026年10月起新订单仅使用官方客户端，不能导入Clash或小火箭，旧用户原订阅不受影响；iOS需15或以上并按指引使用Nextin。购买前应按新订单或旧订阅分别核对。"
+      ],
+      "independentVerification": false
+    }
+  ],
+  "integrationDecision": "新增src/data/brand-research-a.json作为第三方参考与冲突说明。保留用户确认的灵动云9款IEPL与指定推广地址、价格、优惠码，不提升独立验证等级；新来源协议和客户端限制与旧记录分列。",
+  "unresolved": "品牌自述的真实物理承载、逐套餐范围、当前订阅权限与促销适用性仍须套餐证据或实际订单核对。未采纳博客节点数、运营历史、性能、SLA或退款主张为已核实事实。",
+  "browserRead": {
+    "method": "父代理使用CUA真实浏览器读取并提供正文核对记录",
+    "reviewedAt": "2026-12-02",
+    "note": "初次web/curl访问受限不是最终结论；真实浏览器已取得三页正文。子代理依据父代理亲见摘录与现有数据做差异分析。"
+  }
+}

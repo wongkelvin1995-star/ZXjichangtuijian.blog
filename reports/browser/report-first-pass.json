@@ -1,0 +1,748 @@
+{
+  "startedAt": "2026-12-01T09:27:50.043Z",
+  "base": "http://127.0.0.1:4321",
+  "browser": {
+    "channel": "msedge",
+    "version": "158.0.4370.45"
+  },
+  "fixtureNotice": "实验室测试使用仅存在于自动化会话的合成夹具。它们不是实际网络测量，不写入公开测试数据。",
+  "checks": [
+    {
+      "name": "生产预览可访问",
+      "passed": true,
+      "details": {
+        "status": 200,
+        "title": "专线机场推荐｜IEPL、IPLC线路与套餐价格对比"
+      }
+    },
+    {
+      "name": "首页本地实验室性能记录",
+      "passed": true,
+      "details": {
+        "lcpMs": 1012,
+        "cls": 0,
+        "totalTransferBytes": 396924,
+        "scriptGzipEstimatedBytes": 69648
+      }
+    },
+    {
+      "name": "响应式 320px /",
+      "passed": true,
+      "details": {
+        "viewport": 320,
+        "document": 320,
+        "body": 320,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "响应式 320px /knowledge/verification/",
+      "passed": true,
+      "details": {
+        "viewport": 320,
+        "document": 320,
+        "body": 320,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "响应式 320px /prices/",
+      "passed": true,
+      "details": {
+        "viewport": 320,
+        "document": 320,
+        "body": 320,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "响应式 320px /tools/",
+      "passed": false,
+      "error": "AssertionError [ERR_ASSERTION]: 页面横向溢出 {\"viewport\":320,\"document\":519,\"body\":519,\"overflowing\":[{\"tag\":\"LABEL\",\"class\":\"\",\"text\":\"套餐 2请选择套餐灵动云 · 拂风灵动云 · 驭浪灵动云 · 破晓灵动云 · 凌霄灵动云 · 穿云灵\"},{\"tag\":\"SELECT\",\"class\":\"\",\"text\":\"请选择套餐灵动云 · 拂风灵动云 · 驭浪灵动云 · 破晓灵动云 · 凌霄灵动云 · 穿云灵动云 ·\"},{\"tag\":\"LABEL\",\"class\":\"\",\"text\":\"套餐 4不添加灵动云 · 拂风灵动云 · 驭浪灵动云 · 破晓灵动云 · 凌霄灵动云 · 穿云灵动云\"},{\"tag\":\"SELECT\",\"class\":\"\",\"text\":\"不添加灵动云 · 拂风灵动云 · 驭浪灵动云 · 破晓灵动云 · 凌霄灵动云 · 穿云灵动云 · 闲\"}]}\n    at file:///C:/Users/USERR/Desktop/%E5%8D%9A%E5%AE%A2/ZXjichangtuijian.blog/scripts/browser-test.mjs:133:14\n    at async check (file:///C:/Users/USERR/Desktop/%E5%8D%9A%E5%AE%A2/ZXjichangtuijian.blog/scripts/browser-test.mjs:70:21)\n    at async file:///C:/Users/USERR/Desktop/%E5%8D%9A%E5%AE%A2/ZXjichangtuijian.blog/scripts/browser-test.mjs:120:5"
+    },
+    {
+      "name": "响应式 375px /",
+      "passed": false,
+      "error": "AssertionError [ERR_ASSERTION]: 页面横向溢出 {\"viewport\":375,\"document\":554,\"body\":554,\"overflowing\":[{\"tag\":\"LABEL\",\"class\":\"\",\"text\":\"计费周期月付年付（一次付清）一次性（总量包）\"},{\"tag\":\"SELECT\",\"class\":\"\",\"text\":\"月付年付（一次付清）一次性（总量包）\"},{\"tag\":\"LABEL\",\"class\":\"\",\"text\":\"线路证据要求接受未独立验证的历史候选仅独立验证的专线套餐具体套餐IEPL声明具体套餐IPLC声明\"},{\"tag\":\"SELECT\",\"class\":\"\",\"text\":\"接受未独立验证的历史候选仅独立验证的专线套餐具体套餐IEPL声明具体套餐IPLC声明\"},{\"tag\":\"LABEL\",\"class\":\"\",\"text\":\"第三方客户端不限定要求Clash明确套餐权限要求Shadowrocket明确套餐权限\"},{\"tag\":\"SELECT\",\"class\":\"\",\"text\":\"不限定要求Clash明确套餐权限要求Shadowrocket明确套餐权限\"}]}\n    at file:///C:/Users/USERR/Desktop/%E5%8D%9A%E5%AE%A2/ZXjichangtuijian.blog/scripts/browser-test.mjs:133:14\n    at async check (file:///C:/Users/USERR/Desktop/%E5%8D%9A%E5%AE%A2/ZXjichangtuijian.blog/scripts/browser-test.mjs:70:21)\n    at async file:///C:/Users/USERR/Desktop/%E5%8D%9A%E5%AE%A2/ZXjichangtuijian.blog/scripts/browser-test.mjs:120:5"
+    },
+    {
+      "name": "响应式 375px /knowledge/verification/",
+      "passed": true,
+      "details": {
+        "viewport": 375,
+        "document": 375,
+        "body": 375,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "响应式 375px /prices/",
+      "passed": true,
+      "details": {
+        "viewport": 375,
+        "document": 375,
+        "body": 375,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "响应式 375px /tools/",
+      "passed": false,
+      "error": "AssertionError [ERR_ASSERTION]: 页面横向溢出 {\"viewport\":375,\"document\":554,\"body\":554,\"overflowing\":[{\"tag\":\"LABEL\",\"class\":\"\",\"text\":\"计费周期月付年付（一次付清）一次性（总量包）\"},{\"tag\":\"SELECT\",\"class\":\"\",\"text\":\"月付年付（一次付清）一次性（总量包）\"},{\"tag\":\"LABEL\",\"class\":\"\",\"text\":\"线路证据要求接受未独立验证的历史候选仅独立验证的专线套餐具体套餐IEPL声明具体套餐IPLC声明\"},{\"tag\":\"SELECT\",\"class\":\"\",\"text\":\"接受未独立验证的历史候选仅独立验证的专线套餐具体套餐IEPL声明具体套餐IPLC声明\"},{\"tag\":\"LABEL\",\"class\":\"\",\"text\":\"第三方客户端不限定要求Clash明确套餐权限要求Shadowrocket明确套餐权限\"},{\"tag\":\"SELECT\",\"class\":\"\",\"text\":\"不限定要求Clash明确套餐权限要求Shadowrocket明确套餐权限\"},{\"tag\":\"LABEL\",\"class\":\"\",\"text\":\"未含优惠的标价（元）\"},{\"tag\":\"INPUT\",\"class\":\"\",\"text\":\"\"},{\"tag\":\"LABEL\",\"class\":\"\",\"text\":\"套餐 2请选择套餐灵动云 · 拂风灵动云 · 驭浪灵动云 · 破晓灵动云 · 凌霄灵动云 · 穿云灵\"},{\"tag\":\"SELECT\",\"class\":\"\",\"text\":\"请选择套餐灵动云 · 拂风灵动云 · 驭浪灵动云 · 破晓灵动云 · 凌霄灵动云 · 穿云灵动云 ·\"},{\"tag\":\"LABEL\",\"class\":\"\",\"text\":\"套餐 4不添加灵动云 · 拂风灵动云 · 驭浪灵动云 · 破晓灵动云 · 凌霄灵动云 · 穿云灵动云\"},{\"tag\":\"SELECT\",\"class\":\"\",\"text\":\"不添加灵动云 · 拂风灵动云 · 驭浪灵动云 · 破晓灵动云 · 凌霄灵动云 · 穿云灵动云 · 闲\"}]}\n    at file:///C:/Users/USERR/Desktop/%E5%8D%9A%E5%AE%A2/ZXjichangtuijian.blog/scripts/browser-test.mjs:133:14\n    at async check (file:///C:/Users/USERR/Desktop/%E5%8D%9A%E5%AE%A2/ZXjichangtuijian.blog/scripts/browser-test.mjs:70:21)\n    at async file:///C:/Users/USERR/Desktop/%E5%8D%9A%E5%AE%A2/ZXjichangtuijian.blog/scripts/browser-test.mjs:120:5"
+    },
+    {
+      "name": "响应式 390px /",
+      "passed": false,
+      "error": "AssertionError [ERR_ASSERTION]: 页面横向溢出 {\"viewport\":390,\"document\":554,\"body\":554,\"overflowing\":[{\"tag\":\"LABEL\",\"class\":\"\",\"text\":\"计费周期月付年付（一次付清）一次性（总量包）\"},{\"tag\":\"SELECT\",\"class\":\"\",\"text\":\"月付年付（一次付清）一次性（总量包）\"},{\"tag\":\"LABEL\",\"class\":\"\",\"text\":\"线路证据要求接受未独立验证的历史候选仅独立验证的专线套餐具体套餐IEPL声明具体套餐IPLC声明\"},{\"tag\":\"SELECT\",\"class\":\"\",\"text\":\"接受未独立验证的历史候选仅独立验证的专线套餐具体套餐IEPL声明具体套餐IPLC声明\"},{\"tag\":\"LABEL\",\"class\":\"\",\"text\":\"第三方客户端不限定要求Clash明确套餐权限要求Shadowrocket明确套餐权限\"},{\"tag\":\"SELECT\",\"class\":\"\",\"text\":\"不限定要求Clash明确套餐权限要求Shadowrocket明确套餐权限\"}]}\n    at file:///C:/Users/USERR/Desktop/%E5%8D%9A%E5%AE%A2/ZXjichangtuijian.blog/scripts/browser-test.mjs:133:14\n    at async check (file:///C:/Users/USERR/Desktop/%E5%8D%9A%E5%AE%A2/ZXjichangtuijian.blog/scripts/browser-test.mjs:70:21)\n    at async file:///C:/Users/USERR/Desktop/%E5%8D%9A%E5%AE%A2/ZXjichangtuijian.blog/scripts/browser-test.mjs:120:5"
+    },
+    {
+      "name": "响应式 390px /knowledge/verification/",
+      "passed": true,
+      "details": {
+        "viewport": 390,
+        "document": 390,
+        "body": 390,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "响应式 390px /prices/",
+      "passed": true,
+      "details": {
+        "viewport": 390,
+        "document": 390,
+        "body": 390,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "响应式 390px /tools/",
+      "passed": false,
+      "error": "AssertionError [ERR_ASSERTION]: 页面横向溢出 {\"viewport\":390,\"document\":554,\"body\":554,\"overflowing\":[{\"tag\":\"LABEL\",\"class\":\"\",\"text\":\"计费周期月付年付（一次付清）一次性（总量包）\"},{\"tag\":\"SELECT\",\"class\":\"\",\"text\":\"月付年付（一次付清）一次性（总量包）\"},{\"tag\":\"LABEL\",\"class\":\"\",\"text\":\"线路证据要求接受未独立验证的历史候选仅独立验证的专线套餐具体套餐IEPL声明具体套餐IPLC声明\"},{\"tag\":\"SELECT\",\"class\":\"\",\"text\":\"接受未独立验证的历史候选仅独立验证的专线套餐具体套餐IEPL声明具体套餐IPLC声明\"},{\"tag\":\"LABEL\",\"class\":\"\",\"text\":\"第三方客户端不限定要求Clash明确套餐权限要求Shadowrocket明确套餐权限\"},{\"tag\":\"SELECT\",\"class\":\"\",\"text\":\"不限定要求Clash明确套餐权限要求Shadowrocket明确套餐权限\"},{\"tag\":\"LABEL\",\"class\":\"\",\"text\":\"未含优惠的标价（元）\"},{\"tag\":\"INPUT\",\"class\":\"\",\"text\":\"\"},{\"tag\":\"LABEL\",\"class\":\"\",\"text\":\"套餐 2请选择套餐灵动云 · 拂风灵动云 · 驭浪灵动云 · 破晓灵动云 · 凌霄灵动云 · 穿云灵\"},{\"tag\":\"SELECT\",\"class\":\"\",\"text\":\"请选择套餐灵动云 · 拂风灵动云 · 驭浪灵动云 · 破晓灵动云 · 凌霄灵动云 · 穿云灵动云 ·\"},{\"tag\":\"LABEL\",\"class\":\"\",\"text\":\"套餐 4不添加灵动云 · 拂风灵动云 · 驭浪灵动云 · 破晓灵动云 · 凌霄灵动云 · 穿云灵动云\"},{\"tag\":\"SELECT\",\"class\":\"\",\"text\":\"不添加灵动云 · 拂风灵动云 · 驭浪灵动云 · 破晓灵动云 · 凌霄灵动云 · 穿云灵动云 · 闲\"}]}\n    at file:///C:/Users/USERR/Desktop/%E5%8D%9A%E5%AE%A2/ZXjichangtuijian.blog/scripts/browser-test.mjs:133:14\n    at async check (file:///C:/Users/USERR/Desktop/%E5%8D%9A%E5%AE%A2/ZXjichangtuijian.blog/scripts/browser-test.mjs:70:21)\n    at async file:///C:/Users/USERR/Desktop/%E5%8D%9A%E5%AE%A2/ZXjichangtuijian.blog/scripts/browser-test.mjs:120:5"
+    },
+    {
+      "name": "响应式 768px /",
+      "passed": true,
+      "details": {
+        "viewport": 768,
+        "document": 768,
+        "body": 768,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "响应式 768px /knowledge/verification/",
+      "passed": true,
+      "details": {
+        "viewport": 768,
+        "document": 768,
+        "body": 768,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "响应式 768px /prices/",
+      "passed": true,
+      "details": {
+        "viewport": 768,
+        "document": 768,
+        "body": 768,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "响应式 768px /tools/",
+      "passed": false,
+      "error": "AssertionError [ERR_ASSERTION]: 页面横向溢出 {\"viewport\":768,\"document\":1039,\"body\":1039,\"overflowing\":[{\"tag\":\"LABEL\",\"class\":\"\",\"text\":\"套餐 3不添加灵动云 · 拂风灵动云 · 驭浪灵动云 · 破晓灵动云 · 凌霄灵动云 · 穿云灵动云\"},{\"tag\":\"SELECT\",\"class\":\"\",\"text\":\"不添加灵动云 · 拂风灵动云 · 驭浪灵动云 · 破晓灵动云 · 凌霄灵动云 · 穿云灵动云 · 闲\"},{\"tag\":\"LABEL\",\"class\":\"\",\"text\":\"套餐 4不添加灵动云 · 拂风灵动云 · 驭浪灵动云 · 破晓灵动云 · 凌霄灵动云 · 穿云灵动云\"},{\"tag\":\"SELECT\",\"class\":\"\",\"text\":\"不添加灵动云 · 拂风灵动云 · 驭浪灵动云 · 破晓灵动云 · 凌霄灵动云 · 穿云灵动云 · 闲\"}]}\n    at file:///C:/Users/USERR/Desktop/%E5%8D%9A%E5%AE%A2/ZXjichangtuijian.blog/scripts/browser-test.mjs:133:14\n    at async check (file:///C:/Users/USERR/Desktop/%E5%8D%9A%E5%AE%A2/ZXjichangtuijian.blog/scripts/browser-test.mjs:70:21)\n    at async file:///C:/Users/USERR/Desktop/%E5%8D%9A%E5%AE%A2/ZXjichangtuijian.blog/scripts/browser-test.mjs:120:5"
+    },
+    {
+      "name": "响应式 1024px /",
+      "passed": true,
+      "details": {
+        "viewport": 1024,
+        "document": 1024,
+        "body": 1024,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "响应式 1024px /knowledge/verification/",
+      "passed": true,
+      "details": {
+        "viewport": 1024,
+        "document": 1024,
+        "body": 1024,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "响应式 1024px /prices/",
+      "passed": true,
+      "details": {
+        "viewport": 1024,
+        "document": 1024,
+        "body": 1024,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "响应式 1024px /tools/",
+      "passed": false,
+      "error": "AssertionError [ERR_ASSERTION]: 页面横向溢出 {\"viewport\":1024,\"document\":1039,\"body\":1039,\"overflowing\":[{\"tag\":\"LABEL\",\"class\":\"\",\"text\":\"套餐 4不添加灵动云 · 拂风灵动云 · 驭浪灵动云 · 破晓灵动云 · 凌霄灵动云 · 穿云灵动云\"},{\"tag\":\"SELECT\",\"class\":\"\",\"text\":\"不添加灵动云 · 拂风灵动云 · 驭浪灵动云 · 破晓灵动云 · 凌霄灵动云 · 穿云灵动云 · 闲\"}]}\n    at file:///C:/Users/USERR/Desktop/%E5%8D%9A%E5%AE%A2/ZXjichangtuijian.blog/scripts/browser-test.mjs:133:14\n    at async check (file:///C:/Users/USERR/Desktop/%E5%8D%9A%E5%AE%A2/ZXjichangtuijian.blog/scripts/browser-test.mjs:70:21)\n    at async file:///C:/Users/USERR/Desktop/%E5%8D%9A%E5%AE%A2/ZXjichangtuijian.blog/scripts/browser-test.mjs:120:5"
+    },
+    {
+      "name": "响应式 1440px /",
+      "passed": true,
+      "details": {
+        "viewport": 1440,
+        "document": 1440,
+        "body": 1440,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "响应式 1440px /knowledge/verification/",
+      "passed": true,
+      "details": {
+        "viewport": 1440,
+        "document": 1440,
+        "body": 1440,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "响应式 1440px /prices/",
+      "passed": true,
+      "details": {
+        "viewport": 1440,
+        "document": 1440,
+        "body": 1440,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "响应式 1440px /tools/",
+      "passed": true,
+      "details": {
+        "viewport": 1440,
+        "document": 1440,
+        "body": 1440,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "响应式 1920px /",
+      "passed": true,
+      "details": {
+        "viewport": 1920,
+        "document": 1920,
+        "body": 1920,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "响应式 1920px /knowledge/verification/",
+      "passed": true,
+      "details": {
+        "viewport": 1920,
+        "document": 1920,
+        "body": 1920,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "响应式 1920px /prices/",
+      "passed": true,
+      "details": {
+        "viewport": 1920,
+        "document": 1920,
+        "body": 1920,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "响应式 1920px /tools/",
+      "passed": true,
+      "details": {
+        "viewport": 1920,
+        "document": 1920,
+        "body": 1920,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "移动菜单、导航链接与 Escape",
+      "passed": true
+    },
+    {
+      "name": "键盘跳至正文链接",
+      "passed": true
+    },
+    {
+      "name": "中文搜索、别名与查询页面 noindex",
+      "passed": true,
+      "details": {
+        "url": "http://127.0.0.1:4321/search/?q=%E7%81%B5%E5%8A%A8"
+      }
+    },
+    {
+      "name": "搜索无结果与空查询",
+      "passed": true
+    },
+    {
+      "name": "流量预算 8Mbps × 2小时 × 30天 × 1倍",
+      "passed": true
+    },
+    {
+      "name": "优惠计算：星岛梦折扣未知",
+      "passed": true
+    },
+    {
+      "name": "优惠计算：明确适用的灵动云100元8折为80元",
+      "passed": true
+    },
+    {
+      "name": "未确认优惠适用时不计算",
+      "passed": true
+    },
+    {
+      "name": "需求助手：10元月付无匹配",
+      "passed": true
+    },
+    {
+      "name": "需求助手：独立验证要求不会强行推荐",
+      "passed": true
+    },
+    {
+      "name": "需求助手：普通历史候选可返回",
+      "passed": true
+    },
+    {
+      "name": "套餐兼容性查询保留申请与历史范围",
+      "passed": true
+    },
+    {
+      "name": "2–4款套餐比较与去重",
+      "passed": true
+    },
+    {
+      "name": "性能实验室：合成夹具的中位数、P95、失败分母",
+      "passed": true,
+      "details": {
+        "fixture": "实验室测试使用仅存在于自动化会话的合成夹具。它们不是实际网络测量，不写入公开测试数据。",
+        "output": "总样本 21，有效 20，失败 1，请求失败占比 4.76%。有效延迟中位数 10.50 ms；P95 19.00 ms（nearest-rank）。未提供独立数据包探测，不计算丢包率；不形成品牌排名或长期稳定性结论。"
+      }
+    },
+    {
+      "name": "性能实验室：有效样本不足20不计算P95",
+      "passed": true
+    },
+    {
+      "name": "性能实验室：拒绝不同条件合并",
+      "passed": true
+    },
+    {
+      "name": "性能实验室：CSV留空超时可导入",
+      "passed": true
+    },
+    {
+      "name": "性能实验室：敏感网址输入拒绝",
+      "passed": true
+    },
+    {
+      "name": "套餐证据筛选：独立验证为空",
+      "passed": true
+    },
+    {
+      "name": "套餐筛选品牌、周期与重置",
+      "passed": true
+    },
+    {
+      "name": "原始HTML含正文、canonical与唯一H1",
+      "passed": true
+    },
+    {
+      "name": "禁用JavaScript仍可阅读与导航",
+      "passed": true
+    },
+    {
+      "name": "不存在路径返回真实404",
+      "passed": true
+    },
+    {
+      "name": "WCAG 2 A/AA 自动扫描 /",
+      "passed": false,
+      "error": "AssertionError [ERR_ASSERTION]: [{\"id\":\"color-contrast\",\"impact\":\"serious\",\"description\":\"Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds\",\"help\":\"Elements must meet minimum color contrast ratio thresholds\",\"helpUrl\":\"https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright\",\"nodes\":[{\"target\":[\".footer-grid > div:nth-child(1) > .small\"],\"html\":\"<p class=\\\"small\\\">独立第三方商业推广研究站，非服务商官方。<br>推广链接可能产生佣金，编辑顺序不代表性能排名。</p>\",\"failureSummary\":\"Fix any of the following:\\n  Element has insufficient color contrast of 3.52 (foreground color: #586b7a, background color: #080d14, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1\"}]},{\"id\":\"label-content-name-mismatch\",\"impact\":\"serious\",\"description\":\"Ensure that elements labelled through their content must have their visible text as part of their accessible name\",\"help\":\"Elements must have their visible text as part of their accessible name\",\"helpUrl\":\"https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright\",\"nodes\":[{\"target\":[\".brand\"],\"html\":\"<a class=\\\"brand\\\" href=\\\"/\\\" aria-label=\\\"专线机场推荐首页\\\">\",\"failureSummary\":\"Fix any of the following:\\n  Text inside the element is not included in the accessible name\"}]}]\n\n2 !== 0\n\n    at file:///C:/Users/USERR/Desktop/%E5%8D%9A%E5%AE%A2/ZXjichangtuijian.blog/scripts/browser-test.mjs:355:12\n    at async check (file:///C:/Users/USERR/Desktop/%E5%8D%9A%E5%AE%A2/ZXjichangtuijian.blog/scripts/browser-test.mjs:70:21)\n    at async file:///C:/Users/USERR/Desktop/%E5%8D%9A%E5%AE%A2/ZXjichangtuijian.blog/scripts/browser-test.mjs:350:3"
+    },
+    {
+      "name": "WCAG 2 A/AA 自动扫描 /knowledge/verification/",
+      "passed": false,
+      "error": "AssertionError [ERR_ASSERTION]: [{\"id\":\"color-contrast\",\"impact\":\"serious\",\"description\":\"Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds\",\"help\":\"Elements must meet minimum color contrast ratio thresholds\",\"helpUrl\":\"https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright\",\"nodes\":[{\"target\":[\".small\"],\"html\":\"<p class=\\\"small\\\">独立第三方商业推广研究站，非服务商官方。<br>推广链接可能产生佣金，编辑顺序不代表性能排名。</p>\",\"failureSummary\":\"Fix any of the following:\\n  Element has insufficient color contrast of 3.52 (foreground color: #586b7a, background color: #080d14, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1\"}]},{\"id\":\"label-content-name-mismatch\",\"impact\":\"serious\",\"description\":\"Ensure that elements labelled through their content must have their visible text as part of their accessible name\",\"help\":\"Elements must have their visible text as part of their accessible name\",\"helpUrl\":\"https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright\",\"nodes\":[{\"target\":[\".brand\"],\"html\":\"<a class=\\\"brand\\\" href=\\\"/\\\" aria-label=\\\"专线机场推荐首页\\\">\",\"failureSummary\":\"Fix any of the following:\\n  Text inside the element is not included in the accessible name\"}]}]\n\n2 !== 0\n\n    at file:///C:/Users/USERR/Desktop/%E5%8D%9A%E5%AE%A2/ZXjichangtuijian.blog/scripts/browser-test.mjs:355:12\n    at async check (file:///C:/Users/USERR/Desktop/%E5%8D%9A%E5%AE%A2/ZXjichangtuijian.blog/scripts/browser-test.mjs:70:21)\n    at async file:///C:/Users/USERR/Desktop/%E5%8D%9A%E5%AE%A2/ZXjichangtuijian.blog/scripts/browser-test.mjs:350:3"
+    },
+    {
+      "name": "WCAG 2 A/AA 自动扫描 /prices/",
+      "passed": false,
+      "error": "AssertionError [ERR_ASSERTION]: [{\"id\":\"color-contrast\",\"impact\":\"serious\",\"description\":\"Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds\",\"help\":\"Elements must meet minimum color contrast ratio thresholds\",\"helpUrl\":\"https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright\",\"nodes\":[{\"target\":[\"div:nth-child(1) > .small\"],\"html\":\"<p class=\\\"small\\\">独立第三方商业推广研究站，非服务商官方。<br>推广链接可能产生佣金，编辑顺序不代表性能排名。</p>\",\"failureSummary\":\"Fix any of the following:\\n  Element has insufficient color contrast of 3.52 (foreground color: #586b7a, background color: #080d14, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1\"}]},{\"id\":\"label-content-name-mismatch\",\"impact\":\"serious\",\"description\":\"Ensure that elements labelled through their content must have their visible text as part of their accessible name\",\"help\":\"Elements must have their visible text as part of their accessible name\",\"helpUrl\":\"https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright\",\"nodes\":[{\"target\":[\".brand\"],\"html\":\"<a class=\\\"brand\\\" href=\\\"/\\\" aria-label=\\\"专线机场推荐首页\\\">\",\"failureSummary\":\"Fix any of the following:\\n  Text inside the element is not included in the accessible name\"}]}]\n\n2 !== 0\n\n    at file:///C:/Users/USERR/Desktop/%E5%8D%9A%E5%AE%A2/ZXjichangtuijian.blog/scripts/browser-test.mjs:355:12\n    at async check (file:///C:/Users/USERR/Desktop/%E5%8D%9A%E5%AE%A2/ZXjichangtuijian.blog/scripts/browser-test.mjs:70:21)\n    at async file:///C:/Users/USERR/Desktop/%E5%8D%9A%E5%AE%A2/ZXjichangtuijian.blog/scripts/browser-test.mjs:350:3"
+    },
+    {
+      "name": "WCAG 2 A/AA 自动扫描 /tools/",
+      "passed": false,
+      "error": "AssertionError [ERR_ASSERTION]: [{\"id\":\"color-contrast\",\"impact\":\"serious\",\"description\":\"Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds\",\"help\":\"Elements must meet minimum color contrast ratio thresholds\",\"helpUrl\":\"https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright\",\"nodes\":[{\"target\":[\".small\"],\"html\":\"<p class=\\\"small\\\">独立第三方商业推广研究站，非服务商官方。<br>推广链接可能产生佣金，编辑顺序不代表性能排名。</p>\",\"failureSummary\":\"Fix any of the following:\\n  Element has insufficient color contrast of 3.52 (foreground color: #586b7a, background color: #080d14, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1\"}]},{\"id\":\"label-content-name-mismatch\",\"impact\":\"serious\",\"description\":\"Ensure that elements labelled through their content must have their visible text as part of their accessible name\",\"help\":\"Elements must have their visible text as part of their accessible name\",\"helpUrl\":\"https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright\",\"nodes\":[{\"target\":[\".brand\"],\"html\":\"<a class=\\\"brand\\\" href=\\\"/\\\" aria-label=\\\"专线机场推荐首页\\\">\",\"failureSummary\":\"Fix any of the following:\\n  Text inside the element is not included in the accessible name\"}]}]\n\n2 !== 0\n\n    at file:///C:/Users/USERR/Desktop/%E5%8D%9A%E5%AE%A2/ZXjichangtuijian.blog/scripts/browser-test.mjs:355:12\n    at async check (file:///C:/Users/USERR/Desktop/%E5%8D%9A%E5%AE%A2/ZXjichangtuijian.blog/scripts/browser-test.mjs:70:21)\n    at async file:///C:/Users/USERR/Desktop/%E5%8D%9A%E5%AE%A2/ZXjichangtuijian.blog/scripts/browser-test.mjs:350:3"
+    },
+    {
+      "name": "WCAG 2 A/AA 自动扫描 /search/",
+      "passed": false,
+      "error": "AssertionError [ERR_ASSERTION]: [{\"id\":\"color-contrast\",\"impact\":\"serious\",\"description\":\"Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds\",\"help\":\"Elements must meet minimum color contrast ratio thresholds\",\"helpUrl\":\"https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright\",\"nodes\":[{\"target\":[\".footer-grid > div:nth-child(1) > .small\"],\"html\":\"<p class=\\\"small\\\">独立第三方商业推广研究站，非服务商官方。<br>推广链接可能产生佣金，编辑顺序不代表性能排名。</p>\",\"failureSummary\":\"Fix any of the following:\\n  Element has insufficient color contrast of 3.52 (foreground color: #586b7a, background color: #080d14, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1\"}]},{\"id\":\"label-content-name-mismatch\",\"impact\":\"serious\",\"description\":\"Ensure that elements labelled through their content must have their visible text as part of their accessible name\",\"help\":\"Elements must have their visible text as part of their accessible name\",\"helpUrl\":\"https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright\",\"nodes\":[{\"target\":[\".brand\"],\"html\":\"<a class=\\\"brand\\\" href=\\\"/\\\" aria-label=\\\"专线机场推荐首页\\\">\",\"failureSummary\":\"Fix any of the following:\\n  Text inside the element is not included in the accessible name\"}]}]\n\n2 !== 0\n\n    at file:///C:/Users/USERR/Desktop/%E5%8D%9A%E5%AE%A2/ZXjichangtuijian.blog/scripts/browser-test.mjs:355:12\n    at async check (file:///C:/Users/USERR/Desktop/%E5%8D%9A%E5%AE%A2/ZXjichangtuijian.blog/scripts/browser-test.mjs:70:21)\n    at async file:///C:/Users/USERR/Desktop/%E5%8D%9A%E5%AE%A2/ZXjichangtuijian.blog/scripts/browser-test.mjs:350:3"
+    },
+    {
+      "name": "保存桌面与移动端真实浏览器截图",
+      "passed": true
+    },
+    {
+      "name": "无浏览器脚本异常和本地资源错误",
+      "passed": true
+    }
+  ],
+  "accessibility": [
+    {
+      "route": "/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+          "nodes": [
+            {
+              "target": [
+                ".footer-grid > div:nth-child(1) > .small"
+              ],
+              "html": "<p class=\"small\">独立第三方商业推广研究站，非服务商官方。<br>推广链接可能产生佣金，编辑顺序不代表性能排名。</p>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.52 (foreground color: #586b7a, background color: #080d14, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "description": "Ensure that elements labelled through their content must have their visible text as part of their accessible name",
+          "help": "Elements must have their visible text as part of their accessible name",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+          "nodes": [
+            {
+              "target": [
+                ".brand"
+              ],
+              "html": "<a class=\"brand\" href=\"/\" aria-label=\"专线机场推荐首页\">",
+              "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            }
+          ]
+        }
+      ],
+      "passes": 28,
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 34
+        }
+      ]
+    },
+    {
+      "route": "/knowledge/verification/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+          "nodes": [
+            {
+              "target": [
+                ".small"
+              ],
+              "html": "<p class=\"small\">独立第三方商业推广研究站，非服务商官方。<br>推广链接可能产生佣金，编辑顺序不代表性能排名。</p>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.52 (foreground color: #586b7a, background color: #080d14, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "description": "Ensure that elements labelled through their content must have their visible text as part of their accessible name",
+          "help": "Elements must have their visible text as part of their accessible name",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+          "nodes": [
+            {
+              "target": [
+                ".brand"
+              ],
+              "html": "<a class=\"brand\" href=\"/\" aria-label=\"专线机场推荐首页\">",
+              "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            }
+          ]
+        }
+      ],
+      "passes": 18,
+      "incomplete": []
+    },
+    {
+      "route": "/prices/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+          "nodes": [
+            {
+              "target": [
+                "div:nth-child(1) > .small"
+              ],
+              "html": "<p class=\"small\">独立第三方商业推广研究站，非服务商官方。<br>推广链接可能产生佣金，编辑顺序不代表性能排名。</p>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.52 (foreground color: #586b7a, background color: #080d14, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "description": "Ensure that elements labelled through their content must have their visible text as part of their accessible name",
+          "help": "Elements must have their visible text as part of their accessible name",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+          "nodes": [
+            {
+              "target": [
+                ".brand"
+              ],
+              "html": "<a class=\"brand\" href=\"/\" aria-label=\"专线机场推荐首页\">",
+              "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            }
+          ]
+        }
+      ],
+      "passes": 26,
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ]
+    },
+    {
+      "route": "/tools/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+          "nodes": [
+            {
+              "target": [
+                ".small"
+              ],
+              "html": "<p class=\"small\">独立第三方商业推广研究站，非服务商官方。<br>推广链接可能产生佣金，编辑顺序不代表性能排名。</p>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.52 (foreground color: #586b7a, background color: #080d14, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "description": "Ensure that elements labelled through their content must have their visible text as part of their accessible name",
+          "help": "Elements must have their visible text as part of their accessible name",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+          "nodes": [
+            {
+              "target": [
+                ".brand"
+              ],
+              "html": "<a class=\"brand\" href=\"/\" aria-label=\"专线机场推荐首页\">",
+              "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            }
+          ]
+        }
+      ],
+      "passes": 21,
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 11
+        }
+      ]
+    },
+    {
+      "route": "/search/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+          "nodes": [
+            {
+              "target": [
+                ".footer-grid > div:nth-child(1) > .small"
+              ],
+              "html": "<p class=\"small\">独立第三方商业推广研究站，非服务商官方。<br>推广链接可能产生佣金，编辑顺序不代表性能排名。</p>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.52 (foreground color: #586b7a, background color: #080d14, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "description": "Ensure that elements labelled through their content must have their visible text as part of their accessible name",
+          "help": "Elements must have their visible text as part of their accessible name",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+          "nodes": [
+            {
+              "target": [
+                ".brand"
+              ],
+              "html": "<a class=\"brand\" href=\"/\" aria-label=\"专线机场推荐首页\">",
+              "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            }
+          ]
+        }
+      ],
+      "passes": 24,
+      "incomplete": []
+    }
+  ],
+  "consoleErrors": [],
+  "pageErrors": [],
+  "localResourceFailures": [],
+  "screenshots": [
+    "C:\\Users\\USERR\\Desktop\\博客\\ZXjichangtuijian.blog\\reports\\browser\\home-desktop.png",
+    "C:\\Users\\USERR\\Desktop\\博客\\ZXjichangtuijian.blog\\reports\\browser\\home-mobile.png"
+  ],
+  "performance": {
+    "scope": "单次本机无节流实验室测量，1440×1000，系统浏览器headless；不代表真实用户第75百分位或移动网络",
+    "inp": null,
+    "inpNote": "没有真实用户交互样本，未测量或宣称INP达标。",
+    "observedAt": "2026-12-01T09:27:54.825Z",
+    "lcpMs": 1012,
+    "cls": 0,
+    "lcpSupported": true,
+    "clsSupported": true,
+    "navigation": {
+      "name": "http://127.0.0.1:4321/",
+      "entryType": "navigation",
+      "startTime": 0,
+      "duration": 621.0999999046326,
+      "navigationId": 3946,
+      "initiatorType": "navigation",
+      "deliveryType": "",
+      "nextHopProtocol": "http/1.1",
+      "renderBlockingStatus": "non-blocking",
+      "contentType": "text/html",
+      "contentEncoding": "",
+      "workerStart": 0,
+      "workerRouterEvaluationStart": 0,
+      "workerCacheLookupStart": 0,
+      "workerMatchedRouterSource": "",
+      "workerFinalRouterSource": "",
+      "workerMatchedSourceType": "",
+      "workerFinalSourceType": "",
+      "redirectStart": 0,
+      "redirectEnd": 0,
+      "fetchStart": 2,
+      "domainLookupStart": 3.5999999046325684,
+      "domainLookupEnd": 3.5999999046325684,
+      "connectStart": 3.5999999046325684,
+      "secureConnectionStart": 0,
+      "connectEnd": 88.90000009536743,
+      "requestStart": 89.20000004768372,
+      "responseStart": 97.29999995231628,
+      "firstInterimResponseStart": 0,
+      "finalResponseHeadersStart": 97.29999995231628,
+      "responseEnd": 98.09999990463257,
+      "transferSize": 46813,
+      "encodedBodySize": 46513,
+      "decodedBodySize": 46513,
+      "responseStatus": 200,
+      "serverTiming": [],
+      "unloadEventStart": 0,
+      "unloadEventEnd": 0,
+      "domInteractive": 114.29999995231628,
+      "domContentLoadedEventStart": 619,
+      "domContentLoadedEventEnd": 619,
+      "domComplete": 621.0999999046326,
+      "loadEventStart": 621.0999999046326,
+      "loadEventEnd": 621.0999999046326,
+      "type": "navigate",
+      "redirectCount": 0,
+      "activationStart": 0,
+      "criticalCHRestart": 0,
+      "notRestoredReasons": null,
+      "confidence": {
+        "randomizedTriggerRate": 0.4994798,
+        "value": "low"
+      }
+    },
+    "resources": [
+      {
+        "url": "http://127.0.0.1:4321/_astro/Layout.CnOW0WRz.css",
+        "initiatorType": "link",
+        "transferSize": 22524,
+        "encodedBodySize": 22224,
+        "decodedBodySize": 22224,
+        "duration": 18.299999952316284
+      },
+      {
+        "url": "http://127.0.0.1:4321/_astro/Tools.astro_astro_type_script_index_0_lang.Zdb4Sdye.js",
+        "initiatorType": "script",
+        "transferSize": 325585,
+        "encodedBodySize": 325285,
+        "decodedBodySize": 325285,
+        "duration": 17.399999856948853
+      },
+      {
+        "url": "http://127.0.0.1:4321/_astro/core.ByGUPNLr.js",
+        "initiatorType": "script",
+        "transferSize": 1390,
+        "encodedBodySize": 1090,
+        "decodedBodySize": 1090,
+        "duration": 55.40000009536743
+      },
+      {
+        "url": "http://127.0.0.1:4321/favicon.svg",
+        "initiatorType": "other",
+        "transferSize": 612,
+        "encodedBodySize": 312,
+        "decodedBodySize": 312,
+        "duration": 11
+      }
+    ],
+    "totalTransferBytes": 396924,
+    "totalEncodedBodyBytes": 395424,
+    "scriptEncodedBodyBytes": 326375,
+    "scriptGzipEstimatedBytes": 69648,
+    "gzipNote": "gzip字节为本地静态文件计算值；实际HTTP编码以资源encodedBodySize为准，不宣称生产服务器已启用gzip。",
+    "gzipEstimates": [
+      {
+        "url": "http://127.0.0.1:4321/_astro/Tools.astro_astro_type_script_index_0_lang.Zdb4Sdye.js",
+        "rawBytes": 325285,
+        "gzipEstimatedBytes": 68921
+      },
+      {
+        "url": "http://127.0.0.1:4321/_astro/core.ByGUPNLr.js",
+        "rawBytes": 1090,
+        "gzipEstimatedBytes": 727
+      }
+    ]
+  },
+  "completedAt": "2026-12-01T09:28:51.639Z",
+  "passed": 48,
+  "failed": 12
+}

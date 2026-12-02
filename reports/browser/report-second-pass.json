@@ -1,0 +1,926 @@
+{
+  "startedAt": "2026-12-01T09:35:06.962Z",
+  "base": "http://127.0.0.1:4321",
+  "browser": {
+    "channel": "msedge",
+    "version": "158.0.4370.45"
+  },
+  "fixtureNotice": "实验室测试使用仅存在于自动化会话的合成夹具。它们不是实际网络测量，不写入公开测试数据。",
+  "checks": [
+    {
+      "name": "生产预览可访问",
+      "passed": true,
+      "details": {
+        "status": 200,
+        "title": "专线机场推荐｜IEPL、IPLC线路与套餐价格对比"
+      }
+    },
+    {
+      "name": "首页本地实验室性能记录",
+      "passed": true,
+      "details": {
+        "lcpMs": 1220,
+        "cls": 0,
+        "totalTransferBytes": 135016,
+        "scriptGzipEstimatedBytes": 10704
+      }
+    },
+    {
+      "name": "响应式 320px /",
+      "passed": true,
+      "details": {
+        "viewport": 320,
+        "document": 320,
+        "body": 320,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "响应式 320px /knowledge/verification/",
+      "passed": true,
+      "details": {
+        "viewport": 320,
+        "document": 320,
+        "body": 320,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "响应式 320px /prices/",
+      "passed": true,
+      "details": {
+        "viewport": 320,
+        "document": 320,
+        "body": 320,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "响应式 320px /tools/",
+      "passed": true,
+      "details": {
+        "viewport": 320,
+        "document": 320,
+        "body": 320,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "响应式 375px /",
+      "passed": true,
+      "details": {
+        "viewport": 375,
+        "document": 375,
+        "body": 375,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "响应式 375px /knowledge/verification/",
+      "passed": true,
+      "details": {
+        "viewport": 375,
+        "document": 375,
+        "body": 375,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "响应式 375px /prices/",
+      "passed": true,
+      "details": {
+        "viewport": 375,
+        "document": 375,
+        "body": 375,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "响应式 375px /tools/",
+      "passed": true,
+      "details": {
+        "viewport": 375,
+        "document": 375,
+        "body": 375,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "响应式 390px /",
+      "passed": true,
+      "details": {
+        "viewport": 390,
+        "document": 390,
+        "body": 390,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "响应式 390px /knowledge/verification/",
+      "passed": true,
+      "details": {
+        "viewport": 390,
+        "document": 390,
+        "body": 390,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "响应式 390px /prices/",
+      "passed": true,
+      "details": {
+        "viewport": 390,
+        "document": 390,
+        "body": 390,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "响应式 390px /tools/",
+      "passed": true,
+      "details": {
+        "viewport": 390,
+        "document": 390,
+        "body": 390,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "响应式 768px /",
+      "passed": true,
+      "details": {
+        "viewport": 768,
+        "document": 768,
+        "body": 768,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "响应式 768px /knowledge/verification/",
+      "passed": true,
+      "details": {
+        "viewport": 768,
+        "document": 768,
+        "body": 768,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "响应式 768px /prices/",
+      "passed": true,
+      "details": {
+        "viewport": 768,
+        "document": 768,
+        "body": 768,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "响应式 768px /tools/",
+      "passed": true,
+      "details": {
+        "viewport": 768,
+        "document": 768,
+        "body": 768,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "响应式 1024px /",
+      "passed": true,
+      "details": {
+        "viewport": 1024,
+        "document": 1024,
+        "body": 1024,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "响应式 1024px /knowledge/verification/",
+      "passed": true,
+      "details": {
+        "viewport": 1024,
+        "document": 1024,
+        "body": 1024,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "响应式 1024px /prices/",
+      "passed": true,
+      "details": {
+        "viewport": 1024,
+        "document": 1024,
+        "body": 1024,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "响应式 1024px /tools/",
+      "passed": true,
+      "details": {
+        "viewport": 1024,
+        "document": 1024,
+        "body": 1024,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "响应式 1440px /",
+      "passed": true,
+      "details": {
+        "viewport": 1440,
+        "document": 1440,
+        "body": 1440,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "响应式 1440px /knowledge/verification/",
+      "passed": true,
+      "details": {
+        "viewport": 1440,
+        "document": 1440,
+        "body": 1440,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "响应式 1440px /prices/",
+      "passed": true,
+      "details": {
+        "viewport": 1440,
+        "document": 1440,
+        "body": 1440,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "响应式 1440px /tools/",
+      "passed": true,
+      "details": {
+        "viewport": 1440,
+        "document": 1440,
+        "body": 1440,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "响应式 1920px /",
+      "passed": true,
+      "details": {
+        "viewport": 1920,
+        "document": 1920,
+        "body": 1920,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "响应式 1920px /knowledge/verification/",
+      "passed": true,
+      "details": {
+        "viewport": 1920,
+        "document": 1920,
+        "body": 1920,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "响应式 1920px /prices/",
+      "passed": true,
+      "details": {
+        "viewport": 1920,
+        "document": 1920,
+        "body": 1920,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "响应式 1920px /tools/",
+      "passed": true,
+      "details": {
+        "viewport": 1920,
+        "document": 1920,
+        "body": 1920,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "移动菜单、导航链接与 Escape",
+      "passed": true
+    },
+    {
+      "name": "键盘跳至正文链接",
+      "passed": true
+    },
+    {
+      "name": "中文搜索、别名与查询页面 noindex",
+      "passed": true,
+      "details": {
+        "url": "http://127.0.0.1:4321/search/?q=%E7%81%B5%E5%8A%A8"
+      }
+    },
+    {
+      "name": "搜索无结果与空查询",
+      "passed": true
+    },
+    {
+      "name": "流量预算 8Mbps × 2小时 × 30天 × 1倍",
+      "passed": true
+    },
+    {
+      "name": "优惠计算：星岛梦折扣未知",
+      "passed": true
+    },
+    {
+      "name": "优惠计算：明确适用的灵动云100元8折为80元",
+      "passed": true
+    },
+    {
+      "name": "未确认优惠适用时不计算",
+      "passed": true
+    },
+    {
+      "name": "需求助手：10元月付无匹配",
+      "passed": true
+    },
+    {
+      "name": "需求助手：独立验证要求不会强行推荐",
+      "passed": true
+    },
+    {
+      "name": "需求助手：普通历史候选可返回",
+      "passed": true
+    },
+    {
+      "name": "需求助手：定制起价套餐不进入精确预算匹配",
+      "passed": true
+    },
+    {
+      "name": "套餐兼容性查询保留申请与历史范围",
+      "passed": true
+    },
+    {
+      "name": "2–4款套餐比较与去重",
+      "passed": true
+    },
+    {
+      "name": "定制起价套餐比较保留起价说明",
+      "passed": true
+    },
+    {
+      "name": "性能实验室：合成夹具的中位数、P95、失败分母",
+      "passed": true,
+      "details": {
+        "fixture": "实验室测试使用仅存在于自动化会话的合成夹具。它们不是实际网络测量，不写入公开测试数据。",
+        "output": "总样本 21，有效 20，失败 1，请求失败占比 4.76%。有效延迟中位数 10.50 ms；P95 19.00 ms（nearest-rank）。未提供独立数据包探测，不计算丢包率；不形成品牌排名或长期稳定性结论。"
+      }
+    },
+    {
+      "name": "性能实验室：有效样本不足20不计算P95",
+      "passed": true
+    },
+    {
+      "name": "性能实验室：拒绝不同条件合并",
+      "passed": true
+    },
+    {
+      "name": "性能实验室：CSV留空超时可导入",
+      "passed": true
+    },
+    {
+      "name": "性能实验室：敏感网址输入拒绝",
+      "passed": true
+    },
+    {
+      "name": "套餐证据筛选：独立验证为空",
+      "passed": true
+    },
+    {
+      "name": "套餐筛选品牌、周期与重置",
+      "passed": true
+    },
+    {
+      "name": "原始HTML含正文、canonical与唯一H1",
+      "passed": true
+    },
+    {
+      "name": "禁用JavaScript仍可阅读与导航",
+      "passed": true
+    },
+    {
+      "name": "不存在路径返回真实404",
+      "passed": true
+    },
+    {
+      "name": "全站route-manifest公开路径HTTP状态200",
+      "passed": true,
+      "details": {
+        "paths": 63,
+        "allStatus": 200
+      }
+    },
+    {
+      "name": "375px品牌全周期表格仅容器横向滚动",
+      "passed": true,
+      "details": {
+        "client": 333,
+        "scroll": 1180,
+        "document": 375,
+        "viewport": 375
+      }
+    },
+    {
+      "name": "2026和2027独立canonical且搜索页noindex",
+      "passed": true,
+      "details": {
+        "canonicals": [
+          "https://zxjichangtuijian.blog/annual/2026/",
+          "https://zxjichangtuijian.blog/annual/2027/"
+        ],
+        "searchNoindex": true
+      }
+    },
+    {
+      "name": "WCAG 2 A/AA 自动扫描 /",
+      "passed": true,
+      "details": {
+        "passes": 28,
+        "violations": 0
+      }
+    },
+    {
+      "name": "WCAG 2 A/AA 自动扫描 /knowledge/verification/",
+      "passed": true,
+      "details": {
+        "passes": 18,
+        "violations": 0
+      }
+    },
+    {
+      "name": "WCAG 2 A/AA 自动扫描 /prices/",
+      "passed": true,
+      "details": {
+        "passes": 26,
+        "violations": 0
+      }
+    },
+    {
+      "name": "WCAG 2 A/AA 自动扫描 /tools/",
+      "passed": true,
+      "details": {
+        "passes": 21,
+        "violations": 0
+      }
+    },
+    {
+      "name": "WCAG 2 A/AA 自动扫描 /search/",
+      "passed": true,
+      "details": {
+        "passes": 24,
+        "violations": 0
+      }
+    },
+    {
+      "name": "保存桌面与移动端真实浏览器截图",
+      "passed": true
+    },
+    {
+      "name": "无浏览器脚本异常和本地资源错误",
+      "passed": true
+    }
+  ],
+  "accessibility": [
+    {
+      "route": "/",
+      "violations": [],
+      "passes": 28,
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 34
+        }
+      ]
+    },
+    {
+      "route": "/knowledge/verification/",
+      "violations": [],
+      "passes": 18,
+      "incomplete": []
+    },
+    {
+      "route": "/prices/",
+      "violations": [],
+      "passes": 26,
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ]
+    },
+    {
+      "route": "/tools/",
+      "violations": [],
+      "passes": 21,
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 11
+        }
+      ]
+    },
+    {
+      "route": "/search/",
+      "violations": [],
+      "passes": 24,
+      "incomplete": []
+    }
+  ],
+  "consoleErrors": [],
+  "pageErrors": [],
+  "localResourceFailures": [],
+  "screenshots": [
+    "C:\\Users\\USERR\\Desktop\\博客\\ZXjichangtuijian.blog\\reports\\browser\\home-desktop.png",
+    "C:\\Users\\USERR\\Desktop\\博客\\ZXjichangtuijian.blog\\reports\\browser\\home-desktop-viewport.png",
+    "C:\\Users\\USERR\\Desktop\\博客\\ZXjichangtuijian.blog\\reports\\browser\\home-mobile.png",
+    "C:\\Users\\USERR\\Desktop\\博客\\ZXjichangtuijian.blog\\reports\\browser\\home-mobile-viewport.png"
+  ],
+  "performance": {
+    "scope": "单次本机无节流实验室测量，1440×1000，系统浏览器headless；不代表真实用户第75百分位或移动网络",
+    "inp": null,
+    "inpNote": "没有真实用户交互样本，未测量或宣称INP达标。",
+    "observedAt": "2026-12-01T09:35:10.435Z",
+    "lcpMs": 1220,
+    "cls": 0,
+    "lcpSupported": true,
+    "clsSupported": true,
+    "navigation": {
+      "name": "http://127.0.0.1:4321/",
+      "entryType": "navigation",
+      "startTime": 0,
+      "duration": 937.5,
+      "navigationId": 1168,
+      "initiatorType": "navigation",
+      "deliveryType": "",
+      "nextHopProtocol": "http/1.1",
+      "renderBlockingStatus": "non-blocking",
+      "contentType": "text/html",
+      "contentEncoding": "",
+      "workerStart": 0,
+      "workerRouterEvaluationStart": 0,
+      "workerCacheLookupStart": 0,
+      "workerMatchedRouterSource": "",
+      "workerFinalRouterSource": "",
+      "workerMatchedSourceType": "",
+      "workerFinalSourceType": "",
+      "redirectStart": 0,
+      "redirectEnd": 0,
+      "fetchStart": 2.200000047683716,
+      "domainLookupStart": 225.60000014305115,
+      "domainLookupEnd": 225.60000014305115,
+      "connectStart": 225.60000014305115,
+      "secureConnectionStart": 0,
+      "connectEnd": 250.29999995231628,
+      "requestStart": 250.70000004768372,
+      "responseStart": 257.60000014305115,
+      "firstInterimResponseStart": 0,
+      "finalResponseHeadersStart": 257.60000014305115,
+      "responseEnd": 258.5,
+      "transferSize": 46909,
+      "encodedBodySize": 46609,
+      "decodedBodySize": 46609,
+      "responseStatus": 200,
+      "serverTiming": [],
+      "unloadEventStart": 0,
+      "unloadEventEnd": 0,
+      "domInteractive": 306.40000009536743,
+      "domContentLoadedEventStart": 930.2999999523163,
+      "domContentLoadedEventEnd": 930.2999999523163,
+      "domComplete": 935.5,
+      "loadEventStart": 937.5,
+      "loadEventEnd": 937.5,
+      "type": "navigate",
+      "redirectCount": 0,
+      "activationStart": 0,
+      "criticalCHRestart": 0,
+      "notRestoredReasons": null,
+      "confidence": {
+        "randomizedTriggerRate": 0.4994798,
+        "value": "high"
+      }
+    },
+    "resources": [
+      {
+        "url": "http://127.0.0.1:4321/_astro/Layout.CgAir9bj.css",
+        "initiatorType": "link",
+        "transferSize": 23260,
+        "encodedBodySize": 22960,
+        "decodedBodySize": 22960,
+        "duration": 104.40000009536743
+      },
+      {
+        "url": "http://127.0.0.1:4321/_astro/Tools.astro_astro_type_script_index_0_lang.BiWc4Fnk.js",
+        "initiatorType": "script",
+        "transferSize": 62845,
+        "encodedBodySize": 62545,
+        "decodedBodySize": 62545,
+        "duration": 183.19999980926514
+      },
+      {
+        "url": "http://127.0.0.1:4321/_astro/core.ByGUPNLr.js",
+        "initiatorType": "script",
+        "transferSize": 1390,
+        "encodedBodySize": 1090,
+        "decodedBodySize": 1090,
+        "duration": 28
+      },
+      {
+        "url": "http://127.0.0.1:4321/favicon.svg",
+        "initiatorType": "other",
+        "transferSize": 612,
+        "encodedBodySize": 312,
+        "decodedBodySize": 312,
+        "duration": 11.699999809265137
+      }
+    ],
+    "totalTransferBytes": 135016,
+    "totalEncodedBodyBytes": 133516,
+    "scriptEncodedBodyBytes": 63635,
+    "scriptGzipEstimatedBytes": 10704,
+    "gzipNote": "gzip字节为本地静态文件计算值；实际HTTP编码以资源encodedBodySize为准，不宣称生产服务器已启用gzip。",
+    "gzipEstimates": [
+      {
+        "url": "http://127.0.0.1:4321/_astro/Tools.astro_astro_type_script_index_0_lang.BiWc4Fnk.js",
+        "rawBytes": 62545,
+        "gzipEstimatedBytes": 9977
+      },
+      {
+        "url": "http://127.0.0.1:4321/_astro/core.ByGUPNLr.js",
+        "rawBytes": 1090,
+        "gzipEstimatedBytes": 727
+      }
+    ]
+  },
+  "httpRoutes": [
+    {
+      "path": "/",
+      "status": 200
+    },
+    {
+      "path": "/iepl/",
+      "status": 200
+    },
+    {
+      "path": "/iplc/",
+      "status": 200
+    },
+    {
+      "path": "/knowledge/definition/",
+      "status": 200
+    },
+    {
+      "path": "/knowledge/line-comparison/",
+      "status": 200
+    },
+    {
+      "path": "/knowledge/verification/",
+      "status": 200
+    },
+    {
+      "path": "/buy/",
+      "status": 200
+    },
+    {
+      "path": "/prices/",
+      "status": 200
+    },
+    {
+      "path": "/prices/budget/",
+      "status": 200
+    },
+    {
+      "path": "/prices/billing/",
+      "status": 200
+    },
+    {
+      "path": "/prices/traffic/",
+      "status": 200
+    },
+    {
+      "path": "/coupons/",
+      "status": 200
+    },
+    {
+      "path": "/iepl/prices/",
+      "status": 200
+    },
+    {
+      "path": "/iplc/prices/",
+      "status": 200
+    },
+    {
+      "path": "/compare/lines/",
+      "status": 200
+    },
+    {
+      "path": "/research/premium/",
+      "status": 200
+    },
+    {
+      "path": "/tests/",
+      "status": 200
+    },
+    {
+      "path": "/tests/latency/",
+      "status": 200
+    },
+    {
+      "path": "/tests/stability/",
+      "status": 200
+    },
+    {
+      "path": "/tests/speed/",
+      "status": 200
+    },
+    {
+      "path": "/tests/peak-hours/",
+      "status": 200
+    },
+    {
+      "path": "/routes/",
+      "status": 200
+    },
+    {
+      "path": "/clients/clash/",
+      "status": 200
+    },
+    {
+      "path": "/clients/shadowrocket/",
+      "status": 200
+    },
+    {
+      "path": "/clients/protocols/",
+      "status": 200
+    },
+    {
+      "path": "/devices/",
+      "status": 200
+    },
+    {
+      "path": "/scenarios/work/",
+      "status": 200
+    },
+    {
+      "path": "/scenarios/media/",
+      "status": 200
+    },
+    {
+      "path": "/annual/2026/",
+      "status": 200
+    },
+    {
+      "path": "/research/brands/",
+      "status": 200
+    },
+    {
+      "path": "/annual/2027/",
+      "status": 200
+    },
+    {
+      "path": "/annual/2026/iepl/",
+      "status": 200
+    },
+    {
+      "path": "/annual/2026/iplc/",
+      "status": 200
+    },
+    {
+      "path": "/brands/",
+      "status": 200
+    },
+    {
+      "path": "/knowledge/",
+      "status": 200
+    },
+    {
+      "path": "/tools/",
+      "status": 200
+    },
+    {
+      "path": "/search/",
+      "status": 200
+    },
+    {
+      "path": "/faq/",
+      "status": 200
+    },
+    {
+      "path": "/sitemap/",
+      "status": 200
+    },
+    {
+      "path": "/about/",
+      "status": 200
+    },
+    {
+      "path": "/editorial-policy/",
+      "status": 200
+    },
+    {
+      "path": "/privacy/",
+      "status": 200
+    },
+    {
+      "path": "/contact/",
+      "status": 200
+    },
+    {
+      "path": "/brands/lingdong/",
+      "status": 200
+    },
+    {
+      "path": "/brands/twilight/",
+      "status": 200
+    },
+    {
+      "path": "/brands/breezenet/",
+      "status": 200
+    },
+    {
+      "path": "/brands/flycat/",
+      "status": 200
+    },
+    {
+      "path": "/brands/dalaoyun/",
+      "status": 200
+    },
+    {
+      "path": "/brands/flyv/",
+      "status": 200
+    },
+    {
+      "path": "/brands/wavenet/",
+      "status": 200
+    },
+    {
+      "path": "/brands/invisible/",
+      "status": 200
+    },
+    {
+      "path": "/brands/tiziyun/",
+      "status": 200
+    },
+    {
+      "path": "/brands/worryfree/",
+      "status": 200
+    },
+    {
+      "path": "/brands/firefly/",
+      "status": 200
+    },
+    {
+      "path": "/brands/quanqiuyun/",
+      "status": 200
+    },
+    {
+      "path": "/brands/v2yun/",
+      "status": 200
+    },
+    {
+      "path": "/brands/u1s1/",
+      "status": 200
+    },
+    {
+      "path": "/brands/sogo/",
+      "status": 200
+    },
+    {
+      "path": "/brands/kuajie/",
+      "status": 200
+    },
+    {
+      "path": "/brands/flashleap/",
+      "status": 200
+    },
+    {
+      "path": "/brands/civet/",
+      "status": 200
+    },
+    {
+      "path": "/brands/lightspeed/",
+      "status": 200
+    },
+    {
+      "path": "/brands/stardream/",
+      "status": 200
+    }
+  ],
+  "completedAt": "2026-12-01T09:36:01.550Z",
+  "passed": 65,
+  "failed": 0
+}

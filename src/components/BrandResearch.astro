@@ -1,0 +1,26 @@
+---
+import {researchByBrandId} from '../lib/brand-research';
+const {brandId}=Astro.props as {brandId:string};
+const research=researchByBrandId(brandId);
+---
+{research&&<section class="article-feature brand-research" aria-labelledby={`research-${brandId}`}>
+  <h2 id={`research-${brandId}`}>补充线路资料与选购解读</h2>
+  <p class="research-meta">阅读日期 {research.reviewedAt} · 第三方博客资料 · 非独立线路验证</p>
+  <dl class="data-dl">
+    <dt>线路范围</dt><dd>{research.lineSummary}</dd>
+    <dt>订阅与客户端</dt><dd>{research.clientSummary}</dd>
+    <dt>如何理解</dt><dd>{research.interpretation}</dd>
+  </dl>
+  {research.conflicts.length>0&&<div class="research-differences"><h3>与原档案的差异及处理</h3><ul>{research.conflicts.map(note=><li>{note}</li>)}</ul></div>}
+  <a class="research-source" href={research.sourceUrl} rel="noopener noreferrer">来源：{research.sourceTitle}</a>
+  <p class="research-meta">来源首发 {research.sourcePublishedAt} · 来源标注资料核实 {research.sourceVerifiedAt} · 来源页面更新 {research.sourceModifiedAt}。来源日期不代表本站完成现场测速；保留原指定推广地址及用户已核实标价。</p>
+</section>}
+<style>
+  .brand-research{font-size:.9rem;line-height:1.9;padding-top:32px}
+  .research-meta{color:var(--muted);font-size:.78rem;margin:12px 0 20px}
+  .research-differences{margin-top:24px;padding:18px 22px;background:#f1f7f7;border-left:3px solid #48938c}
+  .research-differences h3{font-size:.95rem;margin:0 0 10px}
+  .research-differences ul{padding-left:20px;margin:0;color:#345364}
+  .research-differences li+li{margin-top:8px}
+  .research-source{display:inline-flex;align-items:center;min-height:44px;margin-top:18px;color:#176d6a;overflow-wrap:anywhere}
+</style>

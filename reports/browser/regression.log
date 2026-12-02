@@ -1,0 +1,9 @@
+PASS 设备权限回归：申请第三方订阅不等于Clash或Shadowrocket具体格式授权
+PASS 历史截图人工复核回归：首页与测试页延迟共源107.85ms
+PASS 流量冲突回归：1TB另有500GB记录不满足最低750GB
+PASS 吞吐JSON回归：下载上传独立统计且失败不记零
+PASS 吞吐CSV回归：独立Mbps与空失败值
+PASS 吞吐缺失不由延迟推算且拒绝负数和单位字符串
+PASS 回归过程无脚本与本地资源错误
+PASS 保存桌面与移动端真实浏览器截图
+Browser checks across recorded runs: 72 passed, 0 failed.

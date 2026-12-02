@@ -1,0 +1,26 @@
+---
+import type {Brand} from '../lib/site';
+import {brandPlans} from '../lib/site';
+import {lineValueForBrand} from '../lib/line-value';
+const {brand}=Astro.props as {brand:Brand};
+const value=lineValueForBrand(brand,brandPlans(brand.id));
+---
+{value&&<aside class="line-value" data-line-value={brand.id} aria-label={`${brand.name}线路资料与专线价值`}>
+  <h4>{value.title}</h4>
+  <p class="line-value-scope"><strong>线路范围：</strong>{value.scope}</p>
+  <span class="line-value-source">{value.source}{value.sourceUrl&&<a href={value.sourceUrl} rel="noopener noreferrer" aria-label={`${brand.name}补充第三方线路资料`}>补充第三方资料</a>}</span>
+  <p class="line-value-benefit">{value.benefit}</p>
+  <p class="line-value-scenario">{value.scenario}</p>
+  <small>技术原理不等于实测；实际速度、延迟与晚高峰表现需实测，专线不等于个人独享带宽。</small>
+</aside>}
+<style>
+  .line-value{margin:18px 0;padding:16px;background:#f1f7f7;border:1px solid #d6e6e4;border-radius:5px;overflow-wrap:anywhere}
+  .line-value h4{margin:0 0 10px;color:#174e51;font-size:.85rem;line-height:1.65}
+  .line-value p{min-height:0;margin:0;color:#345364;font-size:.8rem;line-height:1.85}
+  .line-value .line-value-benefit{margin-top:12px}
+  .line-value .line-value-scenario{margin-top:8px}
+  .line-value-scope strong{font-weight:600;color:#264c5b}
+  .line-value-source{display:block;margin-top:6px;color:#536b7a;font-size:.7rem;line-height:1.75}
+  .line-value-source a{display:inline-flex;align-items:center;min-height:44px;margin-left:8px;color:#176d6a;text-decoration:underline;text-underline-offset:3px}
+  .line-value small{display:block;margin-top:10px;color:#536b7a;font-size:.73rem;line-height:1.75}
+</style>

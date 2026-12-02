@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-02",
+  "checks": [
+    {
+      "name": "首页6家独立线路资料与价值均可抓取",
+      "passed": true
+    },
+    {
+      "name": "首页推广链接与详情入口准确",
+      "passed": true
+    },
+    {
+      "name": "iepl候选顺序、套餐价格流量及订阅说明",
+      "passed": true
+    },
+    {
+      "name": "iepl注册推广入口链接与标记",
+      "passed": true
+    },
+    {
+      "name": "iepl原始HTML包含核心资料、注册与真实更新日期",
+      "passed": true
+    },
+    {
+      "name": "iplc候选顺序、套餐价格流量及订阅说明",
+      "passed": true
+    },
+    {
+      "name": "iplc注册推广入口链接与标记",
+      "passed": true
+    },
+    {
+      "name": "iplc原始HTML包含核心资料、注册与真实更新日期",
+      "passed": true
+    },
+    {
+      "name": "/ 320px布局及44px触控目标",
+      "passed": true
+    },
+    {
+      "name": "/iepl/ 320px布局及44px触控目标",
+      "passed": true
+    },
+    {
+      "name": "/iplc/ 320px布局及44px触控目标",
+      "passed": true
+    },
+    {
+      "name": "/ 375px布局及44px触控目标",
+      "passed": true
+    },
+    {
+      "name": "/iepl/ 375px布局及44px触控目标",
+      "passed": true
+    },
+    {
+      "name": "/iplc/ 375px布局及44px触控目标",
+      "passed": true
+    },
+    {
+      "name": "/ 390px布局及44px触控目标",
+      "passed": true
+    },
+    {
+      "name": "/iepl/ 390px布局及44px触控目标",
+      "passed": true
+    },
+    {
+      "name": "/iplc/ 390px布局及44px触控目标",
+      "passed": true
+    },
+    {
+      "name": "/ 768px布局及44px触控目标",
+      "passed": true
+    },
+    {
+      "name": "/iepl/ 768px布局及44px触控目标",
+      "passed": true
+    },
+    {
+      "name": "/iplc/ 768px布局及44px触控目标",
+      "passed": true
+    },
+    {
+      "name": "/ 1024px布局及44px触控目标",
+      "passed": true
+    },
+    {
+      "name": "/iepl/ 1024px布局及44px触控目标",
+      "passed": true
+    },
+    {
+      "name": "/iplc/ 1024px布局及44px触控目标",
+      "passed": true
+    },
+    {
+      "name": "/ 1440px布局及44px触控目标",
+      "passed": true
+    },
+    {
+      "name": "/iepl/ 1440px布局及44px触控目标",
+      "passed": true
+    },
+    {
+      "name": "/iplc/ 1440px布局及44px触控目标",
+      "passed": true
+    },
+    {
+      "name": "/ 1920px布局及44px触控目标",
+      "passed": true
+    },
+    {
+      "name": "/iepl/ 1920px布局及44px触控目标",
+      "passed": true
+    },
+    {
+      "name": "/iplc/ 1920px布局及44px触控目标",
+      "passed": true
+    },
+    {
+      "name": "6品牌档案含可抓取补充解读与来源差异",
+      "passed": true
+    },
+    {
+      "name": "/ WCAG A/AA",
+      "passed": true
+    },
+    {
+      "name": "/iepl/ WCAG A/AA",
+      "passed": true
+    },
+    {
+      "name": "/iplc/ WCAG A/AA",
+      "passed": true
+    },
+    {
+      "name": "/brands/breezenet/ WCAG A/AA",
+      "passed": true
+    },
+    {
+      "name": "注册入口键盘可达",
+      "passed": true
+    },
+    {
+      "name": "品牌目录不扩大首页价值面板与推广按钮范围",
+      "passed": true
+    },
+    {
+      "name": "无浏览器脚本异常",
+      "passed": true
+    }
+  ],
+  "pageErrors": [],
+  "accessibility": [
+    {
+      "route": "/",
+      "violations": []
+    },
+    {
+      "route": "/iepl/",
+      "violations": []
+    },
+    {
+      "route": "/iplc/",
+      "violations": []
+    },
+    {
+      "route": "/brands/breezenet/",
+      "violations": []
+    }
+  ],
+  "externalNavigation": false,
+  "browser": "158.0.4370.45",
+  "passed": 37,
+  "failed": 0,
+  "browserCleanup": "timeout-after-checks"
+}

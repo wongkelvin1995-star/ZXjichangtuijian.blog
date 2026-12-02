@@ -1,0 +1,16 @@
+[
+  {
+    "name": "axe /",
+    "route": "/",
+    "testedAt": "2026-12-01T15:13:23.291Z",
+    "passed": true,
+    "violations": []
+  },
+  {
+    "name": "axe /prices/",
+    "route": "/prices/",
+    "testedAt": "2026-12-01T15:13:27.728Z",
+    "passed": true,
+    "violations": []
+  }
+]

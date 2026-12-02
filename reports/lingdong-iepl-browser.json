@@ -1,0 +1,57 @@
+{
+  "testedAt": "2026-12-01T15:53:40.694Z",
+  "scope": "灵动云全套餐IEPL用户确认更新",
+  "checks": [
+    {
+      "name": "灵动云9套餐均显示IEPL专线与用户已核实",
+      "passed": true
+    },
+    {
+      "name": "价格表用户已核实线路筛选仅返回灵动云9套餐",
+      "passed": true
+    },
+    {
+      "name": "当前IPLC筛选排除灵动云",
+      "passed": true
+    },
+    {
+      "name": "用户确认不伪装独立技术验证",
+      "passed": true
+    },
+    {
+      "name": "IEPL选择助手20元100GB匹配拂风",
+      "passed": true
+    },
+    {
+      "name": "用户确认筛选与客户端权益分别处理",
+      "passed": true
+    },
+    {
+      "name": "比较工具区分用户确认与第三方历史",
+      "passed": true
+    },
+    {
+      "name": "IEPL专题卡显示灵动云用户确认",
+      "passed": true
+    },
+    {
+      "name": "IPLC专题当前卡片不包含灵动云",
+      "passed": true
+    },
+    {
+      "name": "375px品牌线路表无全局横向溢出",
+      "passed": true
+    },
+    {
+      "name": "axe /brands/lingdong/",
+      "passed": true
+    },
+    {
+      "name": "axe /prices/",
+      "passed": true
+    }
+  ],
+  "pageErrors": [],
+  "passed": 12,
+  "failed": 0
+}

@@ -1,0 +1,344 @@
+{
+  "reviewedAt": "2026-12-01",
+  "scope": "原始20品牌合并档案、全站执行指令与30篇首发正文的编辑对照；两个2026类型年度专题另计。",
+  "sources": [
+    {
+      "file": "20家机场核心资料_推广链接完整版.md",
+      "sha256": "7050ab146004434389eee5efb38a42774c451c3695d68155afa5c6481f173c03"
+    },
+    {
+      "file": "zxjichangtuijian.blog_Codex全站开发与BingSEO执行指令.md",
+      "sha256": "99ae5f4da76dcf99214d287b2dcde42a2c55d4e6179889803ca02448f70ed6b9"
+    }
+  ],
+  "actualFirstLaunchCount": 30,
+  "supplementalCount": 2,
+  "countConvention": "仅articles-a.json与articles-b.json计入首发30篇；supplemental.json为额外年度专题，品牌档案与治理页均不计入30。",
+  "measurements": [
+    {
+      "path": "/iepl/",
+      "sourceFile": "src/data/articles-a.json",
+      "sectionCount": 6,
+      "textCharacters": 1471,
+      "chineseCharacters": 1285,
+      "paragraphCount": 12
+    },
+    {
+      "path": "/iplc/",
+      "sourceFile": "src/data/articles-a.json",
+      "sectionCount": 6,
+      "textCharacters": 1410,
+      "chineseCharacters": 1237,
+      "paragraphCount": 12
+    },
+    {
+      "path": "/knowledge/definition/",
+      "sourceFile": "src/data/articles-a.json",
+      "sectionCount": 6,
+      "textCharacters": 1436,
+      "chineseCharacters": 1277,
+      "paragraphCount": 12
+    },
+    {
+      "path": "/knowledge/line-comparison/",
+      "sourceFile": "src/data/articles-a.json",
+      "sectionCount": 6,
+      "textCharacters": 1411,
+      "chineseCharacters": 1260,
+      "paragraphCount": 12
+    },
+    {
+      "path": "/knowledge/verification/",
+      "sourceFile": "src/data/articles-a.json",
+      "sectionCount": 6,
+      "textCharacters": 1411,
+      "chineseCharacters": 1265,
+      "paragraphCount": 12
+    },
+    {
+      "path": "/buy/",
+      "sourceFile": "src/data/articles-a.json",
+      "sectionCount": 6,
+      "textCharacters": 1320,
+      "chineseCharacters": 1176,
+      "paragraphCount": 12
+    },
+    {
+      "path": "/prices/",
+      "sourceFile": "src/data/articles-a.json",
+      "sectionCount": 6,
+      "textCharacters": 1361,
+      "chineseCharacters": 1185,
+      "paragraphCount": 12
+    },
+    {
+      "path": "/prices/budget/",
+      "sourceFile": "src/data/articles-a.json",
+      "sectionCount": 6,
+      "textCharacters": 1336,
+      "chineseCharacters": 1181,
+      "paragraphCount": 12
+    },
+    {
+      "path": "/prices/billing/",
+      "sourceFile": "src/data/articles-a.json",
+      "sectionCount": 6,
+      "textCharacters": 1299,
+      "chineseCharacters": 1155,
+      "paragraphCount": 12
+    },
+    {
+      "path": "/prices/traffic/",
+      "sourceFile": "src/data/articles-a.json",
+      "sectionCount": 6,
+      "textCharacters": 1366,
+      "chineseCharacters": 1166,
+      "paragraphCount": 12
+    },
+    {
+      "path": "/coupons/",
+      "sourceFile": "src/data/articles-a.json",
+      "sectionCount": 6,
+      "textCharacters": 1351,
+      "chineseCharacters": 1206,
+      "paragraphCount": 12
+    },
+    {
+      "path": "/iepl/prices/",
+      "sourceFile": "src/data/articles-a.json",
+      "sectionCount": 6,
+      "textCharacters": 1366,
+      "chineseCharacters": 1185,
+      "paragraphCount": 12
+    },
+    {
+      "path": "/iplc/prices/",
+      "sourceFile": "src/data/articles-a.json",
+      "sectionCount": 6,
+      "textCharacters": 1339,
+      "chineseCharacters": 1117,
+      "paragraphCount": 12
+    },
+    {
+      "path": "/compare/lines/",
+      "sourceFile": "src/data/articles-a.json",
+      "sectionCount": 6,
+      "textCharacters": 1350,
+      "chineseCharacters": 1208,
+      "paragraphCount": 12
+    },
+    {
+      "path": "/research/premium/",
+      "sourceFile": "src/data/articles-a.json",
+      "sectionCount": 6,
+      "textCharacters": 1358,
+      "chineseCharacters": 1227,
+      "paragraphCount": 12
+    },
+    {
+      "path": "/tests/",
+      "sourceFile": "src/data/articles-b.json",
+      "sectionCount": 6,
+      "textCharacters": 1113,
+      "chineseCharacters": 1008,
+      "paragraphCount": 6
+    },
+    {
+      "path": "/tests/latency/",
+      "sourceFile": "src/data/articles-b.json",
+      "sectionCount": 6,
+      "textCharacters": 1121,
+      "chineseCharacters": 969,
+      "paragraphCount": 6
+    },
+    {
+      "path": "/tests/stability/",
+      "sourceFile": "src/data/articles-b.json",
+      "sectionCount": 6,
+      "textCharacters": 1041,
+      "chineseCharacters": 954,
+      "paragraphCount": 6
+    },
+    {
+      "path": "/tests/speed/",
+      "sourceFile": "src/data/articles-b.json",
+      "sectionCount": 6,
+      "textCharacters": 1052,
+      "chineseCharacters": 932,
+      "paragraphCount": 6
+    },
+    {
+      "path": "/tests/peak-hours/",
+      "sourceFile": "src/data/articles-b.json",
+      "sectionCount": 6,
+      "textCharacters": 1054,
+      "chineseCharacters": 951,
+      "paragraphCount": 6
+    },
+    {
+      "path": "/routes/",
+      "sourceFile": "src/data/articles-b.json",
+      "sectionCount": 6,
+      "textCharacters": 1076,
+      "chineseCharacters": 994,
+      "paragraphCount": 6
+    },
+    {
+      "path": "/clients/clash/",
+      "sourceFile": "src/data/articles-b.json",
+      "sectionCount": 6,
+      "textCharacters": 1071,
+      "chineseCharacters": 976,
+      "paragraphCount": 6
+    },
+    {
+      "path": "/clients/shadowrocket/",
+      "sourceFile": "src/data/articles-b.json",
+      "sectionCount": 6,
+      "textCharacters": 1114,
+      "chineseCharacters": 978,
+      "paragraphCount": 6
+    },
+    {
+      "path": "/clients/protocols/",
+      "sourceFile": "src/data/articles-b.json",
+      "sectionCount": 6,
+      "textCharacters": 1120,
+      "chineseCharacters": 987,
+      "paragraphCount": 6
+    },
+    {
+      "path": "/devices/",
+      "sourceFile": "src/data/articles-b.json",
+      "sectionCount": 6,
+      "textCharacters": 1112,
+      "chineseCharacters": 973,
+      "paragraphCount": 6
+    },
+    {
+      "path": "/scenarios/work/",
+      "sourceFile": "src/data/articles-b.json",
+      "sectionCount": 6,
+      "textCharacters": 1093,
+      "chineseCharacters": 1000,
+      "paragraphCount": 6
+    },
+    {
+      "path": "/scenarios/media/",
+      "sourceFile": "src/data/articles-b.json",
+      "sectionCount": 6,
+      "textCharacters": 1110,
+      "chineseCharacters": 955,
+      "paragraphCount": 6
+    },
+    {
+      "path": "/annual/2026/",
+      "sourceFile": "src/data/articles-b.json",
+      "sectionCount": 6,
+      "textCharacters": 1141,
+      "chineseCharacters": 975,
+      "paragraphCount": 6
+    },
+    {
+      "path": "/research/brands/",
+      "sourceFile": "src/data/articles-b.json",
+      "sectionCount": 6,
+      "textCharacters": 1058,
+      "chineseCharacters": 972,
+      "paragraphCount": 6
+    },
+    {
+      "path": "/annual/2027/",
+      "sourceFile": "src/data/articles-b.json",
+      "sectionCount": 6,
+      "textCharacters": 1126,
+      "chineseCharacters": 966,
+      "paragraphCount": 6
+    }
+  ],
+  "supplementalMeasurements": [
+    {
+      "path": "/annual/2026/iepl/",
+      "sourceFile": "src/data/supplemental.json",
+      "sectionCount": 6,
+      "textCharacters": 1486,
+      "chineseCharacters": 1197,
+      "paragraphCount": 12
+    },
+    {
+      "path": "/annual/2026/iplc/",
+      "sourceFile": "src/data/supplemental.json",
+      "sectionCount": 6,
+      "textCharacters": 1456,
+      "chineseCharacters": 1194,
+      "paragraphCount": 12
+    }
+  ],
+  "automatedChecks": {
+    "validJson": true,
+    "uniquePaths": true,
+    "uniqueTitles": true,
+    "uniqueDescriptions": true,
+    "nonEmptySections": true,
+    "minimum900ChineseCharacters": true,
+    "minimum600SupplementalChineseCharacters": true,
+    "identicalParagraphCount": 0,
+    "identicalParagraphs": [],
+    "articlePageAliasesCreated": false,
+    "futureTestResultsClaimed": false
+  },
+  "manualFindings": [
+    {
+      "status": "pass",
+      "topic": "线路证据",
+      "finding": "30篇正文将品牌声明、套餐对应、第三方历史资料和独立验证分开；未把20品牌统一认定为专线。暮光及浪网年包与月档口径、大佬云和梯子云分档说明保留。"
+    },
+    {
+      "status": "pass",
+      "topic": "价格口径",
+      "finding": "灵动云穿云99元/年与拂风20元/月、204元/年的商品差异保留；99/12=8.25、109/12约9.08、79/12约6.58计算正确。光速云及星岛梦冲突价格和流量未拼接。"
+    },
+    {
+      "status": "pass",
+      "topic": "优惠",
+      "finding": "19家8折表述限定为用户确认代码信息，具体套餐适用继续核对；星岛梦nmw888比例保持未知，未套8折；品牌排除项未自动计算最低折后价。"
+    },
+    {
+      "status": "pass",
+      "topic": "兼容性",
+      "finding": "灵动云第三方订阅仅破晓、凌霄联系客户服务申请的原资料范围保留；飞猫云、灵猫网络历史订阅政策与无忧连接、闪跃冲突规则均未扩大为全部支持。"
+    },
+    {
+      "status": "pass",
+      "topic": "历史与未来",
+      "finding": "2026档案截止2026-12-01，不称完整全年；2027为展望而非未来实测。历史图像及第三方摘要不会被改成本站现场测试或实时在线状态。"
+    },
+    {
+      "status": "pass",
+      "topic": "测量定义",
+      "finding": "中位数、P95最近秩及至少20有效样本的内部门槛、失败分母、HTTP失败与丢包区分、下载与上传独立记录均明确。流量示例8Mbps一小时约3.6GB及10Mbps每天一小时30天135GB计算正确。"
+    },
+    {
+      "status": "pass",
+      "topic": "推广披露",
+      "finding": "灵动云编辑第一与性能排名分开；梯子云入口归属待核对持续保留，正文未将其称为官方已核验入口。"
+    },
+    {
+      "status": "pass",
+      "topic": "原创组织",
+      "finding": "30篇按不同搜索意图组织：类型、证据、价格、测试、兼容、场景与年度各有独立步骤及局限；无逐字重复正文段落。相关路径承接主URL，未另建同主题/articles/版本。"
+    },
+    {
+      "status": "pass",
+      "topic": "补充年度专题",
+      "finding": "2026 IEPL专题侧重混合/冲突声明与套餐证据缺口；2026 IPLC专题侧重暮光和浪网年包口径、费用版本和订阅政策；两页未复制主年度或类型中心正文。"
+    }
+  ],
+  "limitations": [
+    "编辑对照基于用户提供原始MD，不代表品牌实时结算、物理线路合同、优惠现场验券或链接目的地已经独立核验。",
+    "重复段落检查为本项目30篇的精确文本比对，不是全互联网抄袭检测，也不保证任何第三方未使用相似通用术语。",
+    "字数口径为lead加小节标题、正文及项目符号中的基本汉字；正文长度本身不作为内容质量的充分证明。",
+    "HTML渲染、SEO标记、全站链接、浏览器适配与生产状态由主任务的独立技术验收报告覆盖。"
+  ],
+  "unresolvedContentIssues": []
+}

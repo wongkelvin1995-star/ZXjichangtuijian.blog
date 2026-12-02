@@ -1,0 +1,51 @@
+{
+  "testedAt": "2026-12-01T16:01:43.575Z",
+  "scope": "首页6张机场卡片推广入口",
+  "checks": [
+    {
+      "name": "首页6个推广链接与指定原地址完全一致",
+      "passed": true
+    },
+    {
+      "name": "推广入口存在于可抓取原始HTML",
+      "passed": true
+    },
+    {
+      "name": "首页推广卡片布局 320px",
+      "passed": true
+    },
+    {
+      "name": "首页推广卡片布局 390px",
+      "passed": true
+    },
+    {
+      "name": "首页推广卡片布局 768px",
+      "passed": true
+    },
+    {
+      "name": "首页推广卡片布局 1440px",
+      "passed": true
+    },
+    {
+      "name": "品牌目录未批量新增推广按钮",
+      "passed": true
+    },
+    {
+      "name": "梯子云停用入口继续保持不可点击",
+      "passed": true
+    },
+    {
+      "name": "新增首页推广按钮axe检查",
+      "passed": true
+    },
+    {
+      "name": "键盘Tab由套餐详情移至推广入口",
+      "passed": true
+    }
+  ],
+  "pageErrors": [],
+  "externalNavigationPerformed": false,
+  "passed": 10,
+  "failed": 0,
+  "finishedAt": "2026-12-01T16:03:22.774Z"
+}

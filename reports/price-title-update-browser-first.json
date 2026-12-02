@@ -1,0 +1,64 @@
+{
+  "testedAt": "2026-12-01T15:11:53.901Z",
+  "scope": "本次价格确认与首屏文案变更的针对性浏览器检查",
+  "checks": [
+    {
+      "name": "新版首屏 320px",
+      "passed": true
+    },
+    {
+      "name": "新版首屏 390px",
+      "passed": true
+    },
+    {
+      "name": "新版首屏 768px",
+      "passed": true
+    },
+    {
+      "name": "新版首屏 1440px",
+      "passed": true
+    },
+    {
+      "name": "价格状态与表格 390px /prices/",
+      "passed": true
+    },
+    {
+      "name": "价格状态与表格 390px /brands/lingdong/",
+      "passed": true
+    },
+    {
+      "name": "价格状态与表格 1440px /prices/",
+      "passed": true
+    },
+    {
+      "name": "价格状态与表格 1440px /brands/lingdong/",
+      "passed": true
+    },
+    {
+      "name": "160款标价确认，金额与线路状态保持分离",
+      "passed": true
+    },
+    {
+      "name": "价格核实不改变独立线路筛选",
+      "passed": true
+    },
+    {
+      "name": "axe /",
+      "passed": false,
+      "error": "Please use browser.newContext()\n Please check out https://github.com/dequelabs/axe-core-npm/blob/develop/packages/playwright/error-handling.md"
+    },
+    {
+      "name": "axe /prices/",
+      "passed": false,
+      "error": "Please use browser.newContext()\n Please check out https://github.com/dequelabs/axe-core-npm/blob/develop/packages/playwright/error-handling.md"
+    }
+  ],
+  "errors": [],
+  "screenshots": [
+    "reports/price-title-desktop.png",
+    "reports/price-title-mobile.png"
+  ],
+  "passed": 10,
+  "failed": 2,
+  "finishedAt": "2026-12-01T15:12:10.631Z"
+}

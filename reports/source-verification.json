@@ -1,0 +1,12 @@
+{
+ "reviewedAt":"2026-12-01",
+ "scope":"技术定义与执行配置的公开一手文档；品牌套餐仍以用户输入的历史档案为参考，未升级为现场验证。",
+ "references":[
+  {"url":"https://docs.astro.build/en/guides/routing/","result":"已读取Astro官方静态路由文档"},
+  {"original":"https://www.chinatelecomeurope.com/product/iepl/","url":"https://chinatelecomeurope.com/products-services/connectivity/traditional-connectivity-enterprise-networking/international-private-lines/","result":"原链接抓取失败，已检索并读取当前运营商国际专线产品页；公开文章改用实际可读目的页，原MD不变。","use":"仅支持IEPL/IPLC产品概念，不证明具体机场采购或网络性能。"},
+  {"url":"https://unicomam.com/en/resources/learn/iepl-vs-iplc/","result":"运营商官方搜索结果可见；直接抓取缓存未成功，不称已现场阅读全文。","use":"辅助技术定义，不证明品牌线路。"},
+  {"url":"https://www.indexnow.org/documentation","result":"已读取官方提交协议与同域key验证要求"},
+  {"url":"https://www.bing.com/webmasters/help/webmaster-guidelines-30fba23a","result":"官方帮助页依赖JS，工具未取到完整正文；未据此虚称已验证站点或获得排名。"}
+ ],
+ "pending":"全部推广目的地的浏览器归属/可达性与真实结算适用性未完成现场验证；梯子云因已知品牌疑点停用，其余公开标明用户指定入口。"
+}
