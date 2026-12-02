@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-02",
+  "checks": [
+    {
+      "name": "首页320px顶部图标与菜单布局",
+      "passed": true
+    },
+    {
+      "name": "搜索框320px内嵌入口与文字预留",
+      "passed": true
+    },
+    {
+      "name": "首页375px顶部图标与菜单布局",
+      "passed": true
+    },
+    {
+      "name": "搜索框375px内嵌入口与文字预留",
+      "passed": true
+    },
+    {
+      "name": "首页390px顶部图标与菜单布局",
+      "passed": true
+    },
+    {
+      "name": "搜索框390px内嵌入口与文字预留",
+      "passed": true
+    },
+    {
+      "name": "首页768px顶部图标与菜单布局",
+      "passed": true
+    },
+    {
+      "name": "搜索框768px内嵌入口与文字预留",
+      "passed": true
+    },
+    {
+      "name": "首页1024px顶部图标与菜单布局",
+      "passed": true
+    },
+    {
+      "name": "搜索框1024px内嵌入口与文字预留",
+      "passed": true
+    },
+    {
+      "name": "首页1440px顶部图标与菜单布局",
+      "passed": true
+    },
+    {
+      "name": "搜索框1440px内嵌入口与文字预留",
+      "passed": true
+    },
+    {
+      "name": "首页1920px顶部图标与菜单布局",
+      "passed": true
+    },
+    {
+      "name": "搜索框1920px内嵌入口与文字预留",
+      "passed": true
+    },
+    {
+      "name": "Telegram准确地址、新窗口和安全标记",
+      "passed": true
+    },
+    {
+      "name": "中文搜索提交保持正常",
+      "passed": true
+    },
+    {
+      "name": "输入框、TG图标及搜索按钮键盘顺序",
+      "passed": true
+    },
+    {
+      "name": "TG图标实际打开新窗口且不触发搜索",
+      "passed": true
+    },
+    {
+      "name": "/ WCAG A/AA扫描",
+      "passed": true
+    },
+    {
+      "name": "/search/ WCAG A/AA扫描",
+      "passed": true
+    },
+    {
+      "name": "手机菜单保持正常",
+      "passed": true
+    },
+    {
+      "name": "无页面脚本错误",
+      "passed": true
+    }
+  ],
+  "pageErrors": [],
+  "externalNetworkBlocked": true,
+  "passed": 22,
+  "failed": 0,
+  "browserCleanup": "closed"
+}

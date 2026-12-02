@@ -2,6 +2,8 @@
 
 > GitHub源码仓库：[wongkelvin1995-star/ZXjichangtuijian.blog](https://github.com/wongkelvin1995-star/ZXjichangtuijian.blog)。源码、资料与文字验收报告入库；缓存、静态构建目录、压缩包、验收截图及本地预览进程文件保留在本地。源码推送与网站部署分别授权，历史报告中的“未推送”描述保留当时的验收语境。
 
+> 最新界面更新：搜索框与顶部搜索入口旁加入Telegram图标，见 [TG_ICON_UPDATE.md](TG_ICON_UPDATE.md)。
+
 > 最新内容更新：6家机场卡片、注册入口与指定博客线路解读，见 [CARD_CONTENT_UPDATE.md](CARD_CONTENT_UPDATE.md)。
 
 > 最新界面更新：首页机场卡片推广入口，见 [HOME_PROMO_UPDATE.md](HOME_PROMO_UPDATE.md)。

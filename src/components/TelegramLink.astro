@@ -1,0 +1,15 @@
+---
+interface Props {variant?:'header'|'input'}
+const {variant='header'}=Astro.props;
+---
+<a class:list={['telegram-link',`telegram-${variant}`]} href="https://t.me/+N1Dcb2j2drBhM2I9" target="_blank" rel="noopener noreferrer" aria-label="Telegram 交流入口（新窗口打开）" title="Telegram 交流入口">
+  <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M21.4 3.5 2.9 10.6c-1.3.5-1.3 1.2-.2 1.5l4.7 1.5 1.8 5.6c.2.6.4.8.8.8.4 0 .6-.2.9-.4l2.5-2.4 5.1 3.8c.9.5 1.6.2 1.8-.9L23 5c.3-1.3-.5-1.9-1.6-1.5ZM9.1 13.3l10.1-6.4c.5-.3.9-.1.5.3l-8.3 7.5-.3 3.5-2-4.9Z"/></svg>
+</a>
+<style>
+  .telegram-link{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;flex:0 0 44px;border-radius:5px;color:#126b76}
+  .telegram-link:hover{background:#e8f3f4;text-decoration:none}
+  .telegram-link.telegram-header{color:var(--fiber)}
+  .telegram-link.telegram-header:hover{background:#163b50}
+  .telegram-link.telegram-header:focus-visible{outline-color:var(--fiber)}
+  .telegram-link.telegram-input{position:absolute;right:4px;top:50%;transform:translateY(-50%)}
+</style>
